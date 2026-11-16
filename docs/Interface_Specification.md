@@ -12,7 +12,7 @@
 ## ERC1400Style.sol (分区限制)
 - `mintToPartition(address to, uint256 amount, bytes32 partition)`: 仅限 owner 调用。向指定分区铸造代币。
 - 常量：`GENERAL`、`LOCKED`。
-- 重写了 `transfer`，只能从 `GENERAL` 分区转出代币，否则报错 "Insufficient GENERAL partition balance"。
+- 在 `_update` 中统一检查 `transfer` 和 `transferFrom`，只能从实际持有人的 `GENERAL` 分区转出代币，否则报错 "Insufficient GENERAL partition balance"。两条路径均同步更新总余额与 GENERAL 分区余额。
 
 ## ERC3643Style.sol (白名单与锁定)
 - `setInvestorStatus(address investor, bool _approved, bool _revoked)`: 仅限 owner 调用。设置投资者状态。

@@ -1,0 +1,54 @@
+﻿test_id,scenario,architecture,name,runs,pass,fail,blocked,not_applicable,policy_pending
+A01,A,ERC20Baseline,正常转账,3,3,0,0,0,False
+A02,A,ERC1400Style,正常转账,3,3,0,0,0,False
+A03,A,ERC3643Style,正常转账,3,3,0,0,0,False
+B01,B,ERC20Baseline,未授权接收方,3,3,0,0,0,False
+B02,B,ERC20Baseline,授权接收方对照,3,3,0,0,0,False
+B03,B,ERC1400Style,未授权接收方,3,3,0,0,0,False
+B04,B,ERC1400Style,授权接收方对照,3,3,0,0,0,False
+B05,B,ERC3643Style,未授权接收方,3,3,0,0,0,False
+B06,B,ERC3643Style,授权接收方对照,3,3,0,0,0,False
+C01,C,ERC3643Style,锁定期间拒绝,3,3,0,0,0,False
+C02,C,ERC3643Style,解锁边界放行,3,3,0,0,0,False
+C03,C,ERC20Baseline,无锁定控制对照,3,3,0,0,0,False
+C04,C,ERC1400Style,仅 LOCKED 持仓不能普通转账,3,3,0,0,0,False
+D01,D,ERC3643Style,撤销发送方,3,3,0,0,0,False
+D02,D,ERC3643Style,撤销接收方,3,3,0,0,0,False
+D03,D,ERC20Baseline,无撤销控制对照,3,3,0,0,0,False
+D04,D,ERC1400Style,无撤销控制对照,3,3,0,0,0,False
+E01,E,ERC1400Style,GENERAL 足额转账,3,3,0,0,0,False
+E02,E,ERC1400Style,总余额足够但 GENERAL 不足,3,3,0,0,0,False
+E03,E,ERC1400Style,无效分区铸造,3,3,0,0,0,False
+E04,E,ERC1400Style,指定分区转账接口缺失,3,0,0,0,3,False
+E05,E,ERC20Baseline,分区功能不适用,3,0,0,0,3,False
+E06,E,ERC3643Style,分区功能不适用,3,0,0,0,3,False
+F01,F,ERC3643Style,更新前转账,3,3,0,0,0,False
+F02,F,ERC3643Style,取消接收授权后转账,3,3,0,0,0,False
+F03,F,ERC3643Style,恢复授权后转账,3,3,0,0,0,False
+F04,F,ERC3643Style,新增锁定后转账,3,3,0,0,0,False
+F05,F,ERC3643Style,首次授权管理成本,3,3,0,0,0,False
+F06,F,ERC3643Style,撤销资格管理成本,3,3,0,0,0,False
+F07,F,ERC3643Style,更新锁定管理成本,3,3,0,0,0,False
+F08,F,ERC1400Style,分区规则更新缺失,3,0,0,0,3,False
+G01,G,ERC20Baseline,余额不足,3,3,0,0,0,False
+G02,G,ERC1400Style,余额不足,3,3,0,0,0,False
+G03,G,ERC3643Style,余额不足,3,3,0,0,0,False
+G04,G,ERC3643Style,未授权接收方,3,3,0,0,0,False
+G05,G,ERC3643Style,已撤销发送方,3,3,0,0,0,False
+G06,G,ERC3643Style,锁定发送方,3,3,0,0,0,False
+G07,G,ERC1400Style,错误分区铸造,3,3,0,0,0,False
+G08,G,ERC3643Style,自动授权过期缺失,3,0,0,0,3,False
+G09,G,ERC1400Style,授权转账分区回归,3,3,0,0,0,False
+G10,G,ERC1400Style,授权转账同步分区账目,3,3,0,0,0,False
+G11,G,ERC3643Style,授权转账仍检查接收方,3,3,0,0,0,False
+G12,G,ERC3643Style,发送方取消 approved 后转账,3,3,0,0,0,True
+G13,G,ERC1400Style,混合路径与返回转账,3,3,0,0,0,False
+G14,G,ERC1400Style,自转账不改变分区,3,3,0,0,0,False
+G15,G,ERC1400Style,零地址拒绝后回滚,3,3,0,0,0,False
+G16,G,ERC1400Style,无权铸造不能改变分区,3,3,0,0,0,False
+G17,G,ERC3643Style,授权转账检查发送方撤销,3,3,0,0,0,False
+G18,G,ERC3643Style,授权转账检查发送方锁定,3,3,0,0,0,False
+G19,G,ERC3643Style,无权修改投资者身份,3,3,0,0,0,False
+G20,G,ERC3643Style,无权修改锁定时间,3,3,0,0,0,False
+G21,G,ERC3643Style,无权铸造,3,3,0,0,0,False
+G22,G,ERC1400Style,混合持仓授权超额拒绝,3,3,0,0,0,False

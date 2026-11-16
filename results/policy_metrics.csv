@@ -1,0 +1,13 @@
+﻿architecture,policy,applicable_tests,resolved_tests,unresolved_tests,correct_tests,enforcement_rate
+ERC20Baseline,whitelist,0,0,0,0,
+ERC20Baseline,timed_lockup,0,0,0,0,
+ERC20Baseline,revocation,0,0,0,0,
+ERC20Baseline,partition,0,0,0,0,
+ERC1400Style,whitelist,0,0,0,0,
+ERC1400Style,timed_lockup,0,0,0,0,
+ERC1400Style,revocation,0,0,0,0,
+ERC1400Style,partition,15,15,0,15,1.0
+ERC3643Style,whitelist,6,6,0,6,1.0
+ERC3643Style,timed_lockup,6,6,0,6,1.0
+ERC3643Style,revocation,6,6,0,6,1.0
+ERC3643Style,partition,0,0,0,0,

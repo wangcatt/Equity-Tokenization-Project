@@ -1,0 +1,4 @@
+architecture,scenario,success,gas_used
+ERC20Baseline,A_Open_Transfer,true,52143
+ERC1400Style,A_Open_Transfer,true,80306
+ERC3643Style,A_Open_Transfer,true,61192
