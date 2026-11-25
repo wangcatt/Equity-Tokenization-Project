@@ -4,7 +4,12 @@
   "description": "This project has a minimal setup of Hardhat 3, without any plugins.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "hardhat build",
+    "typecheck": "tsc --noEmit",
+    "test": "hardhat test",
+    "experiments": "hardhat run experiments/run_all_experiments.ts",
+    "analyze": "python experiments/analyze_results.py",
+    "partb": "npm run build && npm run typecheck && npm test && npm run experiments && npm run analyze"
   },
   "keywords": [],
   "author": "",

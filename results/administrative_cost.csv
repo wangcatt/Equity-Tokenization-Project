@@ -1,0 +1,10 @@
+﻿architecture,operation,n,mean,median,std,minimum,maximum
+ERC20Baseline,first_authorization,0,,,,,
+ERC20Baseline,revoke_investor,0,,,,,
+ERC20Baseline,set_lockup,0,,,,,
+ERC1400Style,first_authorization,0,,,,,
+ERC1400Style,revoke_investor,0,,,,,
+ERC1400Style,set_lockup,0,,,,,
+ERC3643Style,first_authorization,3,49400,49400,0.0,49400,49400
+ERC3643Style,revoke_investor,3,49424,49424,0.0,49424,49424
+ERC3643Style,set_lockup,3,46735,46735,0.0,46735,46735

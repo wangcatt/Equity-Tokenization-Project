@@ -18,11 +18,19 @@ contract ERC1400Style is ERC20, Ownable {
         _mint(to, amount); // 维护总供应量
     }
 
-    // 重写 transfer，限制只能从 GENERAL 分区转出
-    function transfer(address to, uint256 amount) public override returns (bool) {
-        require(balanceOfPartition[GENERAL][msg.sender] >= amount, "Insufficient GENERAL partition balance");
-        balanceOfPartition[GENERAL][msg.sender] -= amount;
-        balanceOfPartition[GENERAL][to] += amount;
-        return super.transfer(to, amount);
+    // Centralize restrictions in the ERC20 update hook so both transfer and
+    // transferFrom enforce the same partition policy. Use from, not msg.sender:
+    // an approved operator is not the owner of the transferred tokens.
+    function _update(address from, address to, uint256 amount) internal override {
+        if (from != address(0)) {
+            require(balanceOfPartition[GENERAL][from] >= amount, "Insufficient GENERAL partition balance");
+            balanceOfPartition[GENERAL][from] -= amount;
+            if (to != address(0)) {
+                balanceOfPartition[GENERAL][to] += amount;
+            }
+        }
+        // Mint partition accounting is performed by mintToPartition above.
+        // Any failure here reverts partition changes atomically as well.
+        super._update(from, to, amount);
     }
 }

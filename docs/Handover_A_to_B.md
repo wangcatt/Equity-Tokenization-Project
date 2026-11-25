@@ -18,7 +18,7 @@ npm install @openzeppelin/contracts
 
 ERC20Baseline: 52143
 
-ERC1400Style: 80306
+ERC1400Style: 80368（2026-11-14 修复后重测；原始值 80306 保留在 gas_raw_before_fix.csv）
 
 ERC3643Style: 61192
 
@@ -31,7 +31,7 @@ ERC3643Style: 61192
 
 GENERAL 的值为：ethers.keccak256(ethers.toUtf8Bytes("GENERAL"))。
 
-该合约重写了 transfer，只能从 GENERAL 分区转出代币。如果试图转账且余额不足，会触发 Insufficient GENERAL partition balance 的 revert。
+该合约在 _update 中统一限制 transfer 和 transferFrom，只能从实际持有人的 GENERAL 分区转出代币，并同步更新分区账目。如果 GENERAL 余额不足，会触发 Insufficient GENERAL partition balance 的 revert。修复与回归结果见 docs/Security_Fix_Report.md。
 
 关于 ERC3643Style (白名单与锁定)
 

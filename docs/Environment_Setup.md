@@ -3,7 +3,7 @@
 本项目使用 Hardhat 3 进行智能合约开发。
 
 ## 版本信息
-- Node.js: v26.13.0
+- Node.js: v24.22.1（本次修复与B实验验证版本）
 - npm: 10.x 或 11.x
 - Hardhat: 3.21.2
 - Solidity 编译器: 0.8.34 (由 Hardhat 自动下载)
