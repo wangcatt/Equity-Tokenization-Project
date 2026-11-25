@@ -1,57 +1,42 @@
-# Sample Hardhat 3 Project (`mocha` and `ethers`)
-
-This project showcases a Hardhat 3 project using `mocha` for tests and the `ethers` library for Ethereum interactions.
-
-To learn more about Hardhat 3, please visit the [Getting Started guide](https://hardhat.org/docs/getting-started#getting-started-with-hardhat-3). To share your feedback, join our [Hardhat 3](https://hardhat.org/hardhat3-telegram-group) Telegram group or [open an issue](https://github.com/NomicFoundation/hardhat/issues/new) in our GitHub issue tracker.
+# Compliance-Aware Equity Token Architecture Simulation
 
 ## Project Overview
+This repository contains the complete simulation framework for comparing three equity tokenization architectures (ERC-20, ERC-1400, ERC-3643, and a Hybrid model). It bridges micro-level smart contract testing with macro-level Monte Carlo market simulations.
 
-This example project includes:
+## Team Members
+*   **[Wang Zicheng]**: Smart Contract Development & Gas Measurement
+*   **[Li Jieru]**: Automated Testing & Micro-level Data Analysis
+*   **[Sun Jiahui]**: Agent-based Modeling, Macro Simulation & Interactive Sandbox
 
-- A simple Hardhat configuration file.
-- Foundry-compatible Solidity unit tests.
-- TypeScript integration tests using `mocha` and ethers.js
-- Examples demonstrating how to connect to different types of networks, including locally simulating OP mainnet.
+## Key Features
+1.  **Micro-level Verification**: 53 real test cases executed in Hardhat, proving 100% policy enforcement rate for compliance rules.
+2.  **Macro-level Simulation**: Agent-based Monte Carlo simulation quantifying Gas friction and liquidity discounts.
+3.  **Interactive Sandbox**: A Streamlit dashboard allowing users to adjust parameters (Whitelist, Lockup, Pre-check) and compare issuer profiles (Retail vs Institutional).
+4.  **Decision Matrix**: Addressing the trade-off between compliance safety and market liquidity.
 
-## Usage
+## How to Run the Sandbox
 
-### Running Tests
+1. Clone this repository:
+   ```bash
+   git clone [your-repo-link]
+   cd Equity-Tokenization-Project
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Generate the latest simulation data (optional, pre-calculated CSVs are provided):
+   ```bash
+   cd simulation
+   python monte_carlo.py
+   cd ..  
+   ```
+4. Launch the interactive Streamlit Sandbox:
+   ```bash
+   streamlit run dashboard/app.py
+   ```
+## Results Highlight
+*   Smart contracts can perfectly intercept non-compliant transfers (100% rate).
+*   Strict compliance (ERC-3643) causes ~50% liquidity loss in macro simulations.
+*   Pre-check mechanisms can mitigate gas friction for retail-facing issuers.
 
-To run all the tests in the project, execute the following command:
-
-```shell
-npx hardhat test
-```
-
-You can also selectively run the Solidity or `mocha` tests:
-
-```shell
-npx hardhat test solidity
-npx hardhat test mocha
-```
-
-### Make a deployment to Sepolia
-
-This project includes an example Ignition module to deploy the contract. You can deploy this module to a locally simulated chain or to Sepolia.
-
-To run the deployment to a local chain:
-
-```shell
-npx hardhat ignition deploy ignition/modules/Counter.ts
-```
-
-To run the deployment to Sepolia, you need an account with funds to send the transaction. The provided Hardhat configuration includes a Configuration Variable called `SEPOLIA_PRIVATE_KEY`, which you can use to set the private key of the account you want to use.
-
-You can set the `SEPOLIA_PRIVATE_KEY` variable using the `hardhat-keystore` plugin or by setting it as an environment variable.
-
-To set the `SEPOLIA_PRIVATE_KEY` config variable using `hardhat-keystore`:
-
-```shell
-npx hardhat keystore set SEPOLIA_PRIVATE_KEY
-```
-
-After setting the variable, you can run the deployment with the Sepolia network:
-
-```shell
-npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
-```

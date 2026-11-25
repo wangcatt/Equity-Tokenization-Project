@@ -1,0 +1,4001 @@
+architecture,tx_id,success,gas_used,failure_reason
+ERC20,0,True,52143.0,Success
+ERC20,1,True,52143.0,Success
+ERC20,2,True,52143.0,Success
+ERC20,3,True,52143.0,Success
+ERC20,4,True,52143.0,Success
+ERC20,5,True,52143.0,Success
+ERC20,6,True,52143.0,Success
+ERC20,7,True,52143.0,Success
+ERC20,8,True,52143.0,Success
+ERC20,9,True,52143.0,Success
+ERC20,10,True,52143.0,Success
+ERC20,11,True,52143.0,Success
+ERC20,12,True,52143.0,Success
+ERC20,13,True,52143.0,Success
+ERC20,14,True,52143.0,Success
+ERC20,15,True,52143.0,Success
+ERC20,16,True,52143.0,Success
+ERC20,17,True,52143.0,Success
+ERC20,18,True,52143.0,Success
+ERC20,19,True,52143.0,Success
+ERC20,20,True,52143.0,Success
+ERC20,21,True,52143.0,Success
+ERC20,22,True,52143.0,Success
+ERC20,23,True,52143.0,Success
+ERC20,24,True,52143.0,Success
+ERC20,25,True,52143.0,Success
+ERC20,26,True,52143.0,Success
+ERC20,27,True,52143.0,Success
+ERC20,28,True,52143.0,Success
+ERC20,29,True,52143.0,Success
+ERC20,30,True,52143.0,Success
+ERC20,31,True,52143.0,Success
+ERC20,32,True,52143.0,Success
+ERC20,33,True,52143.0,Success
+ERC20,34,True,52143.0,Success
+ERC20,35,True,52143.0,Success
+ERC20,36,True,52143.0,Success
+ERC20,37,True,52143.0,Success
+ERC20,38,True,52143.0,Success
+ERC20,39,True,52143.0,Success
+ERC20,40,True,52143.0,Success
+ERC20,41,True,52143.0,Success
+ERC20,42,True,52143.0,Success
+ERC20,43,True,52143.0,Success
+ERC20,44,True,52143.0,Success
+ERC20,45,True,52143.0,Success
+ERC20,46,True,52143.0,Success
+ERC20,47,True,52143.0,Success
+ERC20,48,True,52143.0,Success
+ERC20,49,True,52143.0,Success
+ERC20,50,True,52143.0,Success
+ERC20,51,True,52143.0,Success
+ERC20,52,True,52143.0,Success
+ERC20,53,True,52143.0,Success
+ERC20,54,True,52143.0,Success
+ERC20,55,True,52143.0,Success
+ERC20,56,True,52143.0,Success
+ERC20,57,True,52143.0,Success
+ERC20,58,True,52143.0,Success
+ERC20,59,True,52143.0,Success
+ERC20,60,True,52143.0,Success
+ERC20,61,True,52143.0,Success
+ERC20,62,True,52143.0,Success
+ERC20,63,True,52143.0,Success
+ERC20,64,True,52143.0,Success
+ERC20,65,True,52143.0,Success
+ERC20,66,True,52143.0,Success
+ERC20,67,True,52143.0,Success
+ERC20,68,True,52143.0,Success
+ERC20,69,True,52143.0,Success
+ERC20,70,True,52143.0,Success
+ERC20,71,True,52143.0,Success
+ERC20,72,True,52143.0,Success
+ERC20,73,True,52143.0,Success
+ERC20,74,True,52143.0,Success
+ERC20,75,True,52143.0,Success
+ERC20,76,True,52143.0,Success
+ERC20,77,True,52143.0,Success
+ERC20,78,True,52143.0,Success
+ERC20,79,True,52143.0,Success
+ERC20,80,True,52143.0,Success
+ERC20,81,True,52143.0,Success
+ERC20,82,True,52143.0,Success
+ERC20,83,True,52143.0,Success
+ERC20,84,True,52143.0,Success
+ERC20,85,True,52143.0,Success
+ERC20,86,True,52143.0,Success
+ERC20,87,True,52143.0,Success
+ERC20,88,True,52143.0,Success
+ERC20,89,True,52143.0,Success
+ERC20,90,True,52143.0,Success
+ERC20,91,True,52143.0,Success
+ERC20,92,True,52143.0,Success
+ERC20,93,True,52143.0,Success
+ERC20,94,True,52143.0,Success
+ERC20,95,True,52143.0,Success
+ERC20,96,True,52143.0,Success
+ERC20,97,True,52143.0,Success
+ERC20,98,True,52143.0,Success
+ERC20,99,True,52143.0,Success
+ERC20,100,True,52143.0,Success
+ERC20,101,True,52143.0,Success
+ERC20,102,True,52143.0,Success
+ERC20,103,True,52143.0,Success
+ERC20,104,True,52143.0,Success
+ERC20,105,True,52143.0,Success
+ERC20,106,True,52143.0,Success
+ERC20,107,True,52143.0,Success
+ERC20,108,True,52143.0,Success
+ERC20,109,True,52143.0,Success
+ERC20,110,True,52143.0,Success
+ERC20,111,True,52143.0,Success
+ERC20,112,True,52143.0,Success
+ERC20,113,True,52143.0,Success
+ERC20,114,True,52143.0,Success
+ERC20,115,True,52143.0,Success
+ERC20,116,True,52143.0,Success
+ERC20,117,True,52143.0,Success
+ERC20,118,True,52143.0,Success
+ERC20,119,True,52143.0,Success
+ERC20,120,True,52143.0,Success
+ERC20,121,True,52143.0,Success
+ERC20,122,True,52143.0,Success
+ERC20,123,True,52143.0,Success
+ERC20,124,True,52143.0,Success
+ERC20,125,True,52143.0,Success
+ERC20,126,True,52143.0,Success
+ERC20,127,True,52143.0,Success
+ERC20,128,True,52143.0,Success
+ERC20,129,True,52143.0,Success
+ERC20,130,True,52143.0,Success
+ERC20,131,True,52143.0,Success
+ERC20,132,True,52143.0,Success
+ERC20,133,True,52143.0,Success
+ERC20,134,True,52143.0,Success
+ERC20,135,True,52143.0,Success
+ERC20,136,True,52143.0,Success
+ERC20,137,True,52143.0,Success
+ERC20,138,True,52143.0,Success
+ERC20,139,True,52143.0,Success
+ERC20,140,True,52143.0,Success
+ERC20,141,True,52143.0,Success
+ERC20,142,True,52143.0,Success
+ERC20,143,True,52143.0,Success
+ERC20,144,True,52143.0,Success
+ERC20,145,True,52143.0,Success
+ERC20,146,True,52143.0,Success
+ERC20,147,True,52143.0,Success
+ERC20,148,True,52143.0,Success
+ERC20,149,True,52143.0,Success
+ERC20,150,True,52143.0,Success
+ERC20,151,True,52143.0,Success
+ERC20,152,True,52143.0,Success
+ERC20,153,True,52143.0,Success
+ERC20,154,True,52143.0,Success
+ERC20,155,True,52143.0,Success
+ERC20,156,True,52143.0,Success
+ERC20,157,True,52143.0,Success
+ERC20,158,True,52143.0,Success
+ERC20,159,True,52143.0,Success
+ERC20,160,True,52143.0,Success
+ERC20,161,True,52143.0,Success
+ERC20,162,True,52143.0,Success
+ERC20,163,True,52143.0,Success
+ERC20,164,True,52143.0,Success
+ERC20,165,True,52143.0,Success
+ERC20,166,True,52143.0,Success
+ERC20,167,True,52143.0,Success
+ERC20,168,True,52143.0,Success
+ERC20,169,True,52143.0,Success
+ERC20,170,True,52143.0,Success
+ERC20,171,True,52143.0,Success
+ERC20,172,True,52143.0,Success
+ERC20,173,True,52143.0,Success
+ERC20,174,True,52143.0,Success
+ERC20,175,True,52143.0,Success
+ERC20,176,True,52143.0,Success
+ERC20,177,True,52143.0,Success
+ERC20,178,True,52143.0,Success
+ERC20,179,True,52143.0,Success
+ERC20,180,True,52143.0,Success
+ERC20,181,True,52143.0,Success
+ERC20,182,True,52143.0,Success
+ERC20,183,True,52143.0,Success
+ERC20,184,True,52143.0,Success
+ERC20,185,True,52143.0,Success
+ERC20,186,True,52143.0,Success
+ERC20,187,True,52143.0,Success
+ERC20,188,True,52143.0,Success
+ERC20,189,True,52143.0,Success
+ERC20,190,True,52143.0,Success
+ERC20,191,True,52143.0,Success
+ERC20,192,True,52143.0,Success
+ERC20,193,True,52143.0,Success
+ERC20,194,True,52143.0,Success
+ERC20,195,True,52143.0,Success
+ERC20,196,True,52143.0,Success
+ERC20,197,True,52143.0,Success
+ERC20,198,True,52143.0,Success
+ERC20,199,True,52143.0,Success
+ERC20,200,True,52143.0,Success
+ERC20,201,True,52143.0,Success
+ERC20,202,True,52143.0,Success
+ERC20,203,True,52143.0,Success
+ERC20,204,True,52143.0,Success
+ERC20,205,True,52143.0,Success
+ERC20,206,True,52143.0,Success
+ERC20,207,True,52143.0,Success
+ERC20,208,True,52143.0,Success
+ERC20,209,True,52143.0,Success
+ERC20,210,True,52143.0,Success
+ERC20,211,True,52143.0,Success
+ERC20,212,True,52143.0,Success
+ERC20,213,True,52143.0,Success
+ERC20,214,True,52143.0,Success
+ERC20,215,True,52143.0,Success
+ERC20,216,True,52143.0,Success
+ERC20,217,True,52143.0,Success
+ERC20,218,True,52143.0,Success
+ERC20,219,True,52143.0,Success
+ERC20,220,True,52143.0,Success
+ERC20,221,True,52143.0,Success
+ERC20,222,True,52143.0,Success
+ERC20,223,True,52143.0,Success
+ERC20,224,True,52143.0,Success
+ERC20,225,True,52143.0,Success
+ERC20,226,True,52143.0,Success
+ERC20,227,True,52143.0,Success
+ERC20,228,True,52143.0,Success
+ERC20,229,True,52143.0,Success
+ERC20,230,True,52143.0,Success
+ERC20,231,True,52143.0,Success
+ERC20,232,True,52143.0,Success
+ERC20,233,True,52143.0,Success
+ERC20,234,True,52143.0,Success
+ERC20,235,True,52143.0,Success
+ERC20,236,True,52143.0,Success
+ERC20,237,True,52143.0,Success
+ERC20,238,True,52143.0,Success
+ERC20,239,True,52143.0,Success
+ERC20,240,True,52143.0,Success
+ERC20,241,True,52143.0,Success
+ERC20,242,True,52143.0,Success
+ERC20,243,True,52143.0,Success
+ERC20,244,True,52143.0,Success
+ERC20,245,True,52143.0,Success
+ERC20,246,True,52143.0,Success
+ERC20,247,True,52143.0,Success
+ERC20,248,True,52143.0,Success
+ERC20,249,True,52143.0,Success
+ERC20,250,True,52143.0,Success
+ERC20,251,True,52143.0,Success
+ERC20,252,True,52143.0,Success
+ERC20,253,True,52143.0,Success
+ERC20,254,True,52143.0,Success
+ERC20,255,True,52143.0,Success
+ERC20,256,True,52143.0,Success
+ERC20,257,True,52143.0,Success
+ERC20,258,True,52143.0,Success
+ERC20,259,True,52143.0,Success
+ERC20,260,True,52143.0,Success
+ERC20,261,True,52143.0,Success
+ERC20,262,True,52143.0,Success
+ERC20,263,True,52143.0,Success
+ERC20,264,True,52143.0,Success
+ERC20,265,True,52143.0,Success
+ERC20,266,True,52143.0,Success
+ERC20,267,True,52143.0,Success
+ERC20,268,True,52143.0,Success
+ERC20,269,True,52143.0,Success
+ERC20,270,True,52143.0,Success
+ERC20,271,True,52143.0,Success
+ERC20,272,True,52143.0,Success
+ERC20,273,True,52143.0,Success
+ERC20,274,True,52143.0,Success
+ERC20,275,True,52143.0,Success
+ERC20,276,True,52143.0,Success
+ERC20,277,True,52143.0,Success
+ERC20,278,True,52143.0,Success
+ERC20,279,True,52143.0,Success
+ERC20,280,True,52143.0,Success
+ERC20,281,True,52143.0,Success
+ERC20,282,True,52143.0,Success
+ERC20,283,True,52143.0,Success
+ERC20,284,True,52143.0,Success
+ERC20,285,True,52143.0,Success
+ERC20,286,True,52143.0,Success
+ERC20,287,True,52143.0,Success
+ERC20,288,True,52143.0,Success
+ERC20,289,True,52143.0,Success
+ERC20,290,True,52143.0,Success
+ERC20,291,True,52143.0,Success
+ERC20,292,True,52143.0,Success
+ERC20,293,True,52143.0,Success
+ERC20,294,True,52143.0,Success
+ERC20,295,True,52143.0,Success
+ERC20,296,True,52143.0,Success
+ERC20,297,True,52143.0,Success
+ERC20,298,True,52143.0,Success
+ERC20,299,True,52143.0,Success
+ERC20,300,True,52143.0,Success
+ERC20,301,True,52143.0,Success
+ERC20,302,True,52143.0,Success
+ERC20,303,True,52143.0,Success
+ERC20,304,True,52143.0,Success
+ERC20,305,True,52143.0,Success
+ERC20,306,True,52143.0,Success
+ERC20,307,True,52143.0,Success
+ERC20,308,True,52143.0,Success
+ERC20,309,True,52143.0,Success
+ERC20,310,True,52143.0,Success
+ERC20,311,True,52143.0,Success
+ERC20,312,True,52143.0,Success
+ERC20,313,True,52143.0,Success
+ERC20,314,True,52143.0,Success
+ERC20,315,True,52143.0,Success
+ERC20,316,True,52143.0,Success
+ERC20,317,True,52143.0,Success
+ERC20,318,True,52143.0,Success
+ERC20,319,True,52143.0,Success
+ERC20,320,True,52143.0,Success
+ERC20,321,True,52143.0,Success
+ERC20,322,True,52143.0,Success
+ERC20,323,True,52143.0,Success
+ERC20,324,True,52143.0,Success
+ERC20,325,True,52143.0,Success
+ERC20,326,True,52143.0,Success
+ERC20,327,True,52143.0,Success
+ERC20,328,True,52143.0,Success
+ERC20,329,True,52143.0,Success
+ERC20,330,True,52143.0,Success
+ERC20,331,True,52143.0,Success
+ERC20,332,True,52143.0,Success
+ERC20,333,True,52143.0,Success
+ERC20,334,True,52143.0,Success
+ERC20,335,True,52143.0,Success
+ERC20,336,True,52143.0,Success
+ERC20,337,True,52143.0,Success
+ERC20,338,True,52143.0,Success
+ERC20,339,True,52143.0,Success
+ERC20,340,True,52143.0,Success
+ERC20,341,True,52143.0,Success
+ERC20,342,True,52143.0,Success
+ERC20,343,True,52143.0,Success
+ERC20,344,True,52143.0,Success
+ERC20,345,True,52143.0,Success
+ERC20,346,True,52143.0,Success
+ERC20,347,True,52143.0,Success
+ERC20,348,True,52143.0,Success
+ERC20,349,True,52143.0,Success
+ERC20,350,True,52143.0,Success
+ERC20,351,True,52143.0,Success
+ERC20,352,True,52143.0,Success
+ERC20,353,True,52143.0,Success
+ERC20,354,True,52143.0,Success
+ERC20,355,True,52143.0,Success
+ERC20,356,True,52143.0,Success
+ERC20,357,True,52143.0,Success
+ERC20,358,True,52143.0,Success
+ERC20,359,True,52143.0,Success
+ERC20,360,True,52143.0,Success
+ERC20,361,True,52143.0,Success
+ERC20,362,True,52143.0,Success
+ERC20,363,True,52143.0,Success
+ERC20,364,True,52143.0,Success
+ERC20,365,True,52143.0,Success
+ERC20,366,True,52143.0,Success
+ERC20,367,True,52143.0,Success
+ERC20,368,True,52143.0,Success
+ERC20,369,True,52143.0,Success
+ERC20,370,True,52143.0,Success
+ERC20,371,True,52143.0,Success
+ERC20,372,True,52143.0,Success
+ERC20,373,True,52143.0,Success
+ERC20,374,True,52143.0,Success
+ERC20,375,True,52143.0,Success
+ERC20,376,True,52143.0,Success
+ERC20,377,True,52143.0,Success
+ERC20,378,True,52143.0,Success
+ERC20,379,True,52143.0,Success
+ERC20,380,True,52143.0,Success
+ERC20,381,True,52143.0,Success
+ERC20,382,True,52143.0,Success
+ERC20,383,True,52143.0,Success
+ERC20,384,True,52143.0,Success
+ERC20,385,True,52143.0,Success
+ERC20,386,True,52143.0,Success
+ERC20,387,True,52143.0,Success
+ERC20,388,True,52143.0,Success
+ERC20,389,True,52143.0,Success
+ERC20,390,True,52143.0,Success
+ERC20,391,True,52143.0,Success
+ERC20,392,True,52143.0,Success
+ERC20,393,True,52143.0,Success
+ERC20,394,True,52143.0,Success
+ERC20,395,True,52143.0,Success
+ERC20,396,True,52143.0,Success
+ERC20,397,True,52143.0,Success
+ERC20,398,True,52143.0,Success
+ERC20,399,True,52143.0,Success
+ERC20,400,True,52143.0,Success
+ERC20,401,True,52143.0,Success
+ERC20,402,True,52143.0,Success
+ERC20,403,True,52143.0,Success
+ERC20,404,True,52143.0,Success
+ERC20,405,True,52143.0,Success
+ERC20,406,True,52143.0,Success
+ERC20,407,True,52143.0,Success
+ERC20,408,True,52143.0,Success
+ERC20,409,True,52143.0,Success
+ERC20,410,True,52143.0,Success
+ERC20,411,True,52143.0,Success
+ERC20,412,True,52143.0,Success
+ERC20,413,True,52143.0,Success
+ERC20,414,True,52143.0,Success
+ERC20,415,True,52143.0,Success
+ERC20,416,True,52143.0,Success
+ERC20,417,True,52143.0,Success
+ERC20,418,True,52143.0,Success
+ERC20,419,True,52143.0,Success
+ERC20,420,True,52143.0,Success
+ERC20,421,True,52143.0,Success
+ERC20,422,True,52143.0,Success
+ERC20,423,True,52143.0,Success
+ERC20,424,True,52143.0,Success
+ERC20,425,True,52143.0,Success
+ERC20,426,True,52143.0,Success
+ERC20,427,True,52143.0,Success
+ERC20,428,True,52143.0,Success
+ERC20,429,True,52143.0,Success
+ERC20,430,True,52143.0,Success
+ERC20,431,True,52143.0,Success
+ERC20,432,True,52143.0,Success
+ERC20,433,True,52143.0,Success
+ERC20,434,True,52143.0,Success
+ERC20,435,True,52143.0,Success
+ERC20,436,True,52143.0,Success
+ERC20,437,True,52143.0,Success
+ERC20,438,True,52143.0,Success
+ERC20,439,True,52143.0,Success
+ERC20,440,True,52143.0,Success
+ERC20,441,True,52143.0,Success
+ERC20,442,True,52143.0,Success
+ERC20,443,True,52143.0,Success
+ERC20,444,True,52143.0,Success
+ERC20,445,True,52143.0,Success
+ERC20,446,True,52143.0,Success
+ERC20,447,True,52143.0,Success
+ERC20,448,True,52143.0,Success
+ERC20,449,True,52143.0,Success
+ERC20,450,True,52143.0,Success
+ERC20,451,True,52143.0,Success
+ERC20,452,True,52143.0,Success
+ERC20,453,True,52143.0,Success
+ERC20,454,True,52143.0,Success
+ERC20,455,True,52143.0,Success
+ERC20,456,True,52143.0,Success
+ERC20,457,True,52143.0,Success
+ERC20,458,True,52143.0,Success
+ERC20,459,True,52143.0,Success
+ERC20,460,True,52143.0,Success
+ERC20,461,True,52143.0,Success
+ERC20,462,True,52143.0,Success
+ERC20,463,True,52143.0,Success
+ERC20,464,True,52143.0,Success
+ERC20,465,True,52143.0,Success
+ERC20,466,True,52143.0,Success
+ERC20,467,True,52143.0,Success
+ERC20,468,True,52143.0,Success
+ERC20,469,True,52143.0,Success
+ERC20,470,True,52143.0,Success
+ERC20,471,True,52143.0,Success
+ERC20,472,True,52143.0,Success
+ERC20,473,True,52143.0,Success
+ERC20,474,True,52143.0,Success
+ERC20,475,True,52143.0,Success
+ERC20,476,True,52143.0,Success
+ERC20,477,True,52143.0,Success
+ERC20,478,True,52143.0,Success
+ERC20,479,True,52143.0,Success
+ERC20,480,True,52143.0,Success
+ERC20,481,True,52143.0,Success
+ERC20,482,True,52143.0,Success
+ERC20,483,True,52143.0,Success
+ERC20,484,True,52143.0,Success
+ERC20,485,True,52143.0,Success
+ERC20,486,True,52143.0,Success
+ERC20,487,True,52143.0,Success
+ERC20,488,True,52143.0,Success
+ERC20,489,True,52143.0,Success
+ERC20,490,True,52143.0,Success
+ERC20,491,True,52143.0,Success
+ERC20,492,True,52143.0,Success
+ERC20,493,True,52143.0,Success
+ERC20,494,True,52143.0,Success
+ERC20,495,True,52143.0,Success
+ERC20,496,True,52143.0,Success
+ERC20,497,True,52143.0,Success
+ERC20,498,True,52143.0,Success
+ERC20,499,True,52143.0,Success
+ERC20,500,True,52143.0,Success
+ERC20,501,True,52143.0,Success
+ERC20,502,True,52143.0,Success
+ERC20,503,True,52143.0,Success
+ERC20,504,True,52143.0,Success
+ERC20,505,True,52143.0,Success
+ERC20,506,True,52143.0,Success
+ERC20,507,True,52143.0,Success
+ERC20,508,True,52143.0,Success
+ERC20,509,True,52143.0,Success
+ERC20,510,True,52143.0,Success
+ERC20,511,True,52143.0,Success
+ERC20,512,True,52143.0,Success
+ERC20,513,True,52143.0,Success
+ERC20,514,True,52143.0,Success
+ERC20,515,True,52143.0,Success
+ERC20,516,True,52143.0,Success
+ERC20,517,True,52143.0,Success
+ERC20,518,True,52143.0,Success
+ERC20,519,True,52143.0,Success
+ERC20,520,True,52143.0,Success
+ERC20,521,True,52143.0,Success
+ERC20,522,True,52143.0,Success
+ERC20,523,True,52143.0,Success
+ERC20,524,True,52143.0,Success
+ERC20,525,True,52143.0,Success
+ERC20,526,True,52143.0,Success
+ERC20,527,True,52143.0,Success
+ERC20,528,True,52143.0,Success
+ERC20,529,True,52143.0,Success
+ERC20,530,True,52143.0,Success
+ERC20,531,True,52143.0,Success
+ERC20,532,True,52143.0,Success
+ERC20,533,True,52143.0,Success
+ERC20,534,True,52143.0,Success
+ERC20,535,True,52143.0,Success
+ERC20,536,True,52143.0,Success
+ERC20,537,True,52143.0,Success
+ERC20,538,True,52143.0,Success
+ERC20,539,True,52143.0,Success
+ERC20,540,True,52143.0,Success
+ERC20,541,True,52143.0,Success
+ERC20,542,True,52143.0,Success
+ERC20,543,True,52143.0,Success
+ERC20,544,True,52143.0,Success
+ERC20,545,True,52143.0,Success
+ERC20,546,True,52143.0,Success
+ERC20,547,True,52143.0,Success
+ERC20,548,True,52143.0,Success
+ERC20,549,True,52143.0,Success
+ERC20,550,True,52143.0,Success
+ERC20,551,True,52143.0,Success
+ERC20,552,True,52143.0,Success
+ERC20,553,True,52143.0,Success
+ERC20,554,True,52143.0,Success
+ERC20,555,True,52143.0,Success
+ERC20,556,True,52143.0,Success
+ERC20,557,True,52143.0,Success
+ERC20,558,True,52143.0,Success
+ERC20,559,True,52143.0,Success
+ERC20,560,True,52143.0,Success
+ERC20,561,True,52143.0,Success
+ERC20,562,True,52143.0,Success
+ERC20,563,True,52143.0,Success
+ERC20,564,True,52143.0,Success
+ERC20,565,True,52143.0,Success
+ERC20,566,True,52143.0,Success
+ERC20,567,True,52143.0,Success
+ERC20,568,True,52143.0,Success
+ERC20,569,True,52143.0,Success
+ERC20,570,True,52143.0,Success
+ERC20,571,True,52143.0,Success
+ERC20,572,True,52143.0,Success
+ERC20,573,True,52143.0,Success
+ERC20,574,True,52143.0,Success
+ERC20,575,True,52143.0,Success
+ERC20,576,True,52143.0,Success
+ERC20,577,True,52143.0,Success
+ERC20,578,True,52143.0,Success
+ERC20,579,True,52143.0,Success
+ERC20,580,True,52143.0,Success
+ERC20,581,True,52143.0,Success
+ERC20,582,True,52143.0,Success
+ERC20,583,True,52143.0,Success
+ERC20,584,True,52143.0,Success
+ERC20,585,True,52143.0,Success
+ERC20,586,True,52143.0,Success
+ERC20,587,True,52143.0,Success
+ERC20,588,True,52143.0,Success
+ERC20,589,True,52143.0,Success
+ERC20,590,True,52143.0,Success
+ERC20,591,True,52143.0,Success
+ERC20,592,True,52143.0,Success
+ERC20,593,True,52143.0,Success
+ERC20,594,True,52143.0,Success
+ERC20,595,True,52143.0,Success
+ERC20,596,True,52143.0,Success
+ERC20,597,True,52143.0,Success
+ERC20,598,True,52143.0,Success
+ERC20,599,True,52143.0,Success
+ERC20,600,True,52143.0,Success
+ERC20,601,True,52143.0,Success
+ERC20,602,True,52143.0,Success
+ERC20,603,True,52143.0,Success
+ERC20,604,True,52143.0,Success
+ERC20,605,True,52143.0,Success
+ERC20,606,True,52143.0,Success
+ERC20,607,True,52143.0,Success
+ERC20,608,True,52143.0,Success
+ERC20,609,True,52143.0,Success
+ERC20,610,True,52143.0,Success
+ERC20,611,True,52143.0,Success
+ERC20,612,True,52143.0,Success
+ERC20,613,True,52143.0,Success
+ERC20,614,True,52143.0,Success
+ERC20,615,True,52143.0,Success
+ERC20,616,True,52143.0,Success
+ERC20,617,True,52143.0,Success
+ERC20,618,True,52143.0,Success
+ERC20,619,True,52143.0,Success
+ERC20,620,True,52143.0,Success
+ERC20,621,True,52143.0,Success
+ERC20,622,True,52143.0,Success
+ERC20,623,True,52143.0,Success
+ERC20,624,True,52143.0,Success
+ERC20,625,True,52143.0,Success
+ERC20,626,True,52143.0,Success
+ERC20,627,True,52143.0,Success
+ERC20,628,True,52143.0,Success
+ERC20,629,True,52143.0,Success
+ERC20,630,True,52143.0,Success
+ERC20,631,True,52143.0,Success
+ERC20,632,True,52143.0,Success
+ERC20,633,True,52143.0,Success
+ERC20,634,True,52143.0,Success
+ERC20,635,True,52143.0,Success
+ERC20,636,True,52143.0,Success
+ERC20,637,True,52143.0,Success
+ERC20,638,True,52143.0,Success
+ERC20,639,True,52143.0,Success
+ERC20,640,True,52143.0,Success
+ERC20,641,True,52143.0,Success
+ERC20,642,True,52143.0,Success
+ERC20,643,True,52143.0,Success
+ERC20,644,True,52143.0,Success
+ERC20,645,True,52143.0,Success
+ERC20,646,True,52143.0,Success
+ERC20,647,True,52143.0,Success
+ERC20,648,True,52143.0,Success
+ERC20,649,True,52143.0,Success
+ERC20,650,True,52143.0,Success
+ERC20,651,True,52143.0,Success
+ERC20,652,True,52143.0,Success
+ERC20,653,True,52143.0,Success
+ERC20,654,True,52143.0,Success
+ERC20,655,True,52143.0,Success
+ERC20,656,True,52143.0,Success
+ERC20,657,True,52143.0,Success
+ERC20,658,True,52143.0,Success
+ERC20,659,True,52143.0,Success
+ERC20,660,True,52143.0,Success
+ERC20,661,True,52143.0,Success
+ERC20,662,True,52143.0,Success
+ERC20,663,True,52143.0,Success
+ERC20,664,True,52143.0,Success
+ERC20,665,True,52143.0,Success
+ERC20,666,True,52143.0,Success
+ERC20,667,True,52143.0,Success
+ERC20,668,True,52143.0,Success
+ERC20,669,True,52143.0,Success
+ERC20,670,True,52143.0,Success
+ERC20,671,True,52143.0,Success
+ERC20,672,True,52143.0,Success
+ERC20,673,True,52143.0,Success
+ERC20,674,True,52143.0,Success
+ERC20,675,True,52143.0,Success
+ERC20,676,True,52143.0,Success
+ERC20,677,True,52143.0,Success
+ERC20,678,True,52143.0,Success
+ERC20,679,True,52143.0,Success
+ERC20,680,True,52143.0,Success
+ERC20,681,True,52143.0,Success
+ERC20,682,True,52143.0,Success
+ERC20,683,True,52143.0,Success
+ERC20,684,True,52143.0,Success
+ERC20,685,True,52143.0,Success
+ERC20,686,True,52143.0,Success
+ERC20,687,True,52143.0,Success
+ERC20,688,True,52143.0,Success
+ERC20,689,True,52143.0,Success
+ERC20,690,True,52143.0,Success
+ERC20,691,True,52143.0,Success
+ERC20,692,True,52143.0,Success
+ERC20,693,True,52143.0,Success
+ERC20,694,True,52143.0,Success
+ERC20,695,True,52143.0,Success
+ERC20,696,True,52143.0,Success
+ERC20,697,True,52143.0,Success
+ERC20,698,True,52143.0,Success
+ERC20,699,True,52143.0,Success
+ERC20,700,True,52143.0,Success
+ERC20,701,True,52143.0,Success
+ERC20,702,True,52143.0,Success
+ERC20,703,True,52143.0,Success
+ERC20,704,True,52143.0,Success
+ERC20,705,True,52143.0,Success
+ERC20,706,True,52143.0,Success
+ERC20,707,True,52143.0,Success
+ERC20,708,True,52143.0,Success
+ERC20,709,True,52143.0,Success
+ERC20,710,True,52143.0,Success
+ERC20,711,True,52143.0,Success
+ERC20,712,True,52143.0,Success
+ERC20,713,True,52143.0,Success
+ERC20,714,True,52143.0,Success
+ERC20,715,True,52143.0,Success
+ERC20,716,True,52143.0,Success
+ERC20,717,True,52143.0,Success
+ERC20,718,True,52143.0,Success
+ERC20,719,True,52143.0,Success
+ERC20,720,True,52143.0,Success
+ERC20,721,True,52143.0,Success
+ERC20,722,True,52143.0,Success
+ERC20,723,True,52143.0,Success
+ERC20,724,True,52143.0,Success
+ERC20,725,True,52143.0,Success
+ERC20,726,True,52143.0,Success
+ERC20,727,True,52143.0,Success
+ERC20,728,True,52143.0,Success
+ERC20,729,True,52143.0,Success
+ERC20,730,True,52143.0,Success
+ERC20,731,True,52143.0,Success
+ERC20,732,True,52143.0,Success
+ERC20,733,True,52143.0,Success
+ERC20,734,True,52143.0,Success
+ERC20,735,True,52143.0,Success
+ERC20,736,True,52143.0,Success
+ERC20,737,True,52143.0,Success
+ERC20,738,True,52143.0,Success
+ERC20,739,True,52143.0,Success
+ERC20,740,True,52143.0,Success
+ERC20,741,True,52143.0,Success
+ERC20,742,True,52143.0,Success
+ERC20,743,True,52143.0,Success
+ERC20,744,True,52143.0,Success
+ERC20,745,True,52143.0,Success
+ERC20,746,True,52143.0,Success
+ERC20,747,True,52143.0,Success
+ERC20,748,True,52143.0,Success
+ERC20,749,True,52143.0,Success
+ERC20,750,True,52143.0,Success
+ERC20,751,True,52143.0,Success
+ERC20,752,True,52143.0,Success
+ERC20,753,True,52143.0,Success
+ERC20,754,True,52143.0,Success
+ERC20,755,True,52143.0,Success
+ERC20,756,True,52143.0,Success
+ERC20,757,True,52143.0,Success
+ERC20,758,True,52143.0,Success
+ERC20,759,True,52143.0,Success
+ERC20,760,True,52143.0,Success
+ERC20,761,True,52143.0,Success
+ERC20,762,True,52143.0,Success
+ERC20,763,True,52143.0,Success
+ERC20,764,True,52143.0,Success
+ERC20,765,True,52143.0,Success
+ERC20,766,True,52143.0,Success
+ERC20,767,True,52143.0,Success
+ERC20,768,True,52143.0,Success
+ERC20,769,True,52143.0,Success
+ERC20,770,True,52143.0,Success
+ERC20,771,True,52143.0,Success
+ERC20,772,True,52143.0,Success
+ERC20,773,True,52143.0,Success
+ERC20,774,True,52143.0,Success
+ERC20,775,True,52143.0,Success
+ERC20,776,True,52143.0,Success
+ERC20,777,True,52143.0,Success
+ERC20,778,True,52143.0,Success
+ERC20,779,True,52143.0,Success
+ERC20,780,True,52143.0,Success
+ERC20,781,True,52143.0,Success
+ERC20,782,True,52143.0,Success
+ERC20,783,True,52143.0,Success
+ERC20,784,True,52143.0,Success
+ERC20,785,True,52143.0,Success
+ERC20,786,True,52143.0,Success
+ERC20,787,True,52143.0,Success
+ERC20,788,True,52143.0,Success
+ERC20,789,True,52143.0,Success
+ERC20,790,True,52143.0,Success
+ERC20,791,True,52143.0,Success
+ERC20,792,True,52143.0,Success
+ERC20,793,True,52143.0,Success
+ERC20,794,True,52143.0,Success
+ERC20,795,True,52143.0,Success
+ERC20,796,True,52143.0,Success
+ERC20,797,True,52143.0,Success
+ERC20,798,True,52143.0,Success
+ERC20,799,True,52143.0,Success
+ERC20,800,True,52143.0,Success
+ERC20,801,True,52143.0,Success
+ERC20,802,True,52143.0,Success
+ERC20,803,True,52143.0,Success
+ERC20,804,True,52143.0,Success
+ERC20,805,True,52143.0,Success
+ERC20,806,True,52143.0,Success
+ERC20,807,True,52143.0,Success
+ERC20,808,True,52143.0,Success
+ERC20,809,True,52143.0,Success
+ERC20,810,True,52143.0,Success
+ERC20,811,True,52143.0,Success
+ERC20,812,True,52143.0,Success
+ERC20,813,True,52143.0,Success
+ERC20,814,True,52143.0,Success
+ERC20,815,True,52143.0,Success
+ERC20,816,True,52143.0,Success
+ERC20,817,True,52143.0,Success
+ERC20,818,True,52143.0,Success
+ERC20,819,True,52143.0,Success
+ERC20,820,True,52143.0,Success
+ERC20,821,True,52143.0,Success
+ERC20,822,True,52143.0,Success
+ERC20,823,True,52143.0,Success
+ERC20,824,True,52143.0,Success
+ERC20,825,True,52143.0,Success
+ERC20,826,True,52143.0,Success
+ERC20,827,True,52143.0,Success
+ERC20,828,True,52143.0,Success
+ERC20,829,True,52143.0,Success
+ERC20,830,True,52143.0,Success
+ERC20,831,True,52143.0,Success
+ERC20,832,True,52143.0,Success
+ERC20,833,True,52143.0,Success
+ERC20,834,True,52143.0,Success
+ERC20,835,True,52143.0,Success
+ERC20,836,True,52143.0,Success
+ERC20,837,True,52143.0,Success
+ERC20,838,True,52143.0,Success
+ERC20,839,True,52143.0,Success
+ERC20,840,True,52143.0,Success
+ERC20,841,True,52143.0,Success
+ERC20,842,True,52143.0,Success
+ERC20,843,True,52143.0,Success
+ERC20,844,True,52143.0,Success
+ERC20,845,True,52143.0,Success
+ERC20,846,True,52143.0,Success
+ERC20,847,True,52143.0,Success
+ERC20,848,True,52143.0,Success
+ERC20,849,True,52143.0,Success
+ERC20,850,True,52143.0,Success
+ERC20,851,True,52143.0,Success
+ERC20,852,True,52143.0,Success
+ERC20,853,True,52143.0,Success
+ERC20,854,True,52143.0,Success
+ERC20,855,True,52143.0,Success
+ERC20,856,True,52143.0,Success
+ERC20,857,True,52143.0,Success
+ERC20,858,True,52143.0,Success
+ERC20,859,True,52143.0,Success
+ERC20,860,True,52143.0,Success
+ERC20,861,True,52143.0,Success
+ERC20,862,True,52143.0,Success
+ERC20,863,True,52143.0,Success
+ERC20,864,True,52143.0,Success
+ERC20,865,True,52143.0,Success
+ERC20,866,True,52143.0,Success
+ERC20,867,True,52143.0,Success
+ERC20,868,True,52143.0,Success
+ERC20,869,True,52143.0,Success
+ERC20,870,True,52143.0,Success
+ERC20,871,True,52143.0,Success
+ERC20,872,True,52143.0,Success
+ERC20,873,True,52143.0,Success
+ERC20,874,True,52143.0,Success
+ERC20,875,True,52143.0,Success
+ERC20,876,True,52143.0,Success
+ERC20,877,True,52143.0,Success
+ERC20,878,True,52143.0,Success
+ERC20,879,True,52143.0,Success
+ERC20,880,True,52143.0,Success
+ERC20,881,True,52143.0,Success
+ERC20,882,True,52143.0,Success
+ERC20,883,True,52143.0,Success
+ERC20,884,True,52143.0,Success
+ERC20,885,True,52143.0,Success
+ERC20,886,True,52143.0,Success
+ERC20,887,True,52143.0,Success
+ERC20,888,True,52143.0,Success
+ERC20,889,True,52143.0,Success
+ERC20,890,True,52143.0,Success
+ERC20,891,True,52143.0,Success
+ERC20,892,True,52143.0,Success
+ERC20,893,True,52143.0,Success
+ERC20,894,True,52143.0,Success
+ERC20,895,True,52143.0,Success
+ERC20,896,True,52143.0,Success
+ERC20,897,True,52143.0,Success
+ERC20,898,True,52143.0,Success
+ERC20,899,True,52143.0,Success
+ERC20,900,True,52143.0,Success
+ERC20,901,True,52143.0,Success
+ERC20,902,True,52143.0,Success
+ERC20,903,True,52143.0,Success
+ERC20,904,True,52143.0,Success
+ERC20,905,True,52143.0,Success
+ERC20,906,True,52143.0,Success
+ERC20,907,True,52143.0,Success
+ERC20,908,True,52143.0,Success
+ERC20,909,True,52143.0,Success
+ERC20,910,True,52143.0,Success
+ERC20,911,True,52143.0,Success
+ERC20,912,True,52143.0,Success
+ERC20,913,True,52143.0,Success
+ERC20,914,True,52143.0,Success
+ERC20,915,True,52143.0,Success
+ERC20,916,True,52143.0,Success
+ERC20,917,True,52143.0,Success
+ERC20,918,True,52143.0,Success
+ERC20,919,True,52143.0,Success
+ERC20,920,True,52143.0,Success
+ERC20,921,True,52143.0,Success
+ERC20,922,True,52143.0,Success
+ERC20,923,True,52143.0,Success
+ERC20,924,True,52143.0,Success
+ERC20,925,True,52143.0,Success
+ERC20,926,True,52143.0,Success
+ERC20,927,True,52143.0,Success
+ERC20,928,True,52143.0,Success
+ERC20,929,True,52143.0,Success
+ERC20,930,True,52143.0,Success
+ERC20,931,True,52143.0,Success
+ERC20,932,True,52143.0,Success
+ERC20,933,True,52143.0,Success
+ERC20,934,True,52143.0,Success
+ERC20,935,True,52143.0,Success
+ERC20,936,True,52143.0,Success
+ERC20,937,True,52143.0,Success
+ERC20,938,True,52143.0,Success
+ERC20,939,True,52143.0,Success
+ERC20,940,True,52143.0,Success
+ERC20,941,True,52143.0,Success
+ERC20,942,True,52143.0,Success
+ERC20,943,True,52143.0,Success
+ERC20,944,True,52143.0,Success
+ERC20,945,True,52143.0,Success
+ERC20,946,True,52143.0,Success
+ERC20,947,True,52143.0,Success
+ERC20,948,True,52143.0,Success
+ERC20,949,True,52143.0,Success
+ERC20,950,True,52143.0,Success
+ERC20,951,True,52143.0,Success
+ERC20,952,True,52143.0,Success
+ERC20,953,True,52143.0,Success
+ERC20,954,True,52143.0,Success
+ERC20,955,True,52143.0,Success
+ERC20,956,True,52143.0,Success
+ERC20,957,True,52143.0,Success
+ERC20,958,True,52143.0,Success
+ERC20,959,True,52143.0,Success
+ERC20,960,True,52143.0,Success
+ERC20,961,True,52143.0,Success
+ERC20,962,True,52143.0,Success
+ERC20,963,True,52143.0,Success
+ERC20,964,True,52143.0,Success
+ERC20,965,True,52143.0,Success
+ERC20,966,True,52143.0,Success
+ERC20,967,True,52143.0,Success
+ERC20,968,True,52143.0,Success
+ERC20,969,True,52143.0,Success
+ERC20,970,True,52143.0,Success
+ERC20,971,True,52143.0,Success
+ERC20,972,True,52143.0,Success
+ERC20,973,True,52143.0,Success
+ERC20,974,True,52143.0,Success
+ERC20,975,True,52143.0,Success
+ERC20,976,True,52143.0,Success
+ERC20,977,True,52143.0,Success
+ERC20,978,True,52143.0,Success
+ERC20,979,True,52143.0,Success
+ERC20,980,True,52143.0,Success
+ERC20,981,True,52143.0,Success
+ERC20,982,True,52143.0,Success
+ERC20,983,True,52143.0,Success
+ERC20,984,True,52143.0,Success
+ERC20,985,True,52143.0,Success
+ERC20,986,True,52143.0,Success
+ERC20,987,True,52143.0,Success
+ERC20,988,True,52143.0,Success
+ERC20,989,True,52143.0,Success
+ERC20,990,True,52143.0,Success
+ERC20,991,True,52143.0,Success
+ERC20,992,True,52143.0,Success
+ERC20,993,True,52143.0,Success
+ERC20,994,True,52143.0,Success
+ERC20,995,True,52143.0,Success
+ERC20,996,True,52143.0,Success
+ERC20,997,True,52143.0,Success
+ERC20,998,True,52143.0,Success
+ERC20,999,True,52143.0,Success
+ERC1400,0,True,80306.0,Success
+ERC1400,1,True,80306.0,Success
+ERC1400,2,True,80306.0,Success
+ERC1400,3,True,80306.0,Success
+ERC1400,4,True,80306.0,Success
+ERC1400,5,True,80306.0,Success
+ERC1400,6,True,80306.0,Success
+ERC1400,7,True,80306.0,Success
+ERC1400,8,True,80306.0,Success
+ERC1400,9,True,80306.0,Success
+ERC1400,10,True,80306.0,Success
+ERC1400,11,True,80306.0,Success
+ERC1400,12,True,80306.0,Success
+ERC1400,13,True,80306.0,Success
+ERC1400,14,True,80306.0,Success
+ERC1400,15,True,80306.0,Success
+ERC1400,16,True,80306.0,Success
+ERC1400,17,True,80306.0,Success
+ERC1400,18,True,80306.0,Success
+ERC1400,19,True,80306.0,Success
+ERC1400,20,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,21,True,80306.0,Success
+ERC1400,22,True,80306.0,Success
+ERC1400,23,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,24,True,80306.0,Success
+ERC1400,25,True,80306.0,Success
+ERC1400,26,True,80306.0,Success
+ERC1400,27,True,80306.0,Success
+ERC1400,28,True,80306.0,Success
+ERC1400,29,True,80306.0,Success
+ERC1400,30,True,80306.0,Success
+ERC1400,31,True,80306.0,Success
+ERC1400,32,True,80306.0,Success
+ERC1400,33,True,80306.0,Success
+ERC1400,34,True,80306.0,Success
+ERC1400,35,True,80306.0,Success
+ERC1400,36,True,80306.0,Success
+ERC1400,37,True,80306.0,Success
+ERC1400,38,True,80306.0,Success
+ERC1400,39,True,80306.0,Success
+ERC1400,40,True,80306.0,Success
+ERC1400,41,True,80306.0,Success
+ERC1400,42,True,80306.0,Success
+ERC1400,43,True,80306.0,Success
+ERC1400,44,True,80306.0,Success
+ERC1400,45,True,80306.0,Success
+ERC1400,46,True,80306.0,Success
+ERC1400,47,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,48,True,80306.0,Success
+ERC1400,49,True,80306.0,Success
+ERC1400,50,True,80306.0,Success
+ERC1400,51,True,80306.0,Success
+ERC1400,52,True,80306.0,Success
+ERC1400,53,True,80306.0,Success
+ERC1400,54,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,55,True,80306.0,Success
+ERC1400,56,True,80306.0,Success
+ERC1400,57,True,80306.0,Success
+ERC1400,58,True,80306.0,Success
+ERC1400,59,True,80306.0,Success
+ERC1400,60,True,80306.0,Success
+ERC1400,61,True,80306.0,Success
+ERC1400,62,True,80306.0,Success
+ERC1400,63,True,80306.0,Success
+ERC1400,64,True,80306.0,Success
+ERC1400,65,True,80306.0,Success
+ERC1400,66,True,80306.0,Success
+ERC1400,67,True,80306.0,Success
+ERC1400,68,True,80306.0,Success
+ERC1400,69,True,80306.0,Success
+ERC1400,70,True,80306.0,Success
+ERC1400,71,True,80306.0,Success
+ERC1400,72,True,80306.0,Success
+ERC1400,73,True,80306.0,Success
+ERC1400,74,True,80306.0,Success
+ERC1400,75,True,80306.0,Success
+ERC1400,76,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,77,True,80306.0,Success
+ERC1400,78,True,80306.0,Success
+ERC1400,79,True,80306.0,Success
+ERC1400,80,True,80306.0,Success
+ERC1400,81,True,80306.0,Success
+ERC1400,82,True,80306.0,Success
+ERC1400,83,True,80306.0,Success
+ERC1400,84,True,80306.0,Success
+ERC1400,85,True,80306.0,Success
+ERC1400,86,True,80306.0,Success
+ERC1400,87,True,80306.0,Success
+ERC1400,88,True,80306.0,Success
+ERC1400,89,True,80306.0,Success
+ERC1400,90,True,80306.0,Success
+ERC1400,91,True,80306.0,Success
+ERC1400,92,True,80306.0,Success
+ERC1400,93,True,80306.0,Success
+ERC1400,94,True,80306.0,Success
+ERC1400,95,True,80306.0,Success
+ERC1400,96,True,80306.0,Success
+ERC1400,97,True,80306.0,Success
+ERC1400,98,True,80306.0,Success
+ERC1400,99,True,80306.0,Success
+ERC1400,100,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,101,True,80306.0,Success
+ERC1400,102,True,80306.0,Success
+ERC1400,103,True,80306.0,Success
+ERC1400,104,True,80306.0,Success
+ERC1400,105,True,80306.0,Success
+ERC1400,106,True,80306.0,Success
+ERC1400,107,True,80306.0,Success
+ERC1400,108,True,80306.0,Success
+ERC1400,109,True,80306.0,Success
+ERC1400,110,True,80306.0,Success
+ERC1400,111,True,80306.0,Success
+ERC1400,112,True,80306.0,Success
+ERC1400,113,True,80306.0,Success
+ERC1400,114,True,80306.0,Success
+ERC1400,115,True,80306.0,Success
+ERC1400,116,True,80306.0,Success
+ERC1400,117,True,80306.0,Success
+ERC1400,118,True,80306.0,Success
+ERC1400,119,True,80306.0,Success
+ERC1400,120,True,80306.0,Success
+ERC1400,121,True,80306.0,Success
+ERC1400,122,True,80306.0,Success
+ERC1400,123,True,80306.0,Success
+ERC1400,124,True,80306.0,Success
+ERC1400,125,True,80306.0,Success
+ERC1400,126,True,80306.0,Success
+ERC1400,127,True,80306.0,Success
+ERC1400,128,True,80306.0,Success
+ERC1400,129,True,80306.0,Success
+ERC1400,130,True,80306.0,Success
+ERC1400,131,True,80306.0,Success
+ERC1400,132,True,80306.0,Success
+ERC1400,133,True,80306.0,Success
+ERC1400,134,True,80306.0,Success
+ERC1400,135,True,80306.0,Success
+ERC1400,136,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,137,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,138,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,139,True,80306.0,Success
+ERC1400,140,True,80306.0,Success
+ERC1400,141,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,142,True,80306.0,Success
+ERC1400,143,True,80306.0,Success
+ERC1400,144,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,145,True,80306.0,Success
+ERC1400,146,True,80306.0,Success
+ERC1400,147,True,80306.0,Success
+ERC1400,148,True,80306.0,Success
+ERC1400,149,True,80306.0,Success
+ERC1400,150,True,80306.0,Success
+ERC1400,151,True,80306.0,Success
+ERC1400,152,True,80306.0,Success
+ERC1400,153,True,80306.0,Success
+ERC1400,154,True,80306.0,Success
+ERC1400,155,True,80306.0,Success
+ERC1400,156,True,80306.0,Success
+ERC1400,157,True,80306.0,Success
+ERC1400,158,True,80306.0,Success
+ERC1400,159,True,80306.0,Success
+ERC1400,160,True,80306.0,Success
+ERC1400,161,True,80306.0,Success
+ERC1400,162,True,80306.0,Success
+ERC1400,163,True,80306.0,Success
+ERC1400,164,True,80306.0,Success
+ERC1400,165,True,80306.0,Success
+ERC1400,166,True,80306.0,Success
+ERC1400,167,True,80306.0,Success
+ERC1400,168,True,80306.0,Success
+ERC1400,169,True,80306.0,Success
+ERC1400,170,True,80306.0,Success
+ERC1400,171,True,80306.0,Success
+ERC1400,172,True,80306.0,Success
+ERC1400,173,True,80306.0,Success
+ERC1400,174,True,80306.0,Success
+ERC1400,175,True,80306.0,Success
+ERC1400,176,True,80306.0,Success
+ERC1400,177,True,80306.0,Success
+ERC1400,178,True,80306.0,Success
+ERC1400,179,True,80306.0,Success
+ERC1400,180,True,80306.0,Success
+ERC1400,181,True,80306.0,Success
+ERC1400,182,True,80306.0,Success
+ERC1400,183,True,80306.0,Success
+ERC1400,184,True,80306.0,Success
+ERC1400,185,True,80306.0,Success
+ERC1400,186,True,80306.0,Success
+ERC1400,187,True,80306.0,Success
+ERC1400,188,True,80306.0,Success
+ERC1400,189,True,80306.0,Success
+ERC1400,190,True,80306.0,Success
+ERC1400,191,True,80306.0,Success
+ERC1400,192,True,80306.0,Success
+ERC1400,193,True,80306.0,Success
+ERC1400,194,True,80306.0,Success
+ERC1400,195,True,80306.0,Success
+ERC1400,196,True,80306.0,Success
+ERC1400,197,True,80306.0,Success
+ERC1400,198,True,80306.0,Success
+ERC1400,199,True,80306.0,Success
+ERC1400,200,True,80306.0,Success
+ERC1400,201,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,202,True,80306.0,Success
+ERC1400,203,True,80306.0,Success
+ERC1400,204,True,80306.0,Success
+ERC1400,205,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,206,True,80306.0,Success
+ERC1400,207,True,80306.0,Success
+ERC1400,208,True,80306.0,Success
+ERC1400,209,True,80306.0,Success
+ERC1400,210,True,80306.0,Success
+ERC1400,211,True,80306.0,Success
+ERC1400,212,True,80306.0,Success
+ERC1400,213,True,80306.0,Success
+ERC1400,214,True,80306.0,Success
+ERC1400,215,True,80306.0,Success
+ERC1400,216,True,80306.0,Success
+ERC1400,217,True,80306.0,Success
+ERC1400,218,True,80306.0,Success
+ERC1400,219,True,80306.0,Success
+ERC1400,220,True,80306.0,Success
+ERC1400,221,True,80306.0,Success
+ERC1400,222,True,80306.0,Success
+ERC1400,223,True,80306.0,Success
+ERC1400,224,True,80306.0,Success
+ERC1400,225,True,80306.0,Success
+ERC1400,226,True,80306.0,Success
+ERC1400,227,True,80306.0,Success
+ERC1400,228,True,80306.0,Success
+ERC1400,229,True,80306.0,Success
+ERC1400,230,True,80306.0,Success
+ERC1400,231,True,80306.0,Success
+ERC1400,232,True,80306.0,Success
+ERC1400,233,True,80306.0,Success
+ERC1400,234,True,80306.0,Success
+ERC1400,235,True,80306.0,Success
+ERC1400,236,True,80306.0,Success
+ERC1400,237,True,80306.0,Success
+ERC1400,238,True,80306.0,Success
+ERC1400,239,True,80306.0,Success
+ERC1400,240,True,80306.0,Success
+ERC1400,241,True,80306.0,Success
+ERC1400,242,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,243,True,80306.0,Success
+ERC1400,244,True,80306.0,Success
+ERC1400,245,True,80306.0,Success
+ERC1400,246,True,80306.0,Success
+ERC1400,247,True,80306.0,Success
+ERC1400,248,True,80306.0,Success
+ERC1400,249,True,80306.0,Success
+ERC1400,250,True,80306.0,Success
+ERC1400,251,True,80306.0,Success
+ERC1400,252,True,80306.0,Success
+ERC1400,253,True,80306.0,Success
+ERC1400,254,True,80306.0,Success
+ERC1400,255,True,80306.0,Success
+ERC1400,256,True,80306.0,Success
+ERC1400,257,True,80306.0,Success
+ERC1400,258,True,80306.0,Success
+ERC1400,259,True,80306.0,Success
+ERC1400,260,True,80306.0,Success
+ERC1400,261,True,80306.0,Success
+ERC1400,262,True,80306.0,Success
+ERC1400,263,True,80306.0,Success
+ERC1400,264,True,80306.0,Success
+ERC1400,265,True,80306.0,Success
+ERC1400,266,True,80306.0,Success
+ERC1400,267,True,80306.0,Success
+ERC1400,268,True,80306.0,Success
+ERC1400,269,True,80306.0,Success
+ERC1400,270,True,80306.0,Success
+ERC1400,271,True,80306.0,Success
+ERC1400,272,True,80306.0,Success
+ERC1400,273,True,80306.0,Success
+ERC1400,274,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,275,True,80306.0,Success
+ERC1400,276,True,80306.0,Success
+ERC1400,277,True,80306.0,Success
+ERC1400,278,True,80306.0,Success
+ERC1400,279,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,280,True,80306.0,Success
+ERC1400,281,True,80306.0,Success
+ERC1400,282,True,80306.0,Success
+ERC1400,283,True,80306.0,Success
+ERC1400,284,True,80306.0,Success
+ERC1400,285,True,80306.0,Success
+ERC1400,286,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,287,True,80306.0,Success
+ERC1400,288,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,289,True,80306.0,Success
+ERC1400,290,True,80306.0,Success
+ERC1400,291,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,292,True,80306.0,Success
+ERC1400,293,True,80306.0,Success
+ERC1400,294,True,80306.0,Success
+ERC1400,295,True,80306.0,Success
+ERC1400,296,True,80306.0,Success
+ERC1400,297,True,80306.0,Success
+ERC1400,298,True,80306.0,Success
+ERC1400,299,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,300,True,80306.0,Success
+ERC1400,301,True,80306.0,Success
+ERC1400,302,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,303,True,80306.0,Success
+ERC1400,304,True,80306.0,Success
+ERC1400,305,True,80306.0,Success
+ERC1400,306,True,80306.0,Success
+ERC1400,307,True,80306.0,Success
+ERC1400,308,True,80306.0,Success
+ERC1400,309,True,80306.0,Success
+ERC1400,310,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,311,True,80306.0,Success
+ERC1400,312,True,80306.0,Success
+ERC1400,313,True,80306.0,Success
+ERC1400,314,True,80306.0,Success
+ERC1400,315,True,80306.0,Success
+ERC1400,316,True,80306.0,Success
+ERC1400,317,True,80306.0,Success
+ERC1400,318,True,80306.0,Success
+ERC1400,319,True,80306.0,Success
+ERC1400,320,True,80306.0,Success
+ERC1400,321,True,80306.0,Success
+ERC1400,322,True,80306.0,Success
+ERC1400,323,True,80306.0,Success
+ERC1400,324,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,325,True,80306.0,Success
+ERC1400,326,True,80306.0,Success
+ERC1400,327,True,80306.0,Success
+ERC1400,328,True,80306.0,Success
+ERC1400,329,True,80306.0,Success
+ERC1400,330,True,80306.0,Success
+ERC1400,331,True,80306.0,Success
+ERC1400,332,True,80306.0,Success
+ERC1400,333,True,80306.0,Success
+ERC1400,334,True,80306.0,Success
+ERC1400,335,True,80306.0,Success
+ERC1400,336,True,80306.0,Success
+ERC1400,337,True,80306.0,Success
+ERC1400,338,True,80306.0,Success
+ERC1400,339,True,80306.0,Success
+ERC1400,340,True,80306.0,Success
+ERC1400,341,True,80306.0,Success
+ERC1400,342,True,80306.0,Success
+ERC1400,343,True,80306.0,Success
+ERC1400,344,True,80306.0,Success
+ERC1400,345,True,80306.0,Success
+ERC1400,346,True,80306.0,Success
+ERC1400,347,True,80306.0,Success
+ERC1400,348,True,80306.0,Success
+ERC1400,349,True,80306.0,Success
+ERC1400,350,True,80306.0,Success
+ERC1400,351,True,80306.0,Success
+ERC1400,352,True,80306.0,Success
+ERC1400,353,True,80306.0,Success
+ERC1400,354,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,355,True,80306.0,Success
+ERC1400,356,True,80306.0,Success
+ERC1400,357,True,80306.0,Success
+ERC1400,358,True,80306.0,Success
+ERC1400,359,True,80306.0,Success
+ERC1400,360,True,80306.0,Success
+ERC1400,361,True,80306.0,Success
+ERC1400,362,True,80306.0,Success
+ERC1400,363,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,364,True,80306.0,Success
+ERC1400,365,True,80306.0,Success
+ERC1400,366,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,367,True,80306.0,Success
+ERC1400,368,True,80306.0,Success
+ERC1400,369,True,80306.0,Success
+ERC1400,370,True,80306.0,Success
+ERC1400,371,True,80306.0,Success
+ERC1400,372,True,80306.0,Success
+ERC1400,373,True,80306.0,Success
+ERC1400,374,True,80306.0,Success
+ERC1400,375,True,80306.0,Success
+ERC1400,376,True,80306.0,Success
+ERC1400,377,True,80306.0,Success
+ERC1400,378,True,80306.0,Success
+ERC1400,379,True,80306.0,Success
+ERC1400,380,True,80306.0,Success
+ERC1400,381,True,80306.0,Success
+ERC1400,382,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,383,True,80306.0,Success
+ERC1400,384,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,385,True,80306.0,Success
+ERC1400,386,True,80306.0,Success
+ERC1400,387,True,80306.0,Success
+ERC1400,388,True,80306.0,Success
+ERC1400,389,True,80306.0,Success
+ERC1400,390,True,80306.0,Success
+ERC1400,391,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,392,True,80306.0,Success
+ERC1400,393,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,394,True,80306.0,Success
+ERC1400,395,True,80306.0,Success
+ERC1400,396,True,80306.0,Success
+ERC1400,397,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,398,True,80306.0,Success
+ERC1400,399,True,80306.0,Success
+ERC1400,400,True,80306.0,Success
+ERC1400,401,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,402,True,80306.0,Success
+ERC1400,403,True,80306.0,Success
+ERC1400,404,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,405,True,80306.0,Success
+ERC1400,406,True,80306.0,Success
+ERC1400,407,True,80306.0,Success
+ERC1400,408,True,80306.0,Success
+ERC1400,409,True,80306.0,Success
+ERC1400,410,True,80306.0,Success
+ERC1400,411,True,80306.0,Success
+ERC1400,412,True,80306.0,Success
+ERC1400,413,True,80306.0,Success
+ERC1400,414,True,80306.0,Success
+ERC1400,415,True,80306.0,Success
+ERC1400,416,True,80306.0,Success
+ERC1400,417,True,80306.0,Success
+ERC1400,418,True,80306.0,Success
+ERC1400,419,True,80306.0,Success
+ERC1400,420,True,80306.0,Success
+ERC1400,421,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,422,True,80306.0,Success
+ERC1400,423,True,80306.0,Success
+ERC1400,424,True,80306.0,Success
+ERC1400,425,True,80306.0,Success
+ERC1400,426,True,80306.0,Success
+ERC1400,427,True,80306.0,Success
+ERC1400,428,True,80306.0,Success
+ERC1400,429,True,80306.0,Success
+ERC1400,430,True,80306.0,Success
+ERC1400,431,True,80306.0,Success
+ERC1400,432,True,80306.0,Success
+ERC1400,433,True,80306.0,Success
+ERC1400,434,True,80306.0,Success
+ERC1400,435,True,80306.0,Success
+ERC1400,436,True,80306.0,Success
+ERC1400,437,True,80306.0,Success
+ERC1400,438,True,80306.0,Success
+ERC1400,439,True,80306.0,Success
+ERC1400,440,True,80306.0,Success
+ERC1400,441,True,80306.0,Success
+ERC1400,442,True,80306.0,Success
+ERC1400,443,True,80306.0,Success
+ERC1400,444,True,80306.0,Success
+ERC1400,445,True,80306.0,Success
+ERC1400,446,True,80306.0,Success
+ERC1400,447,True,80306.0,Success
+ERC1400,448,True,80306.0,Success
+ERC1400,449,True,80306.0,Success
+ERC1400,450,True,80306.0,Success
+ERC1400,451,True,80306.0,Success
+ERC1400,452,True,80306.0,Success
+ERC1400,453,True,80306.0,Success
+ERC1400,454,True,80306.0,Success
+ERC1400,455,True,80306.0,Success
+ERC1400,456,True,80306.0,Success
+ERC1400,457,True,80306.0,Success
+ERC1400,458,True,80306.0,Success
+ERC1400,459,True,80306.0,Success
+ERC1400,460,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,461,True,80306.0,Success
+ERC1400,462,True,80306.0,Success
+ERC1400,463,True,80306.0,Success
+ERC1400,464,True,80306.0,Success
+ERC1400,465,True,80306.0,Success
+ERC1400,466,True,80306.0,Success
+ERC1400,467,True,80306.0,Success
+ERC1400,468,True,80306.0,Success
+ERC1400,469,True,80306.0,Success
+ERC1400,470,True,80306.0,Success
+ERC1400,471,True,80306.0,Success
+ERC1400,472,True,80306.0,Success
+ERC1400,473,True,80306.0,Success
+ERC1400,474,True,80306.0,Success
+ERC1400,475,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,476,True,80306.0,Success
+ERC1400,477,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,478,True,80306.0,Success
+ERC1400,479,True,80306.0,Success
+ERC1400,480,True,80306.0,Success
+ERC1400,481,True,80306.0,Success
+ERC1400,482,True,80306.0,Success
+ERC1400,483,True,80306.0,Success
+ERC1400,484,True,80306.0,Success
+ERC1400,485,True,80306.0,Success
+ERC1400,486,True,80306.0,Success
+ERC1400,487,True,80306.0,Success
+ERC1400,488,True,80306.0,Success
+ERC1400,489,True,80306.0,Success
+ERC1400,490,True,80306.0,Success
+ERC1400,491,True,80306.0,Success
+ERC1400,492,True,80306.0,Success
+ERC1400,493,True,80306.0,Success
+ERC1400,494,True,80306.0,Success
+ERC1400,495,True,80306.0,Success
+ERC1400,496,True,80306.0,Success
+ERC1400,497,True,80306.0,Success
+ERC1400,498,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,499,True,80306.0,Success
+ERC1400,500,True,80306.0,Success
+ERC1400,501,True,80306.0,Success
+ERC1400,502,True,80306.0,Success
+ERC1400,503,True,80306.0,Success
+ERC1400,504,True,80306.0,Success
+ERC1400,505,True,80306.0,Success
+ERC1400,506,True,80306.0,Success
+ERC1400,507,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,508,True,80306.0,Success
+ERC1400,509,True,80306.0,Success
+ERC1400,510,True,80306.0,Success
+ERC1400,511,True,80306.0,Success
+ERC1400,512,True,80306.0,Success
+ERC1400,513,True,80306.0,Success
+ERC1400,514,True,80306.0,Success
+ERC1400,515,True,80306.0,Success
+ERC1400,516,True,80306.0,Success
+ERC1400,517,True,80306.0,Success
+ERC1400,518,True,80306.0,Success
+ERC1400,519,True,80306.0,Success
+ERC1400,520,True,80306.0,Success
+ERC1400,521,True,80306.0,Success
+ERC1400,522,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,523,True,80306.0,Success
+ERC1400,524,True,80306.0,Success
+ERC1400,525,True,80306.0,Success
+ERC1400,526,True,80306.0,Success
+ERC1400,527,True,80306.0,Success
+ERC1400,528,True,80306.0,Success
+ERC1400,529,True,80306.0,Success
+ERC1400,530,True,80306.0,Success
+ERC1400,531,True,80306.0,Success
+ERC1400,532,True,80306.0,Success
+ERC1400,533,True,80306.0,Success
+ERC1400,534,True,80306.0,Success
+ERC1400,535,True,80306.0,Success
+ERC1400,536,True,80306.0,Success
+ERC1400,537,True,80306.0,Success
+ERC1400,538,True,80306.0,Success
+ERC1400,539,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,540,True,80306.0,Success
+ERC1400,541,True,80306.0,Success
+ERC1400,542,True,80306.0,Success
+ERC1400,543,True,80306.0,Success
+ERC1400,544,True,80306.0,Success
+ERC1400,545,True,80306.0,Success
+ERC1400,546,True,80306.0,Success
+ERC1400,547,True,80306.0,Success
+ERC1400,548,True,80306.0,Success
+ERC1400,549,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,550,True,80306.0,Success
+ERC1400,551,True,80306.0,Success
+ERC1400,552,True,80306.0,Success
+ERC1400,553,True,80306.0,Success
+ERC1400,554,True,80306.0,Success
+ERC1400,555,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,556,True,80306.0,Success
+ERC1400,557,True,80306.0,Success
+ERC1400,558,True,80306.0,Success
+ERC1400,559,True,80306.0,Success
+ERC1400,560,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,561,True,80306.0,Success
+ERC1400,562,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,563,True,80306.0,Success
+ERC1400,564,True,80306.0,Success
+ERC1400,565,True,80306.0,Success
+ERC1400,566,True,80306.0,Success
+ERC1400,567,True,80306.0,Success
+ERC1400,568,True,80306.0,Success
+ERC1400,569,True,80306.0,Success
+ERC1400,570,True,80306.0,Success
+ERC1400,571,True,80306.0,Success
+ERC1400,572,True,80306.0,Success
+ERC1400,573,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,574,True,80306.0,Success
+ERC1400,575,True,80306.0,Success
+ERC1400,576,True,80306.0,Success
+ERC1400,577,True,80306.0,Success
+ERC1400,578,True,80306.0,Success
+ERC1400,579,True,80306.0,Success
+ERC1400,580,True,80306.0,Success
+ERC1400,581,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,582,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,583,True,80306.0,Success
+ERC1400,584,True,80306.0,Success
+ERC1400,585,True,80306.0,Success
+ERC1400,586,True,80306.0,Success
+ERC1400,587,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,588,True,80306.0,Success
+ERC1400,589,True,80306.0,Success
+ERC1400,590,True,80306.0,Success
+ERC1400,591,True,80306.0,Success
+ERC1400,592,True,80306.0,Success
+ERC1400,593,True,80306.0,Success
+ERC1400,594,True,80306.0,Success
+ERC1400,595,True,80306.0,Success
+ERC1400,596,True,80306.0,Success
+ERC1400,597,True,80306.0,Success
+ERC1400,598,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,599,True,80306.0,Success
+ERC1400,600,True,80306.0,Success
+ERC1400,601,True,80306.0,Success
+ERC1400,602,True,80306.0,Success
+ERC1400,603,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,604,True,80306.0,Success
+ERC1400,605,True,80306.0,Success
+ERC1400,606,True,80306.0,Success
+ERC1400,607,True,80306.0,Success
+ERC1400,608,True,80306.0,Success
+ERC1400,609,True,80306.0,Success
+ERC1400,610,True,80306.0,Success
+ERC1400,611,True,80306.0,Success
+ERC1400,612,True,80306.0,Success
+ERC1400,613,True,80306.0,Success
+ERC1400,614,True,80306.0,Success
+ERC1400,615,True,80306.0,Success
+ERC1400,616,True,80306.0,Success
+ERC1400,617,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,618,True,80306.0,Success
+ERC1400,619,True,80306.0,Success
+ERC1400,620,True,80306.0,Success
+ERC1400,621,True,80306.0,Success
+ERC1400,622,True,80306.0,Success
+ERC1400,623,True,80306.0,Success
+ERC1400,624,True,80306.0,Success
+ERC1400,625,True,80306.0,Success
+ERC1400,626,True,80306.0,Success
+ERC1400,627,True,80306.0,Success
+ERC1400,628,True,80306.0,Success
+ERC1400,629,True,80306.0,Success
+ERC1400,630,True,80306.0,Success
+ERC1400,631,True,80306.0,Success
+ERC1400,632,True,80306.0,Success
+ERC1400,633,True,80306.0,Success
+ERC1400,634,True,80306.0,Success
+ERC1400,635,True,80306.0,Success
+ERC1400,636,True,80306.0,Success
+ERC1400,637,True,80306.0,Success
+ERC1400,638,True,80306.0,Success
+ERC1400,639,True,80306.0,Success
+ERC1400,640,True,80306.0,Success
+ERC1400,641,True,80306.0,Success
+ERC1400,642,True,80306.0,Success
+ERC1400,643,True,80306.0,Success
+ERC1400,644,True,80306.0,Success
+ERC1400,645,True,80306.0,Success
+ERC1400,646,True,80306.0,Success
+ERC1400,647,True,80306.0,Success
+ERC1400,648,True,80306.0,Success
+ERC1400,649,True,80306.0,Success
+ERC1400,650,True,80306.0,Success
+ERC1400,651,True,80306.0,Success
+ERC1400,652,True,80306.0,Success
+ERC1400,653,True,80306.0,Success
+ERC1400,654,True,80306.0,Success
+ERC1400,655,True,80306.0,Success
+ERC1400,656,True,80306.0,Success
+ERC1400,657,True,80306.0,Success
+ERC1400,658,True,80306.0,Success
+ERC1400,659,True,80306.0,Success
+ERC1400,660,True,80306.0,Success
+ERC1400,661,True,80306.0,Success
+ERC1400,662,True,80306.0,Success
+ERC1400,663,True,80306.0,Success
+ERC1400,664,True,80306.0,Success
+ERC1400,665,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,666,True,80306.0,Success
+ERC1400,667,True,80306.0,Success
+ERC1400,668,True,80306.0,Success
+ERC1400,669,True,80306.0,Success
+ERC1400,670,True,80306.0,Success
+ERC1400,671,True,80306.0,Success
+ERC1400,672,True,80306.0,Success
+ERC1400,673,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,674,True,80306.0,Success
+ERC1400,675,True,80306.0,Success
+ERC1400,676,True,80306.0,Success
+ERC1400,677,True,80306.0,Success
+ERC1400,678,True,80306.0,Success
+ERC1400,679,True,80306.0,Success
+ERC1400,680,True,80306.0,Success
+ERC1400,681,True,80306.0,Success
+ERC1400,682,True,80306.0,Success
+ERC1400,683,True,80306.0,Success
+ERC1400,684,True,80306.0,Success
+ERC1400,685,True,80306.0,Success
+ERC1400,686,True,80306.0,Success
+ERC1400,687,True,80306.0,Success
+ERC1400,688,True,80306.0,Success
+ERC1400,689,True,80306.0,Success
+ERC1400,690,True,80306.0,Success
+ERC1400,691,True,80306.0,Success
+ERC1400,692,True,80306.0,Success
+ERC1400,693,True,80306.0,Success
+ERC1400,694,True,80306.0,Success
+ERC1400,695,True,80306.0,Success
+ERC1400,696,True,80306.0,Success
+ERC1400,697,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,698,True,80306.0,Success
+ERC1400,699,True,80306.0,Success
+ERC1400,700,True,80306.0,Success
+ERC1400,701,True,80306.0,Success
+ERC1400,702,True,80306.0,Success
+ERC1400,703,True,80306.0,Success
+ERC1400,704,True,80306.0,Success
+ERC1400,705,True,80306.0,Success
+ERC1400,706,True,80306.0,Success
+ERC1400,707,True,80306.0,Success
+ERC1400,708,True,80306.0,Success
+ERC1400,709,True,80306.0,Success
+ERC1400,710,True,80306.0,Success
+ERC1400,711,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,712,True,80306.0,Success
+ERC1400,713,True,80306.0,Success
+ERC1400,714,True,80306.0,Success
+ERC1400,715,True,80306.0,Success
+ERC1400,716,True,80306.0,Success
+ERC1400,717,True,80306.0,Success
+ERC1400,718,True,80306.0,Success
+ERC1400,719,True,80306.0,Success
+ERC1400,720,True,80306.0,Success
+ERC1400,721,True,80306.0,Success
+ERC1400,722,True,80306.0,Success
+ERC1400,723,True,80306.0,Success
+ERC1400,724,True,80306.0,Success
+ERC1400,725,True,80306.0,Success
+ERC1400,726,True,80306.0,Success
+ERC1400,727,True,80306.0,Success
+ERC1400,728,True,80306.0,Success
+ERC1400,729,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,730,True,80306.0,Success
+ERC1400,731,True,80306.0,Success
+ERC1400,732,True,80306.0,Success
+ERC1400,733,True,80306.0,Success
+ERC1400,734,True,80306.0,Success
+ERC1400,735,True,80306.0,Success
+ERC1400,736,True,80306.0,Success
+ERC1400,737,True,80306.0,Success
+ERC1400,738,True,80306.0,Success
+ERC1400,739,True,80306.0,Success
+ERC1400,740,True,80306.0,Success
+ERC1400,741,True,80306.0,Success
+ERC1400,742,True,80306.0,Success
+ERC1400,743,True,80306.0,Success
+ERC1400,744,True,80306.0,Success
+ERC1400,745,True,80306.0,Success
+ERC1400,746,True,80306.0,Success
+ERC1400,747,True,80306.0,Success
+ERC1400,748,True,80306.0,Success
+ERC1400,749,True,80306.0,Success
+ERC1400,750,True,80306.0,Success
+ERC1400,751,True,80306.0,Success
+ERC1400,752,True,80306.0,Success
+ERC1400,753,True,80306.0,Success
+ERC1400,754,True,80306.0,Success
+ERC1400,755,True,80306.0,Success
+ERC1400,756,True,80306.0,Success
+ERC1400,757,True,80306.0,Success
+ERC1400,758,True,80306.0,Success
+ERC1400,759,True,80306.0,Success
+ERC1400,760,True,80306.0,Success
+ERC1400,761,True,80306.0,Success
+ERC1400,762,True,80306.0,Success
+ERC1400,763,True,80306.0,Success
+ERC1400,764,True,80306.0,Success
+ERC1400,765,True,80306.0,Success
+ERC1400,766,True,80306.0,Success
+ERC1400,767,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,768,True,80306.0,Success
+ERC1400,769,True,80306.0,Success
+ERC1400,770,True,80306.0,Success
+ERC1400,771,True,80306.0,Success
+ERC1400,772,True,80306.0,Success
+ERC1400,773,True,80306.0,Success
+ERC1400,774,True,80306.0,Success
+ERC1400,775,True,80306.0,Success
+ERC1400,776,True,80306.0,Success
+ERC1400,777,True,80306.0,Success
+ERC1400,778,True,80306.0,Success
+ERC1400,779,True,80306.0,Success
+ERC1400,780,True,80306.0,Success
+ERC1400,781,True,80306.0,Success
+ERC1400,782,True,80306.0,Success
+ERC1400,783,True,80306.0,Success
+ERC1400,784,True,80306.0,Success
+ERC1400,785,True,80306.0,Success
+ERC1400,786,True,80306.0,Success
+ERC1400,787,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,788,True,80306.0,Success
+ERC1400,789,True,80306.0,Success
+ERC1400,790,True,80306.0,Success
+ERC1400,791,True,80306.0,Success
+ERC1400,792,True,80306.0,Success
+ERC1400,793,True,80306.0,Success
+ERC1400,794,True,80306.0,Success
+ERC1400,795,True,80306.0,Success
+ERC1400,796,True,80306.0,Success
+ERC1400,797,True,80306.0,Success
+ERC1400,798,True,80306.0,Success
+ERC1400,799,True,80306.0,Success
+ERC1400,800,True,80306.0,Success
+ERC1400,801,True,80306.0,Success
+ERC1400,802,True,80306.0,Success
+ERC1400,803,True,80306.0,Success
+ERC1400,804,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,805,True,80306.0,Success
+ERC1400,806,True,80306.0,Success
+ERC1400,807,True,80306.0,Success
+ERC1400,808,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,809,True,80306.0,Success
+ERC1400,810,True,80306.0,Success
+ERC1400,811,True,80306.0,Success
+ERC1400,812,True,80306.0,Success
+ERC1400,813,True,80306.0,Success
+ERC1400,814,True,80306.0,Success
+ERC1400,815,True,80306.0,Success
+ERC1400,816,True,80306.0,Success
+ERC1400,817,True,80306.0,Success
+ERC1400,818,True,80306.0,Success
+ERC1400,819,True,80306.0,Success
+ERC1400,820,True,80306.0,Success
+ERC1400,821,True,80306.0,Success
+ERC1400,822,True,80306.0,Success
+ERC1400,823,True,80306.0,Success
+ERC1400,824,True,80306.0,Success
+ERC1400,825,True,80306.0,Success
+ERC1400,826,True,80306.0,Success
+ERC1400,827,True,80306.0,Success
+ERC1400,828,True,80306.0,Success
+ERC1400,829,True,80306.0,Success
+ERC1400,830,True,80306.0,Success
+ERC1400,831,True,80306.0,Success
+ERC1400,832,True,80306.0,Success
+ERC1400,833,True,80306.0,Success
+ERC1400,834,True,80306.0,Success
+ERC1400,835,True,80306.0,Success
+ERC1400,836,True,80306.0,Success
+ERC1400,837,True,80306.0,Success
+ERC1400,838,True,80306.0,Success
+ERC1400,839,True,80306.0,Success
+ERC1400,840,True,80306.0,Success
+ERC1400,841,True,80306.0,Success
+ERC1400,842,True,80306.0,Success
+ERC1400,843,True,80306.0,Success
+ERC1400,844,True,80306.0,Success
+ERC1400,845,True,80306.0,Success
+ERC1400,846,True,80306.0,Success
+ERC1400,847,True,80306.0,Success
+ERC1400,848,True,80306.0,Success
+ERC1400,849,True,80306.0,Success
+ERC1400,850,True,80306.0,Success
+ERC1400,851,True,80306.0,Success
+ERC1400,852,True,80306.0,Success
+ERC1400,853,True,80306.0,Success
+ERC1400,854,True,80306.0,Success
+ERC1400,855,True,80306.0,Success
+ERC1400,856,True,80306.0,Success
+ERC1400,857,True,80306.0,Success
+ERC1400,858,True,80306.0,Success
+ERC1400,859,True,80306.0,Success
+ERC1400,860,True,80306.0,Success
+ERC1400,861,True,80306.0,Success
+ERC1400,862,True,80306.0,Success
+ERC1400,863,True,80306.0,Success
+ERC1400,864,True,80306.0,Success
+ERC1400,865,True,80306.0,Success
+ERC1400,866,True,80306.0,Success
+ERC1400,867,True,80306.0,Success
+ERC1400,868,True,80306.0,Success
+ERC1400,869,True,80306.0,Success
+ERC1400,870,True,80306.0,Success
+ERC1400,871,True,80306.0,Success
+ERC1400,872,True,80306.0,Success
+ERC1400,873,True,80306.0,Success
+ERC1400,874,True,80306.0,Success
+ERC1400,875,True,80306.0,Success
+ERC1400,876,True,80306.0,Success
+ERC1400,877,True,80306.0,Success
+ERC1400,878,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,879,True,80306.0,Success
+ERC1400,880,True,80306.0,Success
+ERC1400,881,True,80306.0,Success
+ERC1400,882,True,80306.0,Success
+ERC1400,883,True,80306.0,Success
+ERC1400,884,True,80306.0,Success
+ERC1400,885,True,80306.0,Success
+ERC1400,886,True,80306.0,Success
+ERC1400,887,True,80306.0,Success
+ERC1400,888,True,80306.0,Success
+ERC1400,889,True,80306.0,Success
+ERC1400,890,True,80306.0,Success
+ERC1400,891,True,80306.0,Success
+ERC1400,892,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,893,True,80306.0,Success
+ERC1400,894,True,80306.0,Success
+ERC1400,895,True,80306.0,Success
+ERC1400,896,True,80306.0,Success
+ERC1400,897,True,80306.0,Success
+ERC1400,898,True,80306.0,Success
+ERC1400,899,True,80306.0,Success
+ERC1400,900,True,80306.0,Success
+ERC1400,901,True,80306.0,Success
+ERC1400,902,True,80306.0,Success
+ERC1400,903,True,80306.0,Success
+ERC1400,904,True,80306.0,Success
+ERC1400,905,True,80306.0,Success
+ERC1400,906,True,80306.0,Success
+ERC1400,907,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,908,True,80306.0,Success
+ERC1400,909,True,80306.0,Success
+ERC1400,910,True,80306.0,Success
+ERC1400,911,True,80306.0,Success
+ERC1400,912,True,80306.0,Success
+ERC1400,913,True,80306.0,Success
+ERC1400,914,True,80306.0,Success
+ERC1400,915,True,80306.0,Success
+ERC1400,916,True,80306.0,Success
+ERC1400,917,True,80306.0,Success
+ERC1400,918,True,80306.0,Success
+ERC1400,919,True,80306.0,Success
+ERC1400,920,True,80306.0,Success
+ERC1400,921,True,80306.0,Success
+ERC1400,922,True,80306.0,Success
+ERC1400,923,True,80306.0,Success
+ERC1400,924,True,80306.0,Success
+ERC1400,925,True,80306.0,Success
+ERC1400,926,True,80306.0,Success
+ERC1400,927,True,80306.0,Success
+ERC1400,928,True,80306.0,Success
+ERC1400,929,True,80306.0,Success
+ERC1400,930,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,931,True,80306.0,Success
+ERC1400,932,True,80306.0,Success
+ERC1400,933,True,80306.0,Success
+ERC1400,934,True,80306.0,Success
+ERC1400,935,True,80306.0,Success
+ERC1400,936,True,80306.0,Success
+ERC1400,937,True,80306.0,Success
+ERC1400,938,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,939,True,80306.0,Success
+ERC1400,940,True,80306.0,Success
+ERC1400,941,True,80306.0,Success
+ERC1400,942,True,80306.0,Success
+ERC1400,943,True,80306.0,Success
+ERC1400,944,True,80306.0,Success
+ERC1400,945,True,80306.0,Success
+ERC1400,946,True,80306.0,Success
+ERC1400,947,True,80306.0,Success
+ERC1400,948,True,80306.0,Success
+ERC1400,949,True,80306.0,Success
+ERC1400,950,True,80306.0,Success
+ERC1400,951,True,80306.0,Success
+ERC1400,952,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,953,True,80306.0,Success
+ERC1400,954,True,80306.0,Success
+ERC1400,955,True,80306.0,Success
+ERC1400,956,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,957,True,80306.0,Success
+ERC1400,958,True,80306.0,Success
+ERC1400,959,True,80306.0,Success
+ERC1400,960,True,80306.0,Success
+ERC1400,961,True,80306.0,Success
+ERC1400,962,True,80306.0,Success
+ERC1400,963,True,80306.0,Success
+ERC1400,964,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,965,True,80306.0,Success
+ERC1400,966,True,80306.0,Success
+ERC1400,967,True,80306.0,Success
+ERC1400,968,True,80306.0,Success
+ERC1400,969,True,80306.0,Success
+ERC1400,970,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,971,True,80306.0,Success
+ERC1400,972,True,80306.0,Success
+ERC1400,973,True,80306.0,Success
+ERC1400,974,True,80306.0,Success
+ERC1400,975,True,80306.0,Success
+ERC1400,976,True,80306.0,Success
+ERC1400,977,True,80306.0,Success
+ERC1400,978,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,979,True,80306.0,Success
+ERC1400,980,False,48183.6,Insufficient GENERAL partition balance
+ERC1400,981,True,80306.0,Success
+ERC1400,982,True,80306.0,Success
+ERC1400,983,True,80306.0,Success
+ERC1400,984,True,80306.0,Success
+ERC1400,985,True,80306.0,Success
+ERC1400,986,True,80306.0,Success
+ERC1400,987,True,80306.0,Success
+ERC1400,988,True,80306.0,Success
+ERC1400,989,True,80306.0,Success
+ERC1400,990,True,80306.0,Success
+ERC1400,991,True,80306.0,Success
+ERC1400,992,True,80306.0,Success
+ERC1400,993,True,80306.0,Success
+ERC1400,994,True,80306.0,Success
+ERC1400,995,True,80306.0,Success
+ERC1400,996,True,80306.0,Success
+ERC1400,997,True,80306.0,Success
+ERC1400,998,True,80306.0,Success
+ERC1400,999,True,80306.0,Success
+ERC3643,0,True,61192.0,Success
+ERC3643,1,True,61192.0,Success
+ERC3643,2,True,61192.0,Success
+ERC3643,3,False,36715.2,Sender revoked
+ERC3643,4,True,61192.0,Success
+ERC3643,5,True,61192.0,Success
+ERC3643,6,False,36715.2,Recipient not approved or revoked
+ERC3643,7,True,61192.0,Success
+ERC3643,8,False,36715.2,Recipient not approved or revoked
+ERC3643,9,True,61192.0,Success
+ERC3643,10,True,61192.0,Success
+ERC3643,11,True,61192.0,Success
+ERC3643,12,True,61192.0,Success
+ERC3643,13,False,36715.2,Recipient not approved or revoked
+ERC3643,14,True,61192.0,Success
+ERC3643,15,False,36715.2,Recipient not approved or revoked
+ERC3643,16,False,36715.2,Sender revoked
+ERC3643,17,True,61192.0,Success
+ERC3643,18,False,36715.2,Sender in lockup
+ERC3643,19,False,36715.2,Sender in lockup
+ERC3643,20,False,36715.2,Sender in lockup
+ERC3643,21,True,61192.0,Success
+ERC3643,22,False,36715.2,Recipient not approved or revoked
+ERC3643,23,True,61192.0,Success
+ERC3643,24,True,61192.0,Success
+ERC3643,25,True,61192.0,Success
+ERC3643,26,True,61192.0,Success
+ERC3643,27,False,36715.2,Recipient not approved or revoked
+ERC3643,28,True,61192.0,Success
+ERC3643,29,True,61192.0,Success
+ERC3643,30,True,61192.0,Success
+ERC3643,31,False,36715.2,Recipient not approved or revoked
+ERC3643,32,False,36715.2,Recipient not approved or revoked
+ERC3643,33,False,36715.2,Recipient not approved or revoked
+ERC3643,34,False,36715.2,Recipient not approved or revoked
+ERC3643,35,True,61192.0,Success
+ERC3643,36,False,36715.2,Recipient not approved or revoked
+ERC3643,37,True,61192.0,Success
+ERC3643,38,False,36715.2,Recipient not approved or revoked
+ERC3643,39,True,61192.0,Success
+ERC3643,40,True,61192.0,Success
+ERC3643,41,True,61192.0,Success
+ERC3643,42,False,36715.2,Sender in lockup
+ERC3643,43,False,36715.2,Recipient not approved or revoked
+ERC3643,44,False,36715.2,Recipient not approved or revoked
+ERC3643,45,True,61192.0,Success
+ERC3643,46,False,36715.2,Recipient not approved or revoked
+ERC3643,47,True,61192.0,Success
+ERC3643,48,False,36715.2,Sender revoked
+ERC3643,49,True,61192.0,Success
+ERC3643,50,True,61192.0,Success
+ERC3643,51,True,61192.0,Success
+ERC3643,52,True,61192.0,Success
+ERC3643,53,False,36715.2,Recipient not approved or revoked
+ERC3643,54,True,61192.0,Success
+ERC3643,55,False,36715.2,Recipient not approved or revoked
+ERC3643,56,True,61192.0,Success
+ERC3643,57,False,36715.2,Recipient not approved or revoked
+ERC3643,58,True,61192.0,Success
+ERC3643,59,True,61192.0,Success
+ERC3643,60,False,36715.2,Recipient not approved or revoked
+ERC3643,61,False,36715.2,Sender in lockup
+ERC3643,62,True,61192.0,Success
+ERC3643,63,False,36715.2,Recipient not approved or revoked
+ERC3643,64,True,61192.0,Success
+ERC3643,65,False,36715.2,Recipient not approved or revoked
+ERC3643,66,False,36715.2,Sender revoked
+ERC3643,67,True,61192.0,Success
+ERC3643,68,True,61192.0,Success
+ERC3643,69,True,61192.0,Success
+ERC3643,70,False,36715.2,Recipient not approved or revoked
+ERC3643,71,True,61192.0,Success
+ERC3643,72,False,36715.2,Sender revoked
+ERC3643,73,False,36715.2,Recipient not approved or revoked
+ERC3643,74,True,61192.0,Success
+ERC3643,75,False,36715.2,Recipient not approved or revoked
+ERC3643,76,True,61192.0,Success
+ERC3643,77,False,36715.2,Recipient not approved or revoked
+ERC3643,78,True,61192.0,Success
+ERC3643,79,True,61192.0,Success
+ERC3643,80,True,61192.0,Success
+ERC3643,81,True,61192.0,Success
+ERC3643,82,True,61192.0,Success
+ERC3643,83,True,61192.0,Success
+ERC3643,84,False,36715.2,Recipient not approved or revoked
+ERC3643,85,True,61192.0,Success
+ERC3643,86,False,36715.2,Sender in lockup
+ERC3643,87,True,61192.0,Success
+ERC3643,88,True,61192.0,Success
+ERC3643,89,True,61192.0,Success
+ERC3643,90,False,36715.2,Sender in lockup
+ERC3643,91,True,61192.0,Success
+ERC3643,92,False,36715.2,Recipient not approved or revoked
+ERC3643,93,True,61192.0,Success
+ERC3643,94,True,61192.0,Success
+ERC3643,95,False,36715.2,Recipient not approved or revoked
+ERC3643,96,False,36715.2,Recipient not approved or revoked
+ERC3643,97,False,36715.2,Recipient not approved or revoked
+ERC3643,98,True,61192.0,Success
+ERC3643,99,False,36715.2,Recipient not approved or revoked
+ERC3643,100,False,36715.2,Recipient not approved or revoked
+ERC3643,101,False,36715.2,Sender revoked
+ERC3643,102,True,61192.0,Success
+ERC3643,103,True,61192.0,Success
+ERC3643,104,True,61192.0,Success
+ERC3643,105,False,36715.2,Sender in lockup
+ERC3643,106,True,61192.0,Success
+ERC3643,107,False,36715.2,Sender revoked
+ERC3643,108,False,36715.2,Recipient not approved or revoked
+ERC3643,109,False,36715.2,Sender in lockup
+ERC3643,110,False,36715.2,Recipient not approved or revoked
+ERC3643,111,True,61192.0,Success
+ERC3643,112,False,36715.2,Recipient not approved or revoked
+ERC3643,113,True,61192.0,Success
+ERC3643,114,True,61192.0,Success
+ERC3643,115,False,36715.2,Recipient not approved or revoked
+ERC3643,116,True,61192.0,Success
+ERC3643,117,False,36715.2,Sender in lockup
+ERC3643,118,True,61192.0,Success
+ERC3643,119,True,61192.0,Success
+ERC3643,120,False,36715.2,Recipient not approved or revoked
+ERC3643,121,False,36715.2,Recipient not approved or revoked
+ERC3643,122,True,61192.0,Success
+ERC3643,123,True,61192.0,Success
+ERC3643,124,False,36715.2,Sender in lockup
+ERC3643,125,False,36715.2,Recipient not approved or revoked
+ERC3643,126,True,61192.0,Success
+ERC3643,127,False,36715.2,Recipient not approved or revoked
+ERC3643,128,False,36715.2,Recipient not approved or revoked
+ERC3643,129,False,36715.2,Sender in lockup
+ERC3643,130,True,61192.0,Success
+ERC3643,131,False,36715.2,Recipient not approved or revoked
+ERC3643,132,False,36715.2,Recipient not approved or revoked
+ERC3643,133,True,61192.0,Success
+ERC3643,134,True,61192.0,Success
+ERC3643,135,False,36715.2,Recipient not approved or revoked
+ERC3643,136,False,36715.2,Recipient not approved or revoked
+ERC3643,137,True,61192.0,Success
+ERC3643,138,False,36715.2,Sender in lockup
+ERC3643,139,False,36715.2,Recipient not approved or revoked
+ERC3643,140,False,36715.2,Sender in lockup
+ERC3643,141,True,61192.0,Success
+ERC3643,142,True,61192.0,Success
+ERC3643,143,False,36715.2,Recipient not approved or revoked
+ERC3643,144,False,36715.2,Recipient not approved or revoked
+ERC3643,145,True,61192.0,Success
+ERC3643,146,True,61192.0,Success
+ERC3643,147,True,61192.0,Success
+ERC3643,148,False,36715.2,Recipient not approved or revoked
+ERC3643,149,True,61192.0,Success
+ERC3643,150,False,36715.2,Sender in lockup
+ERC3643,151,True,61192.0,Success
+ERC3643,152,False,36715.2,Recipient not approved or revoked
+ERC3643,153,True,61192.0,Success
+ERC3643,154,True,61192.0,Success
+ERC3643,155,True,61192.0,Success
+ERC3643,156,True,61192.0,Success
+ERC3643,157,False,36715.2,Sender in lockup
+ERC3643,158,True,61192.0,Success
+ERC3643,159,True,61192.0,Success
+ERC3643,160,False,36715.2,Recipient not approved or revoked
+ERC3643,161,False,36715.2,Sender revoked
+ERC3643,162,False,36715.2,Sender revoked
+ERC3643,163,False,36715.2,Recipient not approved or revoked
+ERC3643,164,False,36715.2,Recipient not approved or revoked
+ERC3643,165,True,61192.0,Success
+ERC3643,166,True,61192.0,Success
+ERC3643,167,False,36715.2,Recipient not approved or revoked
+ERC3643,168,False,36715.2,Recipient not approved or revoked
+ERC3643,169,False,36715.2,Recipient not approved or revoked
+ERC3643,170,False,36715.2,Recipient not approved or revoked
+ERC3643,171,True,61192.0,Success
+ERC3643,172,True,61192.0,Success
+ERC3643,173,True,61192.0,Success
+ERC3643,174,False,36715.2,Recipient not approved or revoked
+ERC3643,175,True,61192.0,Success
+ERC3643,176,True,61192.0,Success
+ERC3643,177,True,61192.0,Success
+ERC3643,178,False,36715.2,Recipient not approved or revoked
+ERC3643,179,True,61192.0,Success
+ERC3643,180,True,61192.0,Success
+ERC3643,181,True,61192.0,Success
+ERC3643,182,False,36715.2,Recipient not approved or revoked
+ERC3643,183,True,61192.0,Success
+ERC3643,184,False,36715.2,Recipient not approved or revoked
+ERC3643,185,True,61192.0,Success
+ERC3643,186,True,61192.0,Success
+ERC3643,187,False,36715.2,Sender revoked
+ERC3643,188,True,61192.0,Success
+ERC3643,189,True,61192.0,Success
+ERC3643,190,False,36715.2,Recipient not approved or revoked
+ERC3643,191,True,61192.0,Success
+ERC3643,192,False,36715.2,Sender revoked
+ERC3643,193,True,61192.0,Success
+ERC3643,194,True,61192.0,Success
+ERC3643,195,False,36715.2,Sender revoked
+ERC3643,196,True,61192.0,Success
+ERC3643,197,True,61192.0,Success
+ERC3643,198,True,61192.0,Success
+ERC3643,199,False,36715.2,Recipient not approved or revoked
+ERC3643,200,True,61192.0,Success
+ERC3643,201,False,36715.2,Recipient not approved or revoked
+ERC3643,202,True,61192.0,Success
+ERC3643,203,False,36715.2,Recipient not approved or revoked
+ERC3643,204,False,36715.2,Recipient not approved or revoked
+ERC3643,205,False,36715.2,Recipient not approved or revoked
+ERC3643,206,True,61192.0,Success
+ERC3643,207,False,36715.2,Recipient not approved or revoked
+ERC3643,208,False,36715.2,Recipient not approved or revoked
+ERC3643,209,False,36715.2,Recipient not approved or revoked
+ERC3643,210,True,61192.0,Success
+ERC3643,211,False,36715.2,Sender in lockup
+ERC3643,212,False,36715.2,Recipient not approved or revoked
+ERC3643,213,False,36715.2,Recipient not approved or revoked
+ERC3643,214,False,36715.2,Recipient not approved or revoked
+ERC3643,215,True,61192.0,Success
+ERC3643,216,True,61192.0,Success
+ERC3643,217,False,36715.2,Recipient not approved or revoked
+ERC3643,218,True,61192.0,Success
+ERC3643,219,True,61192.0,Success
+ERC3643,220,True,61192.0,Success
+ERC3643,221,True,61192.0,Success
+ERC3643,222,False,36715.2,Recipient not approved or revoked
+ERC3643,223,False,36715.2,Sender revoked
+ERC3643,224,False,36715.2,Recipient not approved or revoked
+ERC3643,225,True,61192.0,Success
+ERC3643,226,False,36715.2,Sender in lockup
+ERC3643,227,True,61192.0,Success
+ERC3643,228,False,36715.2,Sender revoked
+ERC3643,229,False,36715.2,Recipient not approved or revoked
+ERC3643,230,True,61192.0,Success
+ERC3643,231,True,61192.0,Success
+ERC3643,232,True,61192.0,Success
+ERC3643,233,False,36715.2,Recipient not approved or revoked
+ERC3643,234,True,61192.0,Success
+ERC3643,235,False,36715.2,Sender revoked
+ERC3643,236,True,61192.0,Success
+ERC3643,237,True,61192.0,Success
+ERC3643,238,True,61192.0,Success
+ERC3643,239,False,36715.2,Recipient not approved or revoked
+ERC3643,240,False,36715.2,Recipient not approved or revoked
+ERC3643,241,False,36715.2,Recipient not approved or revoked
+ERC3643,242,False,36715.2,Recipient not approved or revoked
+ERC3643,243,True,61192.0,Success
+ERC3643,244,True,61192.0,Success
+ERC3643,245,False,36715.2,Sender revoked
+ERC3643,246,False,36715.2,Recipient not approved or revoked
+ERC3643,247,False,36715.2,Recipient not approved or revoked
+ERC3643,248,False,36715.2,Recipient not approved or revoked
+ERC3643,249,False,36715.2,Sender in lockup
+ERC3643,250,False,36715.2,Recipient not approved or revoked
+ERC3643,251,True,61192.0,Success
+ERC3643,252,True,61192.0,Success
+ERC3643,253,False,36715.2,Recipient not approved or revoked
+ERC3643,254,True,61192.0,Success
+ERC3643,255,True,61192.0,Success
+ERC3643,256,False,36715.2,Recipient not approved or revoked
+ERC3643,257,True,61192.0,Success
+ERC3643,258,True,61192.0,Success
+ERC3643,259,False,36715.2,Recipient not approved or revoked
+ERC3643,260,True,61192.0,Success
+ERC3643,261,False,36715.2,Recipient not approved or revoked
+ERC3643,262,False,36715.2,Recipient not approved or revoked
+ERC3643,263,True,61192.0,Success
+ERC3643,264,False,36715.2,Recipient not approved or revoked
+ERC3643,265,False,36715.2,Sender in lockup
+ERC3643,266,True,61192.0,Success
+ERC3643,267,False,36715.2,Sender in lockup
+ERC3643,268,False,36715.2,Sender revoked
+ERC3643,269,True,61192.0,Success
+ERC3643,270,True,61192.0,Success
+ERC3643,271,False,36715.2,Sender revoked
+ERC3643,272,True,61192.0,Success
+ERC3643,273,False,36715.2,Recipient not approved or revoked
+ERC3643,274,False,36715.2,Recipient not approved or revoked
+ERC3643,275,True,61192.0,Success
+ERC3643,276,False,36715.2,Recipient not approved or revoked
+ERC3643,277,False,36715.2,Recipient not approved or revoked
+ERC3643,278,True,61192.0,Success
+ERC3643,279,True,61192.0,Success
+ERC3643,280,False,36715.2,Sender in lockup
+ERC3643,281,True,61192.0,Success
+ERC3643,282,True,61192.0,Success
+ERC3643,283,True,61192.0,Success
+ERC3643,284,False,36715.2,Recipient not approved or revoked
+ERC3643,285,False,36715.2,Recipient not approved or revoked
+ERC3643,286,True,61192.0,Success
+ERC3643,287,True,61192.0,Success
+ERC3643,288,False,36715.2,Recipient not approved or revoked
+ERC3643,289,True,61192.0,Success
+ERC3643,290,False,36715.2,Recipient not approved or revoked
+ERC3643,291,True,61192.0,Success
+ERC3643,292,True,61192.0,Success
+ERC3643,293,True,61192.0,Success
+ERC3643,294,True,61192.0,Success
+ERC3643,295,False,36715.2,Recipient not approved or revoked
+ERC3643,296,False,36715.2,Recipient not approved or revoked
+ERC3643,297,True,61192.0,Success
+ERC3643,298,False,36715.2,Sender revoked
+ERC3643,299,True,61192.0,Success
+ERC3643,300,False,36715.2,Recipient not approved or revoked
+ERC3643,301,False,36715.2,Recipient not approved or revoked
+ERC3643,302,True,61192.0,Success
+ERC3643,303,False,36715.2,Recipient not approved or revoked
+ERC3643,304,True,61192.0,Success
+ERC3643,305,True,61192.0,Success
+ERC3643,306,True,61192.0,Success
+ERC3643,307,False,36715.2,Recipient not approved or revoked
+ERC3643,308,True,61192.0,Success
+ERC3643,309,False,36715.2,Recipient not approved or revoked
+ERC3643,310,True,61192.0,Success
+ERC3643,311,False,36715.2,Recipient not approved or revoked
+ERC3643,312,False,36715.2,Sender in lockup
+ERC3643,313,True,61192.0,Success
+ERC3643,314,False,36715.2,Recipient not approved or revoked
+ERC3643,315,True,61192.0,Success
+ERC3643,316,True,61192.0,Success
+ERC3643,317,True,61192.0,Success
+ERC3643,318,False,36715.2,Sender in lockup
+ERC3643,319,True,61192.0,Success
+ERC3643,320,True,61192.0,Success
+ERC3643,321,False,36715.2,Recipient not approved or revoked
+ERC3643,322,True,61192.0,Success
+ERC3643,323,False,36715.2,Recipient not approved or revoked
+ERC3643,324,True,61192.0,Success
+ERC3643,325,False,36715.2,Sender in lockup
+ERC3643,326,False,36715.2,Sender in lockup
+ERC3643,327,True,61192.0,Success
+ERC3643,328,False,36715.2,Recipient not approved or revoked
+ERC3643,329,True,61192.0,Success
+ERC3643,330,False,36715.2,Recipient not approved or revoked
+ERC3643,331,False,36715.2,Recipient not approved or revoked
+ERC3643,332,True,61192.0,Success
+ERC3643,333,True,61192.0,Success
+ERC3643,334,True,61192.0,Success
+ERC3643,335,False,36715.2,Recipient not approved or revoked
+ERC3643,336,True,61192.0,Success
+ERC3643,337,True,61192.0,Success
+ERC3643,338,False,36715.2,Recipient not approved or revoked
+ERC3643,339,True,61192.0,Success
+ERC3643,340,True,61192.0,Success
+ERC3643,341,True,61192.0,Success
+ERC3643,342,True,61192.0,Success
+ERC3643,343,False,36715.2,Sender revoked
+ERC3643,344,True,61192.0,Success
+ERC3643,345,False,36715.2,Sender in lockup
+ERC3643,346,False,36715.2,Recipient not approved or revoked
+ERC3643,347,True,61192.0,Success
+ERC3643,348,True,61192.0,Success
+ERC3643,349,True,61192.0,Success
+ERC3643,350,False,36715.2,Recipient not approved or revoked
+ERC3643,351,False,36715.2,Recipient not approved or revoked
+ERC3643,352,False,36715.2,Sender revoked
+ERC3643,353,False,36715.2,Recipient not approved or revoked
+ERC3643,354,False,36715.2,Recipient not approved or revoked
+ERC3643,355,False,36715.2,Sender revoked
+ERC3643,356,False,36715.2,Sender in lockup
+ERC3643,357,True,61192.0,Success
+ERC3643,358,False,36715.2,Sender in lockup
+ERC3643,359,True,61192.0,Success
+ERC3643,360,False,36715.2,Recipient not approved or revoked
+ERC3643,361,True,61192.0,Success
+ERC3643,362,True,61192.0,Success
+ERC3643,363,True,61192.0,Success
+ERC3643,364,True,61192.0,Success
+ERC3643,365,False,36715.2,Recipient not approved or revoked
+ERC3643,366,True,61192.0,Success
+ERC3643,367,True,61192.0,Success
+ERC3643,368,False,36715.2,Recipient not approved or revoked
+ERC3643,369,False,36715.2,Sender revoked
+ERC3643,370,True,61192.0,Success
+ERC3643,371,True,61192.0,Success
+ERC3643,372,False,36715.2,Sender revoked
+ERC3643,373,False,36715.2,Sender revoked
+ERC3643,374,False,36715.2,Sender revoked
+ERC3643,375,False,36715.2,Recipient not approved or revoked
+ERC3643,376,False,36715.2,Recipient not approved or revoked
+ERC3643,377,False,36715.2,Recipient not approved or revoked
+ERC3643,378,False,36715.2,Recipient not approved or revoked
+ERC3643,379,False,36715.2,Recipient not approved or revoked
+ERC3643,380,True,61192.0,Success
+ERC3643,381,True,61192.0,Success
+ERC3643,382,True,61192.0,Success
+ERC3643,383,True,61192.0,Success
+ERC3643,384,True,61192.0,Success
+ERC3643,385,True,61192.0,Success
+ERC3643,386,True,61192.0,Success
+ERC3643,387,False,36715.2,Sender revoked
+ERC3643,388,False,36715.2,Recipient not approved or revoked
+ERC3643,389,False,36715.2,Recipient not approved or revoked
+ERC3643,390,False,36715.2,Recipient not approved or revoked
+ERC3643,391,True,61192.0,Success
+ERC3643,392,False,36715.2,Sender in lockup
+ERC3643,393,False,36715.2,Recipient not approved or revoked
+ERC3643,394,True,61192.0,Success
+ERC3643,395,False,36715.2,Recipient not approved or revoked
+ERC3643,396,True,61192.0,Success
+ERC3643,397,True,61192.0,Success
+ERC3643,398,True,61192.0,Success
+ERC3643,399,True,61192.0,Success
+ERC3643,400,True,61192.0,Success
+ERC3643,401,True,61192.0,Success
+ERC3643,402,True,61192.0,Success
+ERC3643,403,True,61192.0,Success
+ERC3643,404,True,61192.0,Success
+ERC3643,405,True,61192.0,Success
+ERC3643,406,True,61192.0,Success
+ERC3643,407,True,61192.0,Success
+ERC3643,408,True,61192.0,Success
+ERC3643,409,True,61192.0,Success
+ERC3643,410,True,61192.0,Success
+ERC3643,411,True,61192.0,Success
+ERC3643,412,False,36715.2,Recipient not approved or revoked
+ERC3643,413,True,61192.0,Success
+ERC3643,414,True,61192.0,Success
+ERC3643,415,True,61192.0,Success
+ERC3643,416,False,36715.2,Sender revoked
+ERC3643,417,True,61192.0,Success
+ERC3643,418,True,61192.0,Success
+ERC3643,419,False,36715.2,Recipient not approved or revoked
+ERC3643,420,False,36715.2,Sender in lockup
+ERC3643,421,False,36715.2,Sender in lockup
+ERC3643,422,False,36715.2,Sender in lockup
+ERC3643,423,False,36715.2,Recipient not approved or revoked
+ERC3643,424,True,61192.0,Success
+ERC3643,425,False,36715.2,Recipient not approved or revoked
+ERC3643,426,True,61192.0,Success
+ERC3643,427,False,36715.2,Sender in lockup
+ERC3643,428,False,36715.2,Recipient not approved or revoked
+ERC3643,429,True,61192.0,Success
+ERC3643,430,True,61192.0,Success
+ERC3643,431,False,36715.2,Sender in lockup
+ERC3643,432,False,36715.2,Recipient not approved or revoked
+ERC3643,433,False,36715.2,Recipient not approved or revoked
+ERC3643,434,True,61192.0,Success
+ERC3643,435,False,36715.2,Recipient not approved or revoked
+ERC3643,436,False,36715.2,Recipient not approved or revoked
+ERC3643,437,False,36715.2,Sender revoked
+ERC3643,438,False,36715.2,Recipient not approved or revoked
+ERC3643,439,True,61192.0,Success
+ERC3643,440,True,61192.0,Success
+ERC3643,441,False,36715.2,Sender in lockup
+ERC3643,442,True,61192.0,Success
+ERC3643,443,False,36715.2,Recipient not approved or revoked
+ERC3643,444,True,61192.0,Success
+ERC3643,445,False,36715.2,Sender in lockup
+ERC3643,446,True,61192.0,Success
+ERC3643,447,True,61192.0,Success
+ERC3643,448,False,36715.2,Sender revoked
+ERC3643,449,True,61192.0,Success
+ERC3643,450,True,61192.0,Success
+ERC3643,451,True,61192.0,Success
+ERC3643,452,False,36715.2,Recipient not approved or revoked
+ERC3643,453,False,36715.2,Sender revoked
+ERC3643,454,False,36715.2,Recipient not approved or revoked
+ERC3643,455,True,61192.0,Success
+ERC3643,456,False,36715.2,Recipient not approved or revoked
+ERC3643,457,True,61192.0,Success
+ERC3643,458,False,36715.2,Recipient not approved or revoked
+ERC3643,459,True,61192.0,Success
+ERC3643,460,False,36715.2,Recipient not approved or revoked
+ERC3643,461,False,36715.2,Recipient not approved or revoked
+ERC3643,462,False,36715.2,Recipient not approved or revoked
+ERC3643,463,False,36715.2,Sender revoked
+ERC3643,464,False,36715.2,Recipient not approved or revoked
+ERC3643,465,False,36715.2,Recipient not approved or revoked
+ERC3643,466,False,36715.2,Recipient not approved or revoked
+ERC3643,467,True,61192.0,Success
+ERC3643,468,False,36715.2,Recipient not approved or revoked
+ERC3643,469,True,61192.0,Success
+ERC3643,470,True,61192.0,Success
+ERC3643,471,True,61192.0,Success
+ERC3643,472,True,61192.0,Success
+ERC3643,473,False,36715.2,Recipient not approved or revoked
+ERC3643,474,False,36715.2,Recipient not approved or revoked
+ERC3643,475,True,61192.0,Success
+ERC3643,476,False,36715.2,Recipient not approved or revoked
+ERC3643,477,False,36715.2,Recipient not approved or revoked
+ERC3643,478,False,36715.2,Recipient not approved or revoked
+ERC3643,479,True,61192.0,Success
+ERC3643,480,False,36715.2,Recipient not approved or revoked
+ERC3643,481,False,36715.2,Sender revoked
+ERC3643,482,False,36715.2,Recipient not approved or revoked
+ERC3643,483,False,36715.2,Recipient not approved or revoked
+ERC3643,484,False,36715.2,Sender revoked
+ERC3643,485,False,36715.2,Recipient not approved or revoked
+ERC3643,486,True,61192.0,Success
+ERC3643,487,True,61192.0,Success
+ERC3643,488,False,36715.2,Recipient not approved or revoked
+ERC3643,489,True,61192.0,Success
+ERC3643,490,True,61192.0,Success
+ERC3643,491,True,61192.0,Success
+ERC3643,492,True,61192.0,Success
+ERC3643,493,False,36715.2,Recipient not approved or revoked
+ERC3643,494,True,61192.0,Success
+ERC3643,495,False,36715.2,Recipient not approved or revoked
+ERC3643,496,False,36715.2,Recipient not approved or revoked
+ERC3643,497,True,61192.0,Success
+ERC3643,498,True,61192.0,Success
+ERC3643,499,False,36715.2,Recipient not approved or revoked
+ERC3643,500,False,36715.2,Recipient not approved or revoked
+ERC3643,501,True,61192.0,Success
+ERC3643,502,False,36715.2,Sender revoked
+ERC3643,503,True,61192.0,Success
+ERC3643,504,False,36715.2,Recipient not approved or revoked
+ERC3643,505,False,36715.2,Recipient not approved or revoked
+ERC3643,506,False,36715.2,Recipient not approved or revoked
+ERC3643,507,True,61192.0,Success
+ERC3643,508,False,36715.2,Recipient not approved or revoked
+ERC3643,509,True,61192.0,Success
+ERC3643,510,False,36715.2,Sender revoked
+ERC3643,511,True,61192.0,Success
+ERC3643,512,False,36715.2,Recipient not approved or revoked
+ERC3643,513,False,36715.2,Recipient not approved or revoked
+ERC3643,514,True,61192.0,Success
+ERC3643,515,False,36715.2,Sender in lockup
+ERC3643,516,True,61192.0,Success
+ERC3643,517,True,61192.0,Success
+ERC3643,518,True,61192.0,Success
+ERC3643,519,True,61192.0,Success
+ERC3643,520,False,36715.2,Sender revoked
+ERC3643,521,True,61192.0,Success
+ERC3643,522,True,61192.0,Success
+ERC3643,523,True,61192.0,Success
+ERC3643,524,True,61192.0,Success
+ERC3643,525,True,61192.0,Success
+ERC3643,526,True,61192.0,Success
+ERC3643,527,True,61192.0,Success
+ERC3643,528,True,61192.0,Success
+ERC3643,529,False,36715.2,Recipient not approved or revoked
+ERC3643,530,True,61192.0,Success
+ERC3643,531,True,61192.0,Success
+ERC3643,532,False,36715.2,Recipient not approved or revoked
+ERC3643,533,True,61192.0,Success
+ERC3643,534,True,61192.0,Success
+ERC3643,535,True,61192.0,Success
+ERC3643,536,False,36715.2,Sender revoked
+ERC3643,537,True,61192.0,Success
+ERC3643,538,True,61192.0,Success
+ERC3643,539,False,36715.2,Recipient not approved or revoked
+ERC3643,540,True,61192.0,Success
+ERC3643,541,True,61192.0,Success
+ERC3643,542,False,36715.2,Recipient not approved or revoked
+ERC3643,543,False,36715.2,Sender revoked
+ERC3643,544,True,61192.0,Success
+ERC3643,545,False,36715.2,Recipient not approved or revoked
+ERC3643,546,True,61192.0,Success
+ERC3643,547,True,61192.0,Success
+ERC3643,548,True,61192.0,Success
+ERC3643,549,False,36715.2,Recipient not approved or revoked
+ERC3643,550,False,36715.2,Recipient not approved or revoked
+ERC3643,551,False,36715.2,Sender revoked
+ERC3643,552,True,61192.0,Success
+ERC3643,553,True,61192.0,Success
+ERC3643,554,False,36715.2,Recipient not approved or revoked
+ERC3643,555,True,61192.0,Success
+ERC3643,556,False,36715.2,Recipient not approved or revoked
+ERC3643,557,False,36715.2,Recipient not approved or revoked
+ERC3643,558,True,61192.0,Success
+ERC3643,559,False,36715.2,Sender revoked
+ERC3643,560,True,61192.0,Success
+ERC3643,561,False,36715.2,Recipient not approved or revoked
+ERC3643,562,False,36715.2,Recipient not approved or revoked
+ERC3643,563,True,61192.0,Success
+ERC3643,564,False,36715.2,Recipient not approved or revoked
+ERC3643,565,False,36715.2,Recipient not approved or revoked
+ERC3643,566,True,61192.0,Success
+ERC3643,567,False,36715.2,Sender in lockup
+ERC3643,568,True,61192.0,Success
+ERC3643,569,False,36715.2,Recipient not approved or revoked
+ERC3643,570,True,61192.0,Success
+ERC3643,571,False,36715.2,Recipient not approved or revoked
+ERC3643,572,False,36715.2,Recipient not approved or revoked
+ERC3643,573,False,36715.2,Recipient not approved or revoked
+ERC3643,574,False,36715.2,Recipient not approved or revoked
+ERC3643,575,False,36715.2,Recipient not approved or revoked
+ERC3643,576,True,61192.0,Success
+ERC3643,577,False,36715.2,Sender revoked
+ERC3643,578,False,36715.2,Recipient not approved or revoked
+ERC3643,579,False,36715.2,Sender revoked
+ERC3643,580,False,36715.2,Recipient not approved or revoked
+ERC3643,581,False,36715.2,Recipient not approved or revoked
+ERC3643,582,True,61192.0,Success
+ERC3643,583,False,36715.2,Recipient not approved or revoked
+ERC3643,584,True,61192.0,Success
+ERC3643,585,False,36715.2,Sender revoked
+ERC3643,586,True,61192.0,Success
+ERC3643,587,True,61192.0,Success
+ERC3643,588,False,36715.2,Recipient not approved or revoked
+ERC3643,589,True,61192.0,Success
+ERC3643,590,True,61192.0,Success
+ERC3643,591,False,36715.2,Sender in lockup
+ERC3643,592,True,61192.0,Success
+ERC3643,593,True,61192.0,Success
+ERC3643,594,False,36715.2,Recipient not approved or revoked
+ERC3643,595,False,36715.2,Recipient not approved or revoked
+ERC3643,596,False,36715.2,Recipient not approved or revoked
+ERC3643,597,True,61192.0,Success
+ERC3643,598,True,61192.0,Success
+ERC3643,599,True,61192.0,Success
+ERC3643,600,False,36715.2,Recipient not approved or revoked
+ERC3643,601,True,61192.0,Success
+ERC3643,602,True,61192.0,Success
+ERC3643,603,False,36715.2,Recipient not approved or revoked
+ERC3643,604,False,36715.2,Sender revoked
+ERC3643,605,True,61192.0,Success
+ERC3643,606,True,61192.0,Success
+ERC3643,607,True,61192.0,Success
+ERC3643,608,False,36715.2,Sender revoked
+ERC3643,609,False,36715.2,Sender revoked
+ERC3643,610,False,36715.2,Sender in lockup
+ERC3643,611,False,36715.2,Sender revoked
+ERC3643,612,False,36715.2,Sender revoked
+ERC3643,613,True,61192.0,Success
+ERC3643,614,True,61192.0,Success
+ERC3643,615,True,61192.0,Success
+ERC3643,616,False,36715.2,Recipient not approved or revoked
+ERC3643,617,True,61192.0,Success
+ERC3643,618,True,61192.0,Success
+ERC3643,619,False,36715.2,Recipient not approved or revoked
+ERC3643,620,True,61192.0,Success
+ERC3643,621,False,36715.2,Recipient not approved or revoked
+ERC3643,622,True,61192.0,Success
+ERC3643,623,True,61192.0,Success
+ERC3643,624,True,61192.0,Success
+ERC3643,625,False,36715.2,Recipient not approved or revoked
+ERC3643,626,True,61192.0,Success
+ERC3643,627,False,36715.2,Sender revoked
+ERC3643,628,False,36715.2,Recipient not approved or revoked
+ERC3643,629,False,36715.2,Sender in lockup
+ERC3643,630,False,36715.2,Recipient not approved or revoked
+ERC3643,631,True,61192.0,Success
+ERC3643,632,False,36715.2,Recipient not approved or revoked
+ERC3643,633,True,61192.0,Success
+ERC3643,634,True,61192.0,Success
+ERC3643,635,True,61192.0,Success
+ERC3643,636,False,36715.2,Sender revoked
+ERC3643,637,False,36715.2,Sender in lockup
+ERC3643,638,True,61192.0,Success
+ERC3643,639,True,61192.0,Success
+ERC3643,640,True,61192.0,Success
+ERC3643,641,False,36715.2,Recipient not approved or revoked
+ERC3643,642,False,36715.2,Sender revoked
+ERC3643,643,True,61192.0,Success
+ERC3643,644,False,36715.2,Recipient not approved or revoked
+ERC3643,645,True,61192.0,Success
+ERC3643,646,True,61192.0,Success
+ERC3643,647,True,61192.0,Success
+ERC3643,648,False,36715.2,Recipient not approved or revoked
+ERC3643,649,False,36715.2,Sender revoked
+ERC3643,650,False,36715.2,Recipient not approved or revoked
+ERC3643,651,False,36715.2,Recipient not approved or revoked
+ERC3643,652,True,61192.0,Success
+ERC3643,653,True,61192.0,Success
+ERC3643,654,False,36715.2,Recipient not approved or revoked
+ERC3643,655,True,61192.0,Success
+ERC3643,656,False,36715.2,Recipient not approved or revoked
+ERC3643,657,True,61192.0,Success
+ERC3643,658,True,61192.0,Success
+ERC3643,659,False,36715.2,Recipient not approved or revoked
+ERC3643,660,False,36715.2,Recipient not approved or revoked
+ERC3643,661,False,36715.2,Recipient not approved or revoked
+ERC3643,662,True,61192.0,Success
+ERC3643,663,False,36715.2,Recipient not approved or revoked
+ERC3643,664,False,36715.2,Recipient not approved or revoked
+ERC3643,665,False,36715.2,Recipient not approved or revoked
+ERC3643,666,False,36715.2,Recipient not approved or revoked
+ERC3643,667,True,61192.0,Success
+ERC3643,668,False,36715.2,Recipient not approved or revoked
+ERC3643,669,True,61192.0,Success
+ERC3643,670,True,61192.0,Success
+ERC3643,671,False,36715.2,Sender revoked
+ERC3643,672,False,36715.2,Recipient not approved or revoked
+ERC3643,673,False,36715.2,Recipient not approved or revoked
+ERC3643,674,True,61192.0,Success
+ERC3643,675,False,36715.2,Recipient not approved or revoked
+ERC3643,676,False,36715.2,Recipient not approved or revoked
+ERC3643,677,True,61192.0,Success
+ERC3643,678,False,36715.2,Recipient not approved or revoked
+ERC3643,679,False,36715.2,Recipient not approved or revoked
+ERC3643,680,False,36715.2,Recipient not approved or revoked
+ERC3643,681,True,61192.0,Success
+ERC3643,682,False,36715.2,Sender in lockup
+ERC3643,683,False,36715.2,Sender in lockup
+ERC3643,684,False,36715.2,Sender in lockup
+ERC3643,685,False,36715.2,Recipient not approved or revoked
+ERC3643,686,False,36715.2,Recipient not approved or revoked
+ERC3643,687,False,36715.2,Sender in lockup
+ERC3643,688,True,61192.0,Success
+ERC3643,689,False,36715.2,Recipient not approved or revoked
+ERC3643,690,True,61192.0,Success
+ERC3643,691,True,61192.0,Success
+ERC3643,692,True,61192.0,Success
+ERC3643,693,True,61192.0,Success
+ERC3643,694,True,61192.0,Success
+ERC3643,695,True,61192.0,Success
+ERC3643,696,True,61192.0,Success
+ERC3643,697,True,61192.0,Success
+ERC3643,698,False,36715.2,Recipient not approved or revoked
+ERC3643,699,True,61192.0,Success
+ERC3643,700,True,61192.0,Success
+ERC3643,701,False,36715.2,Recipient not approved or revoked
+ERC3643,702,True,61192.0,Success
+ERC3643,703,False,36715.2,Recipient not approved or revoked
+ERC3643,704,True,61192.0,Success
+ERC3643,705,False,36715.2,Recipient not approved or revoked
+ERC3643,706,False,36715.2,Recipient not approved or revoked
+ERC3643,707,True,61192.0,Success
+ERC3643,708,False,36715.2,Sender revoked
+ERC3643,709,True,61192.0,Success
+ERC3643,710,True,61192.0,Success
+ERC3643,711,False,36715.2,Recipient not approved or revoked
+ERC3643,712,True,61192.0,Success
+ERC3643,713,True,61192.0,Success
+ERC3643,714,True,61192.0,Success
+ERC3643,715,False,36715.2,Recipient not approved or revoked
+ERC3643,716,False,36715.2,Sender in lockup
+ERC3643,717,True,61192.0,Success
+ERC3643,718,True,61192.0,Success
+ERC3643,719,False,36715.2,Sender in lockup
+ERC3643,720,False,36715.2,Recipient not approved or revoked
+ERC3643,721,False,36715.2,Recipient not approved or revoked
+ERC3643,722,False,36715.2,Recipient not approved or revoked
+ERC3643,723,True,61192.0,Success
+ERC3643,724,False,36715.2,Recipient not approved or revoked
+ERC3643,725,False,36715.2,Recipient not approved or revoked
+ERC3643,726,True,61192.0,Success
+ERC3643,727,True,61192.0,Success
+ERC3643,728,False,36715.2,Recipient not approved or revoked
+ERC3643,729,True,61192.0,Success
+ERC3643,730,True,61192.0,Success
+ERC3643,731,True,61192.0,Success
+ERC3643,732,False,36715.2,Recipient not approved or revoked
+ERC3643,733,False,36715.2,Recipient not approved or revoked
+ERC3643,734,True,61192.0,Success
+ERC3643,735,True,61192.0,Success
+ERC3643,736,True,61192.0,Success
+ERC3643,737,False,36715.2,Sender in lockup
+ERC3643,738,False,36715.2,Recipient not approved or revoked
+ERC3643,739,False,36715.2,Recipient not approved or revoked
+ERC3643,740,True,61192.0,Success
+ERC3643,741,False,36715.2,Sender revoked
+ERC3643,742,True,61192.0,Success
+ERC3643,743,False,36715.2,Sender revoked
+ERC3643,744,False,36715.2,Recipient not approved or revoked
+ERC3643,745,True,61192.0,Success
+ERC3643,746,False,36715.2,Recipient not approved or revoked
+ERC3643,747,False,36715.2,Recipient not approved or revoked
+ERC3643,748,True,61192.0,Success
+ERC3643,749,False,36715.2,Sender revoked
+ERC3643,750,False,36715.2,Sender revoked
+ERC3643,751,True,61192.0,Success
+ERC3643,752,False,36715.2,Recipient not approved or revoked
+ERC3643,753,True,61192.0,Success
+ERC3643,754,False,36715.2,Recipient not approved or revoked
+ERC3643,755,False,36715.2,Recipient not approved or revoked
+ERC3643,756,True,61192.0,Success
+ERC3643,757,False,36715.2,Recipient not approved or revoked
+ERC3643,758,True,61192.0,Success
+ERC3643,759,True,61192.0,Success
+ERC3643,760,False,36715.2,Recipient not approved or revoked
+ERC3643,761,True,61192.0,Success
+ERC3643,762,False,36715.2,Sender in lockup
+ERC3643,763,True,61192.0,Success
+ERC3643,764,True,61192.0,Success
+ERC3643,765,False,36715.2,Sender revoked
+ERC3643,766,True,61192.0,Success
+ERC3643,767,True,61192.0,Success
+ERC3643,768,True,61192.0,Success
+ERC3643,769,False,36715.2,Recipient not approved or revoked
+ERC3643,770,False,36715.2,Recipient not approved or revoked
+ERC3643,771,True,61192.0,Success
+ERC3643,772,True,61192.0,Success
+ERC3643,773,False,36715.2,Sender in lockup
+ERC3643,774,True,61192.0,Success
+ERC3643,775,True,61192.0,Success
+ERC3643,776,True,61192.0,Success
+ERC3643,777,True,61192.0,Success
+ERC3643,778,True,61192.0,Success
+ERC3643,779,True,61192.0,Success
+ERC3643,780,True,61192.0,Success
+ERC3643,781,False,36715.2,Sender in lockup
+ERC3643,782,True,61192.0,Success
+ERC3643,783,False,36715.2,Recipient not approved or revoked
+ERC3643,784,False,36715.2,Recipient not approved or revoked
+ERC3643,785,True,61192.0,Success
+ERC3643,786,True,61192.0,Success
+ERC3643,787,False,36715.2,Recipient not approved or revoked
+ERC3643,788,True,61192.0,Success
+ERC3643,789,False,36715.2,Recipient not approved or revoked
+ERC3643,790,False,36715.2,Recipient not approved or revoked
+ERC3643,791,False,36715.2,Sender revoked
+ERC3643,792,False,36715.2,Recipient not approved or revoked
+ERC3643,793,True,61192.0,Success
+ERC3643,794,True,61192.0,Success
+ERC3643,795,False,36715.2,Sender in lockup
+ERC3643,796,True,61192.0,Success
+ERC3643,797,True,61192.0,Success
+ERC3643,798,True,61192.0,Success
+ERC3643,799,False,36715.2,Recipient not approved or revoked
+ERC3643,800,False,36715.2,Recipient not approved or revoked
+ERC3643,801,True,61192.0,Success
+ERC3643,802,True,61192.0,Success
+ERC3643,803,True,61192.0,Success
+ERC3643,804,False,36715.2,Recipient not approved or revoked
+ERC3643,805,False,36715.2,Sender revoked
+ERC3643,806,True,61192.0,Success
+ERC3643,807,True,61192.0,Success
+ERC3643,808,False,36715.2,Recipient not approved or revoked
+ERC3643,809,False,36715.2,Sender in lockup
+ERC3643,810,True,61192.0,Success
+ERC3643,811,True,61192.0,Success
+ERC3643,812,True,61192.0,Success
+ERC3643,813,False,36715.2,Recipient not approved or revoked
+ERC3643,814,True,61192.0,Success
+ERC3643,815,False,36715.2,Recipient not approved or revoked
+ERC3643,816,False,36715.2,Recipient not approved or revoked
+ERC3643,817,False,36715.2,Recipient not approved or revoked
+ERC3643,818,True,61192.0,Success
+ERC3643,819,True,61192.0,Success
+ERC3643,820,False,36715.2,Sender revoked
+ERC3643,821,True,61192.0,Success
+ERC3643,822,False,36715.2,Sender in lockup
+ERC3643,823,True,61192.0,Success
+ERC3643,824,False,36715.2,Recipient not approved or revoked
+ERC3643,825,False,36715.2,Recipient not approved or revoked
+ERC3643,826,False,36715.2,Sender in lockup
+ERC3643,827,False,36715.2,Sender revoked
+ERC3643,828,True,61192.0,Success
+ERC3643,829,True,61192.0,Success
+ERC3643,830,True,61192.0,Success
+ERC3643,831,False,36715.2,Sender in lockup
+ERC3643,832,False,36715.2,Recipient not approved or revoked
+ERC3643,833,False,36715.2,Sender in lockup
+ERC3643,834,True,61192.0,Success
+ERC3643,835,True,61192.0,Success
+ERC3643,836,True,61192.0,Success
+ERC3643,837,False,36715.2,Recipient not approved or revoked
+ERC3643,838,True,61192.0,Success
+ERC3643,839,True,61192.0,Success
+ERC3643,840,True,61192.0,Success
+ERC3643,841,False,36715.2,Recipient not approved or revoked
+ERC3643,842,True,61192.0,Success
+ERC3643,843,True,61192.0,Success
+ERC3643,844,False,36715.2,Recipient not approved or revoked
+ERC3643,845,False,36715.2,Recipient not approved or revoked
+ERC3643,846,True,61192.0,Success
+ERC3643,847,False,36715.2,Sender revoked
+ERC3643,848,False,36715.2,Sender revoked
+ERC3643,849,True,61192.0,Success
+ERC3643,850,False,36715.2,Recipient not approved or revoked
+ERC3643,851,True,61192.0,Success
+ERC3643,852,False,36715.2,Sender in lockup
+ERC3643,853,False,36715.2,Sender revoked
+ERC3643,854,False,36715.2,Sender in lockup
+ERC3643,855,False,36715.2,Recipient not approved or revoked
+ERC3643,856,False,36715.2,Sender in lockup
+ERC3643,857,True,61192.0,Success
+ERC3643,858,True,61192.0,Success
+ERC3643,859,False,36715.2,Recipient not approved or revoked
+ERC3643,860,True,61192.0,Success
+ERC3643,861,True,61192.0,Success
+ERC3643,862,False,36715.2,Recipient not approved or revoked
+ERC3643,863,False,36715.2,Sender revoked
+ERC3643,864,False,36715.2,Sender revoked
+ERC3643,865,True,61192.0,Success
+ERC3643,866,True,61192.0,Success
+ERC3643,867,True,61192.0,Success
+ERC3643,868,True,61192.0,Success
+ERC3643,869,True,61192.0,Success
+ERC3643,870,False,36715.2,Recipient not approved or revoked
+ERC3643,871,True,61192.0,Success
+ERC3643,872,True,61192.0,Success
+ERC3643,873,True,61192.0,Success
+ERC3643,874,True,61192.0,Success
+ERC3643,875,True,61192.0,Success
+ERC3643,876,False,36715.2,Recipient not approved or revoked
+ERC3643,877,False,36715.2,Recipient not approved or revoked
+ERC3643,878,False,36715.2,Recipient not approved or revoked
+ERC3643,879,False,36715.2,Sender revoked
+ERC3643,880,False,36715.2,Recipient not approved or revoked
+ERC3643,881,True,61192.0,Success
+ERC3643,882,True,61192.0,Success
+ERC3643,883,True,61192.0,Success
+ERC3643,884,False,36715.2,Recipient not approved or revoked
+ERC3643,885,True,61192.0,Success
+ERC3643,886,True,61192.0,Success
+ERC3643,887,True,61192.0,Success
+ERC3643,888,False,36715.2,Sender in lockup
+ERC3643,889,False,36715.2,Sender in lockup
+ERC3643,890,True,61192.0,Success
+ERC3643,891,True,61192.0,Success
+ERC3643,892,True,61192.0,Success
+ERC3643,893,True,61192.0,Success
+ERC3643,894,True,61192.0,Success
+ERC3643,895,False,36715.2,Sender in lockup
+ERC3643,896,True,61192.0,Success
+ERC3643,897,False,36715.2,Recipient not approved or revoked
+ERC3643,898,True,61192.0,Success
+ERC3643,899,True,61192.0,Success
+ERC3643,900,False,36715.2,Sender revoked
+ERC3643,901,True,61192.0,Success
+ERC3643,902,True,61192.0,Success
+ERC3643,903,False,36715.2,Recipient not approved or revoked
+ERC3643,904,True,61192.0,Success
+ERC3643,905,False,36715.2,Sender revoked
+ERC3643,906,True,61192.0,Success
+ERC3643,907,True,61192.0,Success
+ERC3643,908,False,36715.2,Recipient not approved or revoked
+ERC3643,909,False,36715.2,Sender revoked
+ERC3643,910,True,61192.0,Success
+ERC3643,911,False,36715.2,Sender in lockup
+ERC3643,912,False,36715.2,Sender in lockup
+ERC3643,913,True,61192.0,Success
+ERC3643,914,False,36715.2,Recipient not approved or revoked
+ERC3643,915,False,36715.2,Recipient not approved or revoked
+ERC3643,916,True,61192.0,Success
+ERC3643,917,False,36715.2,Sender revoked
+ERC3643,918,False,36715.2,Sender in lockup
+ERC3643,919,False,36715.2,Recipient not approved or revoked
+ERC3643,920,False,36715.2,Sender in lockup
+ERC3643,921,True,61192.0,Success
+ERC3643,922,False,36715.2,Recipient not approved or revoked
+ERC3643,923,True,61192.0,Success
+ERC3643,924,False,36715.2,Recipient not approved or revoked
+ERC3643,925,False,36715.2,Recipient not approved or revoked
+ERC3643,926,False,36715.2,Recipient not approved or revoked
+ERC3643,927,False,36715.2,Sender in lockup
+ERC3643,928,True,61192.0,Success
+ERC3643,929,True,61192.0,Success
+ERC3643,930,True,61192.0,Success
+ERC3643,931,True,61192.0,Success
+ERC3643,932,True,61192.0,Success
+ERC3643,933,False,36715.2,Recipient not approved or revoked
+ERC3643,934,True,61192.0,Success
+ERC3643,935,False,36715.2,Recipient not approved or revoked
+ERC3643,936,True,61192.0,Success
+ERC3643,937,True,61192.0,Success
+ERC3643,938,True,61192.0,Success
+ERC3643,939,False,36715.2,Recipient not approved or revoked
+ERC3643,940,False,36715.2,Recipient not approved or revoked
+ERC3643,941,True,61192.0,Success
+ERC3643,942,True,61192.0,Success
+ERC3643,943,True,61192.0,Success
+ERC3643,944,True,61192.0,Success
+ERC3643,945,False,36715.2,Recipient not approved or revoked
+ERC3643,946,False,36715.2,Recipient not approved or revoked
+ERC3643,947,True,61192.0,Success
+ERC3643,948,True,61192.0,Success
+ERC3643,949,True,61192.0,Success
+ERC3643,950,True,61192.0,Success
+ERC3643,951,True,61192.0,Success
+ERC3643,952,False,36715.2,Recipient not approved or revoked
+ERC3643,953,True,61192.0,Success
+ERC3643,954,True,61192.0,Success
+ERC3643,955,False,36715.2,Recipient not approved or revoked
+ERC3643,956,True,61192.0,Success
+ERC3643,957,True,61192.0,Success
+ERC3643,958,True,61192.0,Success
+ERC3643,959,False,36715.2,Recipient not approved or revoked
+ERC3643,960,False,36715.2,Recipient not approved or revoked
+ERC3643,961,False,36715.2,Recipient not approved or revoked
+ERC3643,962,False,36715.2,Recipient not approved or revoked
+ERC3643,963,False,36715.2,Recipient not approved or revoked
+ERC3643,964,True,61192.0,Success
+ERC3643,965,True,61192.0,Success
+ERC3643,966,True,61192.0,Success
+ERC3643,967,True,61192.0,Success
+ERC3643,968,False,36715.2,Recipient not approved or revoked
+ERC3643,969,False,36715.2,Sender in lockup
+ERC3643,970,False,36715.2,Recipient not approved or revoked
+ERC3643,971,True,61192.0,Success
+ERC3643,972,False,36715.2,Recipient not approved or revoked
+ERC3643,973,False,36715.2,Sender in lockup
+ERC3643,974,False,36715.2,Sender revoked
+ERC3643,975,False,36715.2,Recipient not approved or revoked
+ERC3643,976,False,36715.2,Recipient not approved or revoked
+ERC3643,977,False,36715.2,Sender revoked
+ERC3643,978,True,61192.0,Success
+ERC3643,979,False,36715.2,Recipient not approved or revoked
+ERC3643,980,True,61192.0,Success
+ERC3643,981,False,36715.2,Sender in lockup
+ERC3643,982,True,61192.0,Success
+ERC3643,983,False,36715.2,Sender revoked
+ERC3643,984,False,36715.2,Recipient not approved or revoked
+ERC3643,985,False,36715.2,Sender in lockup
+ERC3643,986,False,36715.2,Recipient not approved or revoked
+ERC3643,987,True,61192.0,Success
+ERC3643,988,False,36715.2,Sender in lockup
+ERC3643,989,False,36715.2,Recipient not approved or revoked
+ERC3643,990,True,61192.0,Success
+ERC3643,991,False,36715.2,Recipient not approved or revoked
+ERC3643,992,True,61192.0,Success
+ERC3643,993,True,61192.0,Success
+ERC3643,994,False,36715.2,Recipient not approved or revoked
+ERC3643,995,True,61192.0,Success
+ERC3643,996,True,61192.0,Success
+ERC3643,997,True,61192.0,Success
+ERC3643,998,False,36715.2,Recipient not approved or revoked
+ERC3643,999,False,36715.2,Sender in lockup
+HYBRID,0,True,70000.0,Success
+HYBRID,1,False,42000.0,Not whitelisted
+HYBRID,2,True,70000.0,Success
+HYBRID,3,False,42000.0,Not whitelisted
+HYBRID,4,True,70000.0,Success
+HYBRID,5,True,70000.0,Success
+HYBRID,6,False,42000.0,Not whitelisted
+HYBRID,7,True,70000.0,Success
+HYBRID,8,False,42000.0,Not whitelisted
+HYBRID,9,False,42000.0,Not whitelisted
+HYBRID,10,True,70000.0,Success
+HYBRID,11,True,70000.0,Success
+HYBRID,12,False,42000.0,Not whitelisted
+HYBRID,13,False,42000.0,Not whitelisted
+HYBRID,14,True,70000.0,Success
+HYBRID,15,False,42000.0,Not whitelisted
+HYBRID,16,True,70000.0,Success
+HYBRID,17,True,70000.0,Success
+HYBRID,18,True,70000.0,Success
+HYBRID,19,False,42000.0,Not whitelisted
+HYBRID,20,False,42000.0,Not in GENERAL partition
+HYBRID,21,False,42000.0,Not whitelisted
+HYBRID,22,False,42000.0,Not whitelisted
+HYBRID,23,False,42000.0,Not in GENERAL partition
+HYBRID,24,True,70000.0,Success
+HYBRID,25,True,70000.0,Success
+HYBRID,26,False,42000.0,Not whitelisted
+HYBRID,27,False,42000.0,Not whitelisted
+HYBRID,28,True,70000.0,Success
+HYBRID,29,True,70000.0,Success
+HYBRID,30,True,70000.0,Success
+HYBRID,31,False,42000.0,Not whitelisted
+HYBRID,32,False,42000.0,Not whitelisted
+HYBRID,33,False,42000.0,Not whitelisted
+HYBRID,34,False,42000.0,Not whitelisted
+HYBRID,35,True,70000.0,Success
+HYBRID,36,False,42000.0,Not whitelisted
+HYBRID,37,False,42000.0,Not whitelisted
+HYBRID,38,False,42000.0,Not whitelisted
+HYBRID,39,True,70000.0,Success
+HYBRID,40,True,70000.0,Success
+HYBRID,41,False,42000.0,Not whitelisted
+HYBRID,42,True,70000.0,Success
+HYBRID,43,True,70000.0,Success
+HYBRID,44,False,42000.0,Not whitelisted
+HYBRID,45,False,42000.0,Not whitelisted
+HYBRID,46,True,70000.0,Success
+HYBRID,47,False,42000.0,Not in GENERAL partition
+HYBRID,48,True,70000.0,Success
+HYBRID,49,False,42000.0,Not whitelisted
+HYBRID,50,False,42000.0,Not whitelisted
+HYBRID,51,True,70000.0,Success
+HYBRID,52,True,70000.0,Success
+HYBRID,53,False,42000.0,Not whitelisted
+HYBRID,54,False,42000.0,Not in GENERAL partition
+HYBRID,55,False,42000.0,Not whitelisted
+HYBRID,56,True,70000.0,Success
+HYBRID,57,False,42000.0,Not whitelisted
+HYBRID,58,True,70000.0,Success
+HYBRID,59,False,42000.0,Not whitelisted
+HYBRID,60,False,42000.0,Not whitelisted
+HYBRID,61,False,42000.0,Not whitelisted
+HYBRID,62,True,70000.0,Success
+HYBRID,63,False,42000.0,Not whitelisted
+HYBRID,64,True,70000.0,Success
+HYBRID,65,False,42000.0,Not whitelisted
+HYBRID,66,False,42000.0,Not whitelisted
+HYBRID,67,False,42000.0,Not whitelisted
+HYBRID,68,True,70000.0,Success
+HYBRID,69,True,70000.0,Success
+HYBRID,70,False,42000.0,Not whitelisted
+HYBRID,71,True,70000.0,Success
+HYBRID,72,True,70000.0,Success
+HYBRID,73,False,42000.0,Not whitelisted
+HYBRID,74,False,42000.0,Not whitelisted
+HYBRID,75,False,42000.0,Not whitelisted
+HYBRID,76,False,42000.0,Not in GENERAL partition
+HYBRID,77,False,42000.0,Not whitelisted
+HYBRID,78,False,42000.0,Not whitelisted
+HYBRID,79,True,70000.0,Success
+HYBRID,80,True,70000.0,Success
+HYBRID,81,True,70000.0,Success
+HYBRID,82,True,70000.0,Success
+HYBRID,83,True,70000.0,Success
+HYBRID,84,False,42000.0,Not whitelisted
+HYBRID,85,False,42000.0,Not whitelisted
+HYBRID,86,False,42000.0,Not whitelisted
+HYBRID,87,True,70000.0,Success
+HYBRID,88,False,42000.0,Not whitelisted
+HYBRID,89,False,42000.0,Not whitelisted
+HYBRID,90,True,70000.0,Success
+HYBRID,91,True,70000.0,Success
+HYBRID,92,False,42000.0,Not whitelisted
+HYBRID,93,True,70000.0,Success
+HYBRID,94,False,42000.0,Not whitelisted
+HYBRID,95,False,42000.0,Not whitelisted
+HYBRID,96,False,42000.0,Not whitelisted
+HYBRID,97,False,42000.0,Not whitelisted
+HYBRID,98,True,70000.0,Success
+HYBRID,99,False,42000.0,Not whitelisted
+HYBRID,100,False,42000.0,Not in GENERAL partition
+HYBRID,101,False,42000.0,Not whitelisted
+HYBRID,102,True,70000.0,Success
+HYBRID,103,True,70000.0,Success
+HYBRID,104,False,42000.0,Not whitelisted
+HYBRID,105,False,42000.0,Not whitelisted
+HYBRID,106,True,70000.0,Success
+HYBRID,107,False,42000.0,Not whitelisted
+HYBRID,108,False,42000.0,Not whitelisted
+HYBRID,109,False,42000.0,Not whitelisted
+HYBRID,110,False,42000.0,Not whitelisted
+HYBRID,111,True,70000.0,Success
+HYBRID,112,False,42000.0,Not whitelisted
+HYBRID,113,False,42000.0,Not whitelisted
+HYBRID,114,True,70000.0,Success
+HYBRID,115,False,42000.0,Not whitelisted
+HYBRID,116,False,42000.0,Not whitelisted
+HYBRID,117,True,70000.0,Success
+HYBRID,118,True,70000.0,Success
+HYBRID,119,False,42000.0,Not whitelisted
+HYBRID,120,True,70000.0,Success
+HYBRID,121,False,42000.0,Not whitelisted
+HYBRID,122,True,70000.0,Success
+HYBRID,123,False,42000.0,Not whitelisted
+HYBRID,124,False,42000.0,Not whitelisted
+HYBRID,125,False,42000.0,Not whitelisted
+HYBRID,126,False,42000.0,Not whitelisted
+HYBRID,127,False,42000.0,Not whitelisted
+HYBRID,128,False,42000.0,Not whitelisted
+HYBRID,129,False,42000.0,Not whitelisted
+HYBRID,130,True,70000.0,Success
+HYBRID,131,False,42000.0,Not whitelisted
+HYBRID,132,False,42000.0,Not whitelisted
+HYBRID,133,True,70000.0,Success
+HYBRID,134,False,42000.0,Not whitelisted
+HYBRID,135,True,70000.0,Success
+HYBRID,136,False,42000.0,Not in GENERAL partition
+HYBRID,137,False,42000.0,Not in GENERAL partition
+HYBRID,138,False,42000.0,Not in GENERAL partition
+HYBRID,139,False,42000.0,Not whitelisted
+HYBRID,140,True,70000.0,Success
+HYBRID,141,False,42000.0,Not in GENERAL partition
+HYBRID,142,True,70000.0,Success
+HYBRID,143,False,42000.0,Not whitelisted
+HYBRID,144,False,42000.0,Not in GENERAL partition
+HYBRID,145,True,70000.0,Success
+HYBRID,146,True,70000.0,Success
+HYBRID,147,False,42000.0,Not whitelisted
+HYBRID,148,False,42000.0,Not whitelisted
+HYBRID,149,False,42000.0,Not whitelisted
+HYBRID,150,False,42000.0,Not whitelisted
+HYBRID,151,False,42000.0,Not whitelisted
+HYBRID,152,False,42000.0,Not whitelisted
+HYBRID,153,True,70000.0,Success
+HYBRID,154,False,42000.0,Not whitelisted
+HYBRID,155,True,70000.0,Success
+HYBRID,156,False,42000.0,Not whitelisted
+HYBRID,157,True,70000.0,Success
+HYBRID,158,True,70000.0,Success
+HYBRID,159,False,42000.0,Not whitelisted
+HYBRID,160,False,42000.0,Not whitelisted
+HYBRID,161,False,42000.0,Not whitelisted
+HYBRID,162,False,42000.0,Not whitelisted
+HYBRID,163,True,70000.0,Success
+HYBRID,164,False,42000.0,Not whitelisted
+HYBRID,165,True,70000.0,Success
+HYBRID,166,True,70000.0,Success
+HYBRID,167,False,42000.0,Not whitelisted
+HYBRID,168,False,42000.0,Not whitelisted
+HYBRID,169,False,42000.0,Not whitelisted
+HYBRID,170,False,42000.0,Not whitelisted
+HYBRID,171,True,70000.0,Success
+HYBRID,172,True,70000.0,Success
+HYBRID,173,False,42000.0,Not whitelisted
+HYBRID,174,False,42000.0,Not whitelisted
+HYBRID,175,True,70000.0,Success
+HYBRID,176,False,42000.0,Not whitelisted
+HYBRID,177,True,70000.0,Success
+HYBRID,178,False,42000.0,Not whitelisted
+HYBRID,179,False,42000.0,Not whitelisted
+HYBRID,180,True,70000.0,Success
+HYBRID,181,True,70000.0,Success
+HYBRID,182,False,42000.0,Not whitelisted
+HYBRID,183,False,42000.0,Not whitelisted
+HYBRID,184,False,42000.0,Not whitelisted
+HYBRID,185,True,70000.0,Success
+HYBRID,186,True,70000.0,Success
+HYBRID,187,False,42000.0,Not whitelisted
+HYBRID,188,True,70000.0,Success
+HYBRID,189,False,42000.0,Not whitelisted
+HYBRID,190,False,42000.0,Not whitelisted
+HYBRID,191,True,70000.0,Success
+HYBRID,192,False,42000.0,Not whitelisted
+HYBRID,193,True,70000.0,Success
+HYBRID,194,True,70000.0,Success
+HYBRID,195,False,42000.0,Not whitelisted
+HYBRID,196,True,70000.0,Success
+HYBRID,197,False,42000.0,Not whitelisted
+HYBRID,198,True,70000.0,Success
+HYBRID,199,False,42000.0,Not whitelisted
+HYBRID,200,True,70000.0,Success
+HYBRID,201,False,42000.0,Not in GENERAL partition
+HYBRID,202,True,70000.0,Success
+HYBRID,203,False,42000.0,Not whitelisted
+HYBRID,204,False,42000.0,Not whitelisted
+HYBRID,205,False,42000.0,Not in GENERAL partition
+HYBRID,206,True,70000.0,Success
+HYBRID,207,False,42000.0,Not whitelisted
+HYBRID,208,False,42000.0,Not whitelisted
+HYBRID,209,False,42000.0,Not whitelisted
+HYBRID,210,True,70000.0,Success
+HYBRID,211,False,42000.0,Not whitelisted
+HYBRID,212,False,42000.0,Not whitelisted
+HYBRID,213,False,42000.0,Not whitelisted
+HYBRID,214,False,42000.0,Not whitelisted
+HYBRID,215,False,42000.0,Not whitelisted
+HYBRID,216,True,70000.0,Success
+HYBRID,217,False,42000.0,Not whitelisted
+HYBRID,218,False,42000.0,Not whitelisted
+HYBRID,219,True,70000.0,Success
+HYBRID,220,False,42000.0,Not whitelisted
+HYBRID,221,True,70000.0,Success
+HYBRID,222,False,42000.0,Not whitelisted
+HYBRID,223,False,42000.0,Not whitelisted
+HYBRID,224,False,42000.0,Not whitelisted
+HYBRID,225,True,70000.0,Success
+HYBRID,226,True,70000.0,Success
+HYBRID,227,True,70000.0,Success
+HYBRID,228,True,70000.0,Success
+HYBRID,229,False,42000.0,Not whitelisted
+HYBRID,230,True,70000.0,Success
+HYBRID,231,False,42000.0,Not whitelisted
+HYBRID,232,True,70000.0,Success
+HYBRID,233,False,42000.0,Not whitelisted
+HYBRID,234,True,70000.0,Success
+HYBRID,235,False,42000.0,Not whitelisted
+HYBRID,236,False,42000.0,Not whitelisted
+HYBRID,237,True,70000.0,Success
+HYBRID,238,False,42000.0,Not whitelisted
+HYBRID,239,False,42000.0,Not whitelisted
+HYBRID,240,True,70000.0,Success
+HYBRID,241,False,42000.0,Not whitelisted
+HYBRID,242,False,42000.0,Not in GENERAL partition
+HYBRID,243,False,42000.0,Not whitelisted
+HYBRID,244,True,70000.0,Success
+HYBRID,245,True,70000.0,Success
+HYBRID,246,False,42000.0,Not whitelisted
+HYBRID,247,False,42000.0,Not whitelisted
+HYBRID,248,False,42000.0,Not whitelisted
+HYBRID,249,False,42000.0,Not whitelisted
+HYBRID,250,False,42000.0,Not whitelisted
+HYBRID,251,True,70000.0,Success
+HYBRID,252,True,70000.0,Success
+HYBRID,253,False,42000.0,Not whitelisted
+HYBRID,254,False,42000.0,Not whitelisted
+HYBRID,255,True,70000.0,Success
+HYBRID,256,False,42000.0,Not whitelisted
+HYBRID,257,True,70000.0,Success
+HYBRID,258,False,42000.0,Not whitelisted
+HYBRID,259,False,42000.0,Not whitelisted
+HYBRID,260,False,42000.0,Not whitelisted
+HYBRID,261,False,42000.0,Not whitelisted
+HYBRID,262,False,42000.0,Not whitelisted
+HYBRID,263,False,42000.0,Not whitelisted
+HYBRID,264,False,42000.0,Not whitelisted
+HYBRID,265,True,70000.0,Success
+HYBRID,266,True,70000.0,Success
+HYBRID,267,False,42000.0,Not whitelisted
+HYBRID,268,False,42000.0,Not whitelisted
+HYBRID,269,True,70000.0,Success
+HYBRID,270,False,42000.0,Not whitelisted
+HYBRID,271,False,42000.0,Not whitelisted
+HYBRID,272,False,42000.0,Not whitelisted
+HYBRID,273,False,42000.0,Not whitelisted
+HYBRID,274,False,42000.0,Not in GENERAL partition
+HYBRID,275,True,70000.0,Success
+HYBRID,276,False,42000.0,Not whitelisted
+HYBRID,277,False,42000.0,Not whitelisted
+HYBRID,278,True,70000.0,Success
+HYBRID,279,False,42000.0,Not in GENERAL partition
+HYBRID,280,True,70000.0,Success
+HYBRID,281,True,70000.0,Success
+HYBRID,282,True,70000.0,Success
+HYBRID,283,True,70000.0,Success
+HYBRID,284,True,70000.0,Success
+HYBRID,285,False,42000.0,Not whitelisted
+HYBRID,286,False,42000.0,Not in GENERAL partition
+HYBRID,287,True,70000.0,Success
+HYBRID,288,False,42000.0,Not in GENERAL partition
+HYBRID,289,True,70000.0,Success
+HYBRID,290,False,42000.0,Not whitelisted
+HYBRID,291,False,42000.0,Not in GENERAL partition
+HYBRID,292,False,42000.0,Not whitelisted
+HYBRID,293,True,70000.0,Success
+HYBRID,294,True,70000.0,Success
+HYBRID,295,False,42000.0,Not whitelisted
+HYBRID,296,False,42000.0,Not whitelisted
+HYBRID,297,True,70000.0,Success
+HYBRID,298,True,70000.0,Success
+HYBRID,299,False,42000.0,Not in GENERAL partition
+HYBRID,300,False,42000.0,Not whitelisted
+HYBRID,301,True,70000.0,Success
+HYBRID,302,False,42000.0,Not in GENERAL partition
+HYBRID,303,True,70000.0,Success
+HYBRID,304,True,70000.0,Success
+HYBRID,305,True,70000.0,Success
+HYBRID,306,True,70000.0,Success
+HYBRID,307,False,42000.0,Not whitelisted
+HYBRID,308,True,70000.0,Success
+HYBRID,309,False,42000.0,Not whitelisted
+HYBRID,310,False,42000.0,Not in GENERAL partition
+HYBRID,311,False,42000.0,Not whitelisted
+HYBRID,312,False,42000.0,Not whitelisted
+HYBRID,313,True,70000.0,Success
+HYBRID,314,False,42000.0,Not whitelisted
+HYBRID,315,True,70000.0,Success
+HYBRID,316,True,70000.0,Success
+HYBRID,317,True,70000.0,Success
+HYBRID,318,True,70000.0,Success
+HYBRID,319,True,70000.0,Success
+HYBRID,320,True,70000.0,Success
+HYBRID,321,False,42000.0,Not whitelisted
+HYBRID,322,False,42000.0,Not whitelisted
+HYBRID,323,False,42000.0,Not whitelisted
+HYBRID,324,False,42000.0,Not in GENERAL partition
+HYBRID,325,True,70000.0,Success
+HYBRID,326,True,70000.0,Success
+HYBRID,327,True,70000.0,Success
+HYBRID,328,False,42000.0,Not whitelisted
+HYBRID,329,True,70000.0,Success
+HYBRID,330,False,42000.0,Not whitelisted
+HYBRID,331,False,42000.0,Not whitelisted
+HYBRID,332,True,70000.0,Success
+HYBRID,333,True,70000.0,Success
+HYBRID,334,True,70000.0,Success
+HYBRID,335,False,42000.0,Not whitelisted
+HYBRID,336,True,70000.0,Success
+HYBRID,337,True,70000.0,Success
+HYBRID,338,False,42000.0,Not whitelisted
+HYBRID,339,False,42000.0,Not whitelisted
+HYBRID,340,False,42000.0,Not whitelisted
+HYBRID,341,True,70000.0,Success
+HYBRID,342,True,70000.0,Success
+HYBRID,343,False,42000.0,Not whitelisted
+HYBRID,344,True,70000.0,Success
+HYBRID,345,True,70000.0,Success
+HYBRID,346,False,42000.0,Not whitelisted
+HYBRID,347,False,42000.0,Not whitelisted
+HYBRID,348,True,70000.0,Success
+HYBRID,349,False,42000.0,Not whitelisted
+HYBRID,350,False,42000.0,Not whitelisted
+HYBRID,351,False,42000.0,Not whitelisted
+HYBRID,352,True,70000.0,Success
+HYBRID,353,False,42000.0,Not whitelisted
+HYBRID,354,False,42000.0,Not in GENERAL partition
+HYBRID,355,False,42000.0,Not whitelisted
+HYBRID,356,False,42000.0,Not whitelisted
+HYBRID,357,True,70000.0,Success
+HYBRID,358,False,42000.0,Not whitelisted
+HYBRID,359,True,70000.0,Success
+HYBRID,360,False,42000.0,Not whitelisted
+HYBRID,361,True,70000.0,Success
+HYBRID,362,True,70000.0,Success
+HYBRID,363,False,42000.0,Not in GENERAL partition
+HYBRID,364,True,70000.0,Success
+HYBRID,365,False,42000.0,Not whitelisted
+HYBRID,366,False,42000.0,Not in GENERAL partition
+HYBRID,367,True,70000.0,Success
+HYBRID,368,False,42000.0,Not whitelisted
+HYBRID,369,False,42000.0,Not whitelisted
+HYBRID,370,False,42000.0,Not whitelisted
+HYBRID,371,True,70000.0,Success
+HYBRID,372,False,42000.0,Not whitelisted
+HYBRID,373,False,42000.0,Not whitelisted
+HYBRID,374,True,70000.0,Success
+HYBRID,375,False,42000.0,Not whitelisted
+HYBRID,376,False,42000.0,Not whitelisted
+HYBRID,377,False,42000.0,Not whitelisted
+HYBRID,378,False,42000.0,Not whitelisted
+HYBRID,379,False,42000.0,Not whitelisted
+HYBRID,380,True,70000.0,Success
+HYBRID,381,True,70000.0,Success
+HYBRID,382,False,42000.0,Not in GENERAL partition
+HYBRID,383,True,70000.0,Success
+HYBRID,384,False,42000.0,Not in GENERAL partition
+HYBRID,385,False,42000.0,Not whitelisted
+HYBRID,386,True,70000.0,Success
+HYBRID,387,False,42000.0,Not whitelisted
+HYBRID,388,False,42000.0,Not whitelisted
+HYBRID,389,False,42000.0,Not whitelisted
+HYBRID,390,False,42000.0,Not whitelisted
+HYBRID,391,False,42000.0,Not in GENERAL partition
+HYBRID,392,False,42000.0,Not whitelisted
+HYBRID,393,False,42000.0,Not in GENERAL partition
+HYBRID,394,True,70000.0,Success
+HYBRID,395,False,42000.0,Not whitelisted
+HYBRID,396,True,70000.0,Success
+HYBRID,397,False,42000.0,Not in GENERAL partition
+HYBRID,398,True,70000.0,Success
+HYBRID,399,True,70000.0,Success
+HYBRID,400,True,70000.0,Success
+HYBRID,401,False,42000.0,Not in GENERAL partition
+HYBRID,402,False,42000.0,Not whitelisted
+HYBRID,403,True,70000.0,Success
+HYBRID,404,False,42000.0,Not in GENERAL partition
+HYBRID,405,True,70000.0,Success
+HYBRID,406,False,42000.0,Not whitelisted
+HYBRID,407,False,42000.0,Not whitelisted
+HYBRID,408,False,42000.0,Not whitelisted
+HYBRID,409,False,42000.0,Not whitelisted
+HYBRID,410,False,42000.0,Not whitelisted
+HYBRID,411,True,70000.0,Success
+HYBRID,412,False,42000.0,Not whitelisted
+HYBRID,413,True,70000.0,Success
+HYBRID,414,False,42000.0,Not whitelisted
+HYBRID,415,True,70000.0,Success
+HYBRID,416,True,70000.0,Success
+HYBRID,417,True,70000.0,Success
+HYBRID,418,True,70000.0,Success
+HYBRID,419,False,42000.0,Not whitelisted
+HYBRID,420,True,70000.0,Success
+HYBRID,421,False,42000.0,Not in GENERAL partition
+HYBRID,422,True,70000.0,Success
+HYBRID,423,False,42000.0,Not whitelisted
+HYBRID,424,True,70000.0,Success
+HYBRID,425,False,42000.0,Not whitelisted
+HYBRID,426,True,70000.0,Success
+HYBRID,427,False,42000.0,Not whitelisted
+HYBRID,428,False,42000.0,Not whitelisted
+HYBRID,429,True,70000.0,Success
+HYBRID,430,False,42000.0,Not whitelisted
+HYBRID,431,False,42000.0,Not whitelisted
+HYBRID,432,False,42000.0,Not whitelisted
+HYBRID,433,False,42000.0,Not whitelisted
+HYBRID,434,True,70000.0,Success
+HYBRID,435,False,42000.0,Not whitelisted
+HYBRID,436,False,42000.0,Not whitelisted
+HYBRID,437,True,70000.0,Success
+HYBRID,438,False,42000.0,Not whitelisted
+HYBRID,439,True,70000.0,Success
+HYBRID,440,True,70000.0,Success
+HYBRID,441,False,42000.0,Not whitelisted
+HYBRID,442,False,42000.0,Not whitelisted
+HYBRID,443,False,42000.0,Not whitelisted
+HYBRID,444,False,42000.0,Not whitelisted
+HYBRID,445,True,70000.0,Success
+HYBRID,446,False,42000.0,Not whitelisted
+HYBRID,447,True,70000.0,Success
+HYBRID,448,False,42000.0,Not whitelisted
+HYBRID,449,True,70000.0,Success
+HYBRID,450,False,42000.0,Not whitelisted
+HYBRID,451,False,42000.0,Not whitelisted
+HYBRID,452,False,42000.0,Not whitelisted
+HYBRID,453,False,42000.0,Not whitelisted
+HYBRID,454,False,42000.0,Not whitelisted
+HYBRID,455,True,70000.0,Success
+HYBRID,456,False,42000.0,Not whitelisted
+HYBRID,457,True,70000.0,Success
+HYBRID,458,False,42000.0,Not whitelisted
+HYBRID,459,True,70000.0,Success
+HYBRID,460,False,42000.0,Not in GENERAL partition
+HYBRID,461,False,42000.0,Not whitelisted
+HYBRID,462,False,42000.0,Not whitelisted
+HYBRID,463,False,42000.0,Not whitelisted
+HYBRID,464,False,42000.0,Not whitelisted
+HYBRID,465,False,42000.0,Not whitelisted
+HYBRID,466,False,42000.0,Not whitelisted
+HYBRID,467,False,42000.0,Not whitelisted
+HYBRID,468,False,42000.0,Not whitelisted
+HYBRID,469,True,70000.0,Success
+HYBRID,470,True,70000.0,Success
+HYBRID,471,False,42000.0,Not whitelisted
+HYBRID,472,True,70000.0,Success
+HYBRID,473,False,42000.0,Not whitelisted
+HYBRID,474,False,42000.0,Not whitelisted
+HYBRID,475,False,42000.0,Not in GENERAL partition
+HYBRID,476,False,42000.0,Not whitelisted
+HYBRID,477,False,42000.0,Not in GENERAL partition
+HYBRID,478,False,42000.0,Not whitelisted
+HYBRID,479,True,70000.0,Success
+HYBRID,480,True,70000.0,Success
+HYBRID,481,False,42000.0,Not whitelisted
+HYBRID,482,False,42000.0,Not whitelisted
+HYBRID,483,False,42000.0,Not whitelisted
+HYBRID,484,False,42000.0,Not whitelisted
+HYBRID,485,False,42000.0,Not whitelisted
+HYBRID,486,False,42000.0,Not whitelisted
+HYBRID,487,True,70000.0,Success
+HYBRID,488,False,42000.0,Not whitelisted
+HYBRID,489,False,42000.0,Not whitelisted
+HYBRID,490,True,70000.0,Success
+HYBRID,491,False,42000.0,Not whitelisted
+HYBRID,492,True,70000.0,Success
+HYBRID,493,True,70000.0,Success
+HYBRID,494,True,70000.0,Success
+HYBRID,495,False,42000.0,Not whitelisted
+HYBRID,496,False,42000.0,Not whitelisted
+HYBRID,497,True,70000.0,Success
+HYBRID,498,False,42000.0,Not in GENERAL partition
+HYBRID,499,False,42000.0,Not whitelisted
+HYBRID,500,False,42000.0,Not whitelisted
+HYBRID,501,False,42000.0,Not whitelisted
+HYBRID,502,True,70000.0,Success
+HYBRID,503,True,70000.0,Success
+HYBRID,504,False,42000.0,Not whitelisted
+HYBRID,505,False,42000.0,Not whitelisted
+HYBRID,506,False,42000.0,Not whitelisted
+HYBRID,507,False,42000.0,Not in GENERAL partition
+HYBRID,508,False,42000.0,Not whitelisted
+HYBRID,509,False,42000.0,Not whitelisted
+HYBRID,510,True,70000.0,Success
+HYBRID,511,False,42000.0,Not whitelisted
+HYBRID,512,True,70000.0,Success
+HYBRID,513,False,42000.0,Not whitelisted
+HYBRID,514,True,70000.0,Success
+HYBRID,515,True,70000.0,Success
+HYBRID,516,True,70000.0,Success
+HYBRID,517,False,42000.0,Not whitelisted
+HYBRID,518,True,70000.0,Success
+HYBRID,519,True,70000.0,Success
+HYBRID,520,True,70000.0,Success
+HYBRID,521,True,70000.0,Success
+HYBRID,522,False,42000.0,Not in GENERAL partition
+HYBRID,523,False,42000.0,Not whitelisted
+HYBRID,524,False,42000.0,Not whitelisted
+HYBRID,525,True,70000.0,Success
+HYBRID,526,False,42000.0,Not whitelisted
+HYBRID,527,True,70000.0,Success
+HYBRID,528,True,70000.0,Success
+HYBRID,529,False,42000.0,Not whitelisted
+HYBRID,530,True,70000.0,Success
+HYBRID,531,False,42000.0,Not whitelisted
+HYBRID,532,False,42000.0,Not whitelisted
+HYBRID,533,True,70000.0,Success
+HYBRID,534,False,42000.0,Not whitelisted
+HYBRID,535,True,70000.0,Success
+HYBRID,536,True,70000.0,Success
+HYBRID,537,True,70000.0,Success
+HYBRID,538,False,42000.0,Not whitelisted
+HYBRID,539,False,42000.0,Not in GENERAL partition
+HYBRID,540,True,70000.0,Success
+HYBRID,541,True,70000.0,Success
+HYBRID,542,False,42000.0,Not whitelisted
+HYBRID,543,False,42000.0,Not whitelisted
+HYBRID,544,True,70000.0,Success
+HYBRID,545,False,42000.0,Not whitelisted
+HYBRID,546,False,42000.0,Not whitelisted
+HYBRID,547,True,70000.0,Success
+HYBRID,548,True,70000.0,Success
+HYBRID,549,False,42000.0,Not in GENERAL partition
+HYBRID,550,False,42000.0,Not whitelisted
+HYBRID,551,False,42000.0,Not whitelisted
+HYBRID,552,True,70000.0,Success
+HYBRID,553,True,70000.0,Success
+HYBRID,554,False,42000.0,Not whitelisted
+HYBRID,555,False,42000.0,Not in GENERAL partition
+HYBRID,556,False,42000.0,Not whitelisted
+HYBRID,557,False,42000.0,Not whitelisted
+HYBRID,558,True,70000.0,Success
+HYBRID,559,False,42000.0,Not whitelisted
+HYBRID,560,False,42000.0,Not in GENERAL partition
+HYBRID,561,False,42000.0,Not whitelisted
+HYBRID,562,False,42000.0,Not in GENERAL partition
+HYBRID,563,True,70000.0,Success
+HYBRID,564,False,42000.0,Not whitelisted
+HYBRID,565,False,42000.0,Not whitelisted
+HYBRID,566,True,70000.0,Success
+HYBRID,567,True,70000.0,Success
+HYBRID,568,True,70000.0,Success
+HYBRID,569,True,70000.0,Success
+HYBRID,570,False,42000.0,Not whitelisted
+HYBRID,571,False,42000.0,Not whitelisted
+HYBRID,572,True,70000.0,Success
+HYBRID,573,False,42000.0,Not in GENERAL partition
+HYBRID,574,False,42000.0,Not whitelisted
+HYBRID,575,False,42000.0,Not whitelisted
+HYBRID,576,True,70000.0,Success
+HYBRID,577,True,70000.0,Success
+HYBRID,578,False,42000.0,Not whitelisted
+HYBRID,579,True,70000.0,Success
+HYBRID,580,True,70000.0,Success
+HYBRID,581,False,42000.0,Not in GENERAL partition
+HYBRID,582,False,42000.0,Not in GENERAL partition
+HYBRID,583,False,42000.0,Not whitelisted
+HYBRID,584,False,42000.0,Not whitelisted
+HYBRID,585,True,70000.0,Success
+HYBRID,586,True,70000.0,Success
+HYBRID,587,False,42000.0,Not in GENERAL partition
+HYBRID,588,False,42000.0,Not whitelisted
+HYBRID,589,True,70000.0,Success
+HYBRID,590,False,42000.0,Not whitelisted
+HYBRID,591,False,42000.0,Not whitelisted
+HYBRID,592,True,70000.0,Success
+HYBRID,593,True,70000.0,Success
+HYBRID,594,False,42000.0,Not whitelisted
+HYBRID,595,False,42000.0,Not whitelisted
+HYBRID,596,False,42000.0,Not whitelisted
+HYBRID,597,True,70000.0,Success
+HYBRID,598,False,42000.0,Not in GENERAL partition
+HYBRID,599,False,42000.0,Not whitelisted
+HYBRID,600,False,42000.0,Not whitelisted
+HYBRID,601,False,42000.0,Not whitelisted
+HYBRID,602,False,42000.0,Not whitelisted
+HYBRID,603,False,42000.0,Not in GENERAL partition
+HYBRID,604,True,70000.0,Success
+HYBRID,605,False,42000.0,Not whitelisted
+HYBRID,606,True,70000.0,Success
+HYBRID,607,False,42000.0,Not whitelisted
+HYBRID,608,False,42000.0,Not whitelisted
+HYBRID,609,False,42000.0,Not whitelisted
+HYBRID,610,False,42000.0,Not whitelisted
+HYBRID,611,False,42000.0,Not whitelisted
+HYBRID,612,False,42000.0,Not whitelisted
+HYBRID,613,True,70000.0,Success
+HYBRID,614,True,70000.0,Success
+HYBRID,615,False,42000.0,Not whitelisted
+HYBRID,616,False,42000.0,Not whitelisted
+HYBRID,617,False,42000.0,Not in GENERAL partition
+HYBRID,618,True,70000.0,Success
+HYBRID,619,False,42000.0,Not whitelisted
+HYBRID,620,True,70000.0,Success
+HYBRID,621,False,42000.0,Not whitelisted
+HYBRID,622,True,70000.0,Success
+HYBRID,623,False,42000.0,Not whitelisted
+HYBRID,624,True,70000.0,Success
+HYBRID,625,False,42000.0,Not whitelisted
+HYBRID,626,False,42000.0,Not whitelisted
+HYBRID,627,True,70000.0,Success
+HYBRID,628,False,42000.0,Not whitelisted
+HYBRID,629,True,70000.0,Success
+HYBRID,630,False,42000.0,Not whitelisted
+HYBRID,631,True,70000.0,Success
+HYBRID,632,False,42000.0,Not whitelisted
+HYBRID,633,False,42000.0,Not whitelisted
+HYBRID,634,True,70000.0,Success
+HYBRID,635,False,42000.0,Not whitelisted
+HYBRID,636,True,70000.0,Success
+HYBRID,637,False,42000.0,Not whitelisted
+HYBRID,638,False,42000.0,Not whitelisted
+HYBRID,639,True,70000.0,Success
+HYBRID,640,True,70000.0,Success
+HYBRID,641,False,42000.0,Not whitelisted
+HYBRID,642,True,70000.0,Success
+HYBRID,643,True,70000.0,Success
+HYBRID,644,False,42000.0,Not whitelisted
+HYBRID,645,False,42000.0,Not whitelisted
+HYBRID,646,True,70000.0,Success
+HYBRID,647,True,70000.0,Success
+HYBRID,648,False,42000.0,Not whitelisted
+HYBRID,649,True,70000.0,Success
+HYBRID,650,False,42000.0,Not whitelisted
+HYBRID,651,False,42000.0,Not whitelisted
+HYBRID,652,True,70000.0,Success
+HYBRID,653,False,42000.0,Not whitelisted
+HYBRID,654,False,42000.0,Not whitelisted
+HYBRID,655,True,70000.0,Success
+HYBRID,656,False,42000.0,Not whitelisted
+HYBRID,657,True,70000.0,Success
+HYBRID,658,True,70000.0,Success
+HYBRID,659,False,42000.0,Not whitelisted
+HYBRID,660,False,42000.0,Not whitelisted
+HYBRID,661,False,42000.0,Not whitelisted
+HYBRID,662,False,42000.0,Not whitelisted
+HYBRID,663,False,42000.0,Not whitelisted
+HYBRID,664,False,42000.0,Not whitelisted
+HYBRID,665,False,42000.0,Not in GENERAL partition
+HYBRID,666,False,42000.0,Not whitelisted
+HYBRID,667,False,42000.0,Not whitelisted
+HYBRID,668,False,42000.0,Not whitelisted
+HYBRID,669,False,42000.0,Not whitelisted
+HYBRID,670,False,42000.0,Not whitelisted
+HYBRID,671,False,42000.0,Not whitelisted
+HYBRID,672,False,42000.0,Not whitelisted
+HYBRID,673,False,42000.0,Not in GENERAL partition
+HYBRID,674,True,70000.0,Success
+HYBRID,675,False,42000.0,Not whitelisted
+HYBRID,676,False,42000.0,Not whitelisted
+HYBRID,677,True,70000.0,Success
+HYBRID,678,False,42000.0,Not whitelisted
+HYBRID,679,False,42000.0,Not whitelisted
+HYBRID,680,False,42000.0,Not whitelisted
+HYBRID,681,False,42000.0,Not whitelisted
+HYBRID,682,False,42000.0,Not whitelisted
+HYBRID,683,True,70000.0,Success
+HYBRID,684,True,70000.0,Success
+HYBRID,685,False,42000.0,Not whitelisted
+HYBRID,686,False,42000.0,Not whitelisted
+HYBRID,687,True,70000.0,Success
+HYBRID,688,True,70000.0,Success
+HYBRID,689,False,42000.0,Not whitelisted
+HYBRID,690,False,42000.0,Not whitelisted
+HYBRID,691,True,70000.0,Success
+HYBRID,692,True,70000.0,Success
+HYBRID,693,False,42000.0,Not whitelisted
+HYBRID,694,True,70000.0,Success
+HYBRID,695,True,70000.0,Success
+HYBRID,696,False,42000.0,Not whitelisted
+HYBRID,697,False,42000.0,Not in GENERAL partition
+HYBRID,698,False,42000.0,Not whitelisted
+HYBRID,699,True,70000.0,Success
+HYBRID,700,False,42000.0,Not whitelisted
+HYBRID,701,True,70000.0,Success
+HYBRID,702,True,70000.0,Success
+HYBRID,703,False,42000.0,Not whitelisted
+HYBRID,704,True,70000.0,Success
+HYBRID,705,False,42000.0,Not whitelisted
+HYBRID,706,False,42000.0,Not whitelisted
+HYBRID,707,True,70000.0,Success
+HYBRID,708,True,70000.0,Success
+HYBRID,709,False,42000.0,Not whitelisted
+HYBRID,710,False,42000.0,Not whitelisted
+HYBRID,711,False,42000.0,Not in GENERAL partition
+HYBRID,712,True,70000.0,Success
+HYBRID,713,False,42000.0,Not whitelisted
+HYBRID,714,True,70000.0,Success
+HYBRID,715,False,42000.0,Not whitelisted
+HYBRID,716,False,42000.0,Not whitelisted
+HYBRID,717,False,42000.0,Not whitelisted
+HYBRID,718,False,42000.0,Not whitelisted
+HYBRID,719,True,70000.0,Success
+HYBRID,720,False,42000.0,Not whitelisted
+HYBRID,721,False,42000.0,Not whitelisted
+HYBRID,722,False,42000.0,Not whitelisted
+HYBRID,723,True,70000.0,Success
+HYBRID,724,False,42000.0,Not whitelisted
+HYBRID,725,False,42000.0,Not whitelisted
+HYBRID,726,True,70000.0,Success
+HYBRID,727,True,70000.0,Success
+HYBRID,728,False,42000.0,Not whitelisted
+HYBRID,729,False,42000.0,Not in GENERAL partition
+HYBRID,730,False,42000.0,Not whitelisted
+HYBRID,731,True,70000.0,Success
+HYBRID,732,False,42000.0,Not whitelisted
+HYBRID,733,False,42000.0,Not whitelisted
+HYBRID,734,False,42000.0,Not whitelisted
+HYBRID,735,True,70000.0,Success
+HYBRID,736,False,42000.0,Not whitelisted
+HYBRID,737,False,42000.0,Not whitelisted
+HYBRID,738,False,42000.0,Not whitelisted
+HYBRID,739,False,42000.0,Not whitelisted
+HYBRID,740,True,70000.0,Success
+HYBRID,741,True,70000.0,Success
+HYBRID,742,True,70000.0,Success
+HYBRID,743,True,70000.0,Success
+HYBRID,744,False,42000.0,Not whitelisted
+HYBRID,745,True,70000.0,Success
+HYBRID,746,False,42000.0,Not whitelisted
+HYBRID,747,True,70000.0,Success
+HYBRID,748,True,70000.0,Success
+HYBRID,749,True,70000.0,Success
+HYBRID,750,False,42000.0,Not whitelisted
+HYBRID,751,True,70000.0,Success
+HYBRID,752,False,42000.0,Not whitelisted
+HYBRID,753,True,70000.0,Success
+HYBRID,754,False,42000.0,Not whitelisted
+HYBRID,755,False,42000.0,Not whitelisted
+HYBRID,756,True,70000.0,Success
+HYBRID,757,False,42000.0,Not whitelisted
+HYBRID,758,True,70000.0,Success
+HYBRID,759,True,70000.0,Success
+HYBRID,760,False,42000.0,Not whitelisted
+HYBRID,761,False,42000.0,Not whitelisted
+HYBRID,762,True,70000.0,Success
+HYBRID,763,True,70000.0,Success
+HYBRID,764,True,70000.0,Success
+HYBRID,765,True,70000.0,Success
+HYBRID,766,True,70000.0,Success
+HYBRID,767,False,42000.0,Not in GENERAL partition
+HYBRID,768,True,70000.0,Success
+HYBRID,769,False,42000.0,Not whitelisted
+HYBRID,770,False,42000.0,Not whitelisted
+HYBRID,771,True,70000.0,Success
+HYBRID,772,True,70000.0,Success
+HYBRID,773,True,70000.0,Success
+HYBRID,774,False,42000.0,Not whitelisted
+HYBRID,775,False,42000.0,Not whitelisted
+HYBRID,776,True,70000.0,Success
+HYBRID,777,True,70000.0,Success
+HYBRID,778,False,42000.0,Not whitelisted
+HYBRID,779,True,70000.0,Success
+HYBRID,780,False,42000.0,Not whitelisted
+HYBRID,781,False,42000.0,Not whitelisted
+HYBRID,782,False,42000.0,Not whitelisted
+HYBRID,783,False,42000.0,Not whitelisted
+HYBRID,784,False,42000.0,Not whitelisted
+HYBRID,785,False,42000.0,Not whitelisted
+HYBRID,786,True,70000.0,Success
+HYBRID,787,False,42000.0,Not in GENERAL partition
+HYBRID,788,True,70000.0,Success
+HYBRID,789,False,42000.0,Not whitelisted
+HYBRID,790,False,42000.0,Not whitelisted
+HYBRID,791,True,70000.0,Success
+HYBRID,792,False,42000.0,Not whitelisted
+HYBRID,793,True,70000.0,Success
+HYBRID,794,True,70000.0,Success
+HYBRID,795,True,70000.0,Success
+HYBRID,796,False,42000.0,Not whitelisted
+HYBRID,797,False,42000.0,Not whitelisted
+HYBRID,798,False,42000.0,Not whitelisted
+HYBRID,799,False,42000.0,Not whitelisted
+HYBRID,800,False,42000.0,Not whitelisted
+HYBRID,801,True,70000.0,Success
+HYBRID,802,True,70000.0,Success
+HYBRID,803,True,70000.0,Success
+HYBRID,804,False,42000.0,Not in GENERAL partition
+HYBRID,805,True,70000.0,Success
+HYBRID,806,False,42000.0,Not whitelisted
+HYBRID,807,False,42000.0,Not whitelisted
+HYBRID,808,False,42000.0,Not in GENERAL partition
+HYBRID,809,False,42000.0,Not whitelisted
+HYBRID,810,True,70000.0,Success
+HYBRID,811,False,42000.0,Not whitelisted
+HYBRID,812,True,70000.0,Success
+HYBRID,813,False,42000.0,Not whitelisted
+HYBRID,814,False,42000.0,Not whitelisted
+HYBRID,815,False,42000.0,Not whitelisted
+HYBRID,816,False,42000.0,Not whitelisted
+HYBRID,817,False,42000.0,Not whitelisted
+HYBRID,818,True,70000.0,Success
+HYBRID,819,True,70000.0,Success
+HYBRID,820,True,70000.0,Success
+HYBRID,821,True,70000.0,Success
+HYBRID,822,False,42000.0,Not whitelisted
+HYBRID,823,True,70000.0,Success
+HYBRID,824,False,42000.0,Not whitelisted
+HYBRID,825,False,42000.0,Not whitelisted
+HYBRID,826,True,70000.0,Success
+HYBRID,827,False,42000.0,Not whitelisted
+HYBRID,828,True,70000.0,Success
+HYBRID,829,True,70000.0,Success
+HYBRID,830,True,70000.0,Success
+HYBRID,831,False,42000.0,Not whitelisted
+HYBRID,832,False,42000.0,Not whitelisted
+HYBRID,833,False,42000.0,Not whitelisted
+HYBRID,834,True,70000.0,Success
+HYBRID,835,True,70000.0,Success
+HYBRID,836,False,42000.0,Not whitelisted
+HYBRID,837,False,42000.0,Not whitelisted
+HYBRID,838,True,70000.0,Success
+HYBRID,839,True,70000.0,Success
+HYBRID,840,True,70000.0,Success
+HYBRID,841,False,42000.0,Not whitelisted
+HYBRID,842,True,70000.0,Success
+HYBRID,843,False,42000.0,Not whitelisted
+HYBRID,844,False,42000.0,Not whitelisted
+HYBRID,845,False,42000.0,Not whitelisted
+HYBRID,846,True,70000.0,Success
+HYBRID,847,False,42000.0,Not whitelisted
+HYBRID,848,False,42000.0,Not whitelisted
+HYBRID,849,False,42000.0,Not whitelisted
+HYBRID,850,False,42000.0,Not whitelisted
+HYBRID,851,True,70000.0,Success
+HYBRID,852,False,42000.0,Not whitelisted
+HYBRID,853,False,42000.0,Not whitelisted
+HYBRID,854,True,70000.0,Success
+HYBRID,855,True,70000.0,Success
+HYBRID,856,False,42000.0,Not whitelisted
+HYBRID,857,False,42000.0,Not whitelisted
+HYBRID,858,False,42000.0,Not whitelisted
+HYBRID,859,False,42000.0,Not whitelisted
+HYBRID,860,False,42000.0,Not whitelisted
+HYBRID,861,True,70000.0,Success
+HYBRID,862,False,42000.0,Not whitelisted
+HYBRID,863,False,42000.0,Not whitelisted
+HYBRID,864,False,42000.0,Not whitelisted
+HYBRID,865,True,70000.0,Success
+HYBRID,866,True,70000.0,Success
+HYBRID,867,True,70000.0,Success
+HYBRID,868,True,70000.0,Success
+HYBRID,869,True,70000.0,Success
+HYBRID,870,False,42000.0,Not whitelisted
+HYBRID,871,True,70000.0,Success
+HYBRID,872,True,70000.0,Success
+HYBRID,873,True,70000.0,Success
+HYBRID,874,True,70000.0,Success
+HYBRID,875,True,70000.0,Success
+HYBRID,876,False,42000.0,Not whitelisted
+HYBRID,877,False,42000.0,Not whitelisted
+HYBRID,878,False,42000.0,Not in GENERAL partition
+HYBRID,879,True,70000.0,Success
+HYBRID,880,False,42000.0,Not whitelisted
+HYBRID,881,True,70000.0,Success
+HYBRID,882,True,70000.0,Success
+HYBRID,883,True,70000.0,Success
+HYBRID,884,False,42000.0,Not whitelisted
+HYBRID,885,False,42000.0,Not whitelisted
+HYBRID,886,True,70000.0,Success
+HYBRID,887,True,70000.0,Success
+HYBRID,888,True,70000.0,Success
+HYBRID,889,True,70000.0,Success
+HYBRID,890,True,70000.0,Success
+HYBRID,891,True,70000.0,Success
+HYBRID,892,False,42000.0,Not in GENERAL partition
+HYBRID,893,False,42000.0,Not whitelisted
+HYBRID,894,True,70000.0,Success
+HYBRID,895,True,70000.0,Success
+HYBRID,896,True,70000.0,Success
+HYBRID,897,False,42000.0,Not whitelisted
+HYBRID,898,True,70000.0,Success
+HYBRID,899,True,70000.0,Success
+HYBRID,900,False,42000.0,Not whitelisted
+HYBRID,901,False,42000.0,Not whitelisted
+HYBRID,902,True,70000.0,Success
+HYBRID,903,False,42000.0,Not whitelisted
+HYBRID,904,False,42000.0,Not whitelisted
+HYBRID,905,False,42000.0,Not whitelisted
+HYBRID,906,True,70000.0,Success
+HYBRID,907,False,42000.0,Not in GENERAL partition
+HYBRID,908,False,42000.0,Not whitelisted
+HYBRID,909,True,70000.0,Success
+HYBRID,910,True,70000.0,Success
+HYBRID,911,True,70000.0,Success
+HYBRID,912,True,70000.0,Success
+HYBRID,913,False,42000.0,Not whitelisted
+HYBRID,914,False,42000.0,Not whitelisted
+HYBRID,915,False,42000.0,Not whitelisted
+HYBRID,916,True,70000.0,Success
+HYBRID,917,True,70000.0,Success
+HYBRID,918,False,42000.0,Not whitelisted
+HYBRID,919,False,42000.0,Not whitelisted
+HYBRID,920,True,70000.0,Success
+HYBRID,921,True,70000.0,Success
+HYBRID,922,False,42000.0,Not whitelisted
+HYBRID,923,True,70000.0,Success
+HYBRID,924,False,42000.0,Not whitelisted
+HYBRID,925,False,42000.0,Not whitelisted
+HYBRID,926,False,42000.0,Not whitelisted
+HYBRID,927,False,42000.0,Not whitelisted
+HYBRID,928,True,70000.0,Success
+HYBRID,929,True,70000.0,Success
+HYBRID,930,False,42000.0,Not in GENERAL partition
+HYBRID,931,False,42000.0,Not whitelisted
+HYBRID,932,False,42000.0,Not whitelisted
+HYBRID,933,False,42000.0,Not whitelisted
+HYBRID,934,False,42000.0,Not whitelisted
+HYBRID,935,False,42000.0,Not whitelisted
+HYBRID,936,True,70000.0,Success
+HYBRID,937,False,42000.0,Not whitelisted
+HYBRID,938,False,42000.0,Not in GENERAL partition
+HYBRID,939,False,42000.0,Not whitelisted
+HYBRID,940,False,42000.0,Not whitelisted
+HYBRID,941,True,70000.0,Success
+HYBRID,942,True,70000.0,Success
+HYBRID,943,True,70000.0,Success
+HYBRID,944,True,70000.0,Success
+HYBRID,945,False,42000.0,Not whitelisted
+HYBRID,946,False,42000.0,Not whitelisted
+HYBRID,947,True,70000.0,Success
+HYBRID,948,False,42000.0,Not whitelisted
+HYBRID,949,True,70000.0,Success
+HYBRID,950,True,70000.0,Success
+HYBRID,951,False,42000.0,Not whitelisted
+HYBRID,952,False,42000.0,Not in GENERAL partition
+HYBRID,953,True,70000.0,Success
+HYBRID,954,True,70000.0,Success
+HYBRID,955,False,42000.0,Not whitelisted
+HYBRID,956,False,42000.0,Not in GENERAL partition
+HYBRID,957,True,70000.0,Success
+HYBRID,958,False,42000.0,Not whitelisted
+HYBRID,959,False,42000.0,Not whitelisted
+HYBRID,960,False,42000.0,Not whitelisted
+HYBRID,961,False,42000.0,Not whitelisted
+HYBRID,962,False,42000.0,Not whitelisted
+HYBRID,963,False,42000.0,Not whitelisted
+HYBRID,964,False,42000.0,Not in GENERAL partition
+HYBRID,965,True,70000.0,Success
+HYBRID,966,True,70000.0,Success
+HYBRID,967,True,70000.0,Success
+HYBRID,968,True,70000.0,Success
+HYBRID,969,False,42000.0,Not whitelisted
+HYBRID,970,False,42000.0,Not in GENERAL partition
+HYBRID,971,True,70000.0,Success
+HYBRID,972,True,70000.0,Success
+HYBRID,973,False,42000.0,Not whitelisted
+HYBRID,974,True,70000.0,Success
+HYBRID,975,True,70000.0,Success
+HYBRID,976,False,42000.0,Not whitelisted
+HYBRID,977,False,42000.0,Not whitelisted
+HYBRID,978,False,42000.0,Not in GENERAL partition
+HYBRID,979,False,42000.0,Not whitelisted
+HYBRID,980,False,42000.0,Not in GENERAL partition
+HYBRID,981,False,42000.0,Not whitelisted
+HYBRID,982,True,70000.0,Success
+HYBRID,983,False,42000.0,Not whitelisted
+HYBRID,984,False,42000.0,Not whitelisted
+HYBRID,985,True,70000.0,Success
+HYBRID,986,False,42000.0,Not whitelisted
+HYBRID,987,False,42000.0,Not whitelisted
+HYBRID,988,False,42000.0,Not whitelisted
+HYBRID,989,False,42000.0,Not whitelisted
+HYBRID,990,True,70000.0,Success
+HYBRID,991,True,70000.0,Success
+HYBRID,992,False,42000.0,Not whitelisted
+HYBRID,993,False,42000.0,Not whitelisted
+HYBRID,994,False,42000.0,Not whitelisted
+HYBRID,995,False,42000.0,Not whitelisted
+HYBRID,996,True,70000.0,Success
+HYBRID,997,True,70000.0,Success
+HYBRID,998,True,70000.0,Success
+HYBRID,999,False,42000.0,Not whitelisted

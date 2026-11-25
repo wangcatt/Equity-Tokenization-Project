@@ -41,10 +41,8 @@ def run_simulation(architecture, whitelist_ratio, lockup_ratio, revoked_ratio):
         
         is_success, reason = check_transfer(architecture, sender, receiver, current_time)
         
-        # 计算本次交易的Gas消耗 (失败也会扣Gas)
-        # 为了体现合规成本，如果失败，假设Gas消耗为成功时的 60% (执行到一半revert)
-        actual_gas = GAS_COSTS[architecture] if is_success else GAS_COSTS[architecture] * 0.6
-        
+        FAILED_TX_GAS_RATIO = 0.6 
+        actual_gas = GAS_COSTS[architecture] if is_success else GAS_COSTS[architecture] * FAILED_TX_GAS_RATIO
         records.append({
             'architecture': architecture,
             'tx_id': tx_id,
@@ -60,7 +58,8 @@ if __name__ == "__main__":
     print("🚀 开始运行蒙特卡洛模拟 (Monte Carlo Simulation)")
     print("="*50)
     
-    architectures = ["ERC20", "ERC1400", "ERC3643"]
+
+    architectures = ["ERC20", "ERC1400", "ERC3643", "HYBRID"]
     all_results = []
     summary_data = []
     

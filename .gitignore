@@ -29,3 +29,23 @@
 
 # Snapshot cheatcodes output
 /snapshots
+
+# Python 虚拟环境 
+venv/
+.venv/
+env/
+ENV/
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook 缓存
+.ipynb_checkpoints
+
+# VS Code 设置 
+.vscode/
+
+# Windows 系统文件
+Thumbs.db
