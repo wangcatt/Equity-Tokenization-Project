@@ -1,0 +1,9 @@
+architecture,failure_reason,failure_count,failure_percentage
+ERC1400,Sender not in GENERAL partition,82,100.0
+ERC3643,Receiver not approved,228,50.554323725055426
+ERC3643,Receiver revoked,52,11.529933481152993
+ERC3643,Sender in lockup,78,17.29490022172949
+ERC3643,Sender revoked,93,20.620842572062084
+HYBRID,Receiver not approved,177,33.39622641509434
+HYBRID,Sender not approved,271,51.132075471698116
+HYBRID,Sender not in GENERAL partition,82,15.471698113207546
