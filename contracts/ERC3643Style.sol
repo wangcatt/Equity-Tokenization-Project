@@ -9,7 +9,15 @@ contract ERC3643Style is ERC20, Ownable {
     mapping(address => bool) public revoked;
     mapping(address => uint256) public lockupUntil;
 
+    // 【新增】可配置的合规严格程度开关（对应导师反馈）
+    bool public isKycEnforced = true; 
+
     constructor() ERC20("ERC3643Style", "E3643") Ownable(msg.sender) {}
+
+    // 【新增】允许管理员动态调整KYC严格程度
+    function setKycEnforcement(bool _enforced) external onlyOwner {
+        isKycEnforced = _enforced;
+    }
 
     function setInvestorStatus(address investor, bool _approved, bool _revoked) external onlyOwner {
         approved[investor] = _approved;
@@ -21,16 +29,21 @@ contract ERC3643Style is ERC20, Ownable {
     }
 
     function mint(address to, uint256 amount) external onlyOwner {
-        require(approved[to] && !revoked[to], "Recipient not approved");
+        // 【修改】根据开关决定是否检查白名单
+        if (isKycEnforced) {
+            require(approved[to] && !revoked[to], "Recipient not approved");
+        }
         _mint(to, amount);
     }
 
-    // OpenZeppelin v5 的钩子函数名为 _update
     function _update(address from, address to, uint256 value) internal override {
-        // 只有转账时才检查规则（铸造时 from 为 0 地址，不触发）
         if (from != address(0) && to != address(0)) {
-            require(approved[to] && !revoked[to], "Recipient not approved or revoked");
-            require(!revoked[from], "Sender revoked");
+            // 【修改】根据开关决定是否强制进行白名单/撤销检查
+            if (isKycEnforced) {
+                require(approved[to] && !revoked[to], "Recipient not approved or revoked");
+                require(!revoked[from], "Sender revoked");
+            }
+            // 锁定检查依然保留
             require(block.timestamp >= lockupUntil[from], "Sender in lockup");
         }
         super._update(from, to, value);
