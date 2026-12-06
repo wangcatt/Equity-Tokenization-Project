@@ -1,57 +1,33 @@
 # Sample Hardhat 3 Project (`mocha` and `ethers`)
 
-This project showcases a Hardhat 3 project using `mocha` for tests and the `ethers` library for Ethereum interactions.
+# Equity Tokenization Project - Smart Contract Architecture
 
-To learn more about Hardhat 3, please visit the [Getting Started guide](https://hardhat.org/docs/getting-started#getting-started-with-hardhat-3). To share your feedback, join our [Hardhat 3](https://hardhat.org/hardhat3-telegram-group) Telegram group or [open an issue](https://github.com/NomicFoundation/hardhat/issues/new) in our GitHub issue tracker.
+This repository contains the smart contract implementations and automated testing for the "Compliance-Aware Equity Token Architectures" project (Member A's deliverables).
 
 ## Project Overview
+This project compares three simplified Ethereum token architectures to quantify the Gas cost and efficiency trade-offs of compliance controls:
+1. `ERC20Baseline.sol`: Unrestricted baseline.
+2. `ERC1400Style.sol`: Partition-based transfer restrictions.
+3. `ERC3643Style.sol`: Identity allowlist and lock-up restrictions (with configurable KYC parameters based on industry feedback).
 
-This example project includes:
+## Environment Setup
+Ensure you have Node.js installed.
+npm install
+npm install @openzeppelin/contracts
 
-- A simple Hardhat configuration file.
-- Foundry-compatible Solidity unit tests.
-- TypeScript integration tests using `mocha` and ethers.js
-- Examples demonstrating how to connect to different types of networks, including locally simulating OP mainnet.
+*(Note for Windows PowerShell users: Use `npm.cmd` instead of `npm`)*
 
-## Usage
+## Compilation and Testing
+- Compile contracts:
+  npx hardhat compile
 
-### Running Tests
+- Run automated tests:
+  npx hardhat test
 
-To run all the tests in the project, execute the following command:
+*(This will execute 5 tests, verifying baseline transfers, partition limits, allowlist rejections, dynamic KYC toggles, and lock-up expiration flows.)*
 
-```shell
-npx hardhat test
-```
+## Gas Measurement
+To run the Gas measurement script and output the baseline data:
+npx hardhat run scripts/measure_gas.ts
 
-You can also selectively run the Solidity or `mocha` tests:
-
-```shell
-npx hardhat test solidity
-npx hardhat test mocha
-```
-
-### Make a deployment to Sepolia
-
-This project includes an example Ignition module to deploy the contract. You can deploy this module to a locally simulated chain or to Sepolia.
-
-To run the deployment to a local chain:
-
-```shell
-npx hardhat ignition deploy ignition/modules/Counter.ts
-```
-
-To run the deployment to Sepolia, you need an account with funds to send the transaction. The provided Hardhat configuration includes a Configuration Variable called `SEPOLIA_PRIVATE_KEY`, which you can use to set the private key of the account you want to use.
-
-You can set the `SEPOLIA_PRIVATE_KEY` variable using the `hardhat-keystore` plugin or by setting it as an environment variable.
-
-To set the `SEPOLIA_PRIVATE_KEY` config variable using `hardhat-keystore`:
-
-```shell
-npx hardhat keystore set SEPOLIA_PRIVATE_KEY
-```
-
-After setting the variable, you can run the deployment with the Sepolia network:
-
-```shell
-npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
-```
+The results will be saved to `results/gas_raw.csv`.
