@@ -25,14 +25,14 @@ The main functions of this module include:
 
 ---
 
-## 2.  Main Components | 主要文件说明
+## 2.  Main Components 
 
 | File | Description |
 |---|---|
-| `config.py` | Defines simulation parameters, default ratios, Gas cost assumptions, and random seed settings.|
-| `compliance.py` | Implements transfer compliance checks for the four architectures. |
-| `monte_carlo.py` | Generates investors and transactions, executes Monte Carlo simulations, and calculates performance metrics. |
-| `app.py` | Provides an interactive interface for configuring and running simulations. |
+| `simulation/ config.py` | Defines simulation parameters, default ratios, Gas cost assumptions, and random seed settings.|
+| `simulation/ compliance.py` | Implements transfer compliance checks for the four architectures. |
+| `simulation/ monte_carlo.py` | Generates investors and transactions, executes Monte Carlo simulations, and calculates performance metrics. |
+| `dashboard/ app.py` | Provides an interactive interface for configuring and running simulations. |
 | `simulation_results/` | Stores detailed transaction-level and aggregated simulation results and parameter sensitivity analysis results. |
 
 ---
